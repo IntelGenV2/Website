@@ -1,10 +1,19 @@
 const prefix='ig-block-party-';
-const cacheName=prefix+'757a8fed7588';
+const cacheName=prefix+'e74c61a1e56e';
 const absolute=path=>new URL(path,self.registration.scope).href;
 const shell=["./","studio.js","studio.css","manifest.json","block-192.png","block-512.png","scenes/arena.webp","scenes/slumber.webp","scenes/drop.webp","scenes/splash.webp","scenes/workshop.webp","scenes/theater.webp","scenes/festival.webp","scenes/mine.webp","scenes/snow.webp","scenes/nether.webp","scenes/arena.bin"].map(absolute);
 const scenes=["scenes/arena.bin","scenes/slumber.bin","scenes/drop.bin","scenes/splash.bin","scenes/workshop.bin","scenes/theater.bin","scenes/festival.bin","scenes/mine.bin","scenes/snow.bin","scenes/nether.bin"].map(absolute);
 self.addEventListener('install',event=>{
- event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(shell)));
+ event.waitUntil((async()=>{
+  const cache=await caches.open(cacheName);
+  const saved=new Set(shell);
+  for(const key of await caches.keys()){
+   if(!key.startsWith(prefix)||key===cacheName)continue;
+   const old=await caches.open(key);
+   for(const r of await old.keys())if(scenes.includes(r.url))saved.add(r.url)
+  }
+  await cache.addAll([...saved].map(url=>new Request(url,{cache:'reload',credentials:'omit'})));
+ })());
 });
 self.addEventListener('activate',event=>{
  event.waitUntil((async()=>{

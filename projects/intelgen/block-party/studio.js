@@ -4,71 +4,71 @@ const pack=[
   "name": "Knockback",
   "file": "scenes/arena.bin",
   "cover": "scenes/arena.webp",
-  "size": 3042657,
-  "version": "2a75317b3ba9"
+  "size": 3108957,
+  "version": "8811b31e63a1"
  },
  {
   "name": "Pillow Fort",
   "file": "scenes/slumber.bin",
   "cover": "scenes/slumber.webp",
-  "size": 3304538,
-  "version": "654eb8a77ee8"
+  "size": 3386584,
+  "version": "68682db9beca"
  },
  {
   "name": "Free Fall",
   "file": "scenes/drop.bin",
   "cover": "scenes/drop.webp",
-  "size": 3008366,
-  "version": "2571684db2f4"
+  "size": 3082389,
+  "version": "255e66caa67c"
  },
  {
   "name": "Splash Tag",
   "file": "scenes/splash.bin",
   "cover": "scenes/splash.webp",
-  "size": 3569325,
-  "version": "f464f1aa2a9b"
+  "size": 3562377,
+  "version": "35f0f98ac1e1"
  },
  {
   "name": "Redstone Rapids",
   "file": "scenes/workshop.bin",
   "cover": "scenes/workshop.webp",
-  "size": 3835732,
-  "version": "ee497988fdfd"
+  "size": 3826958,
+  "version": "8940304d6451"
  },
  {
   "name": "Midnight Matinee",
   "file": "scenes/theater.bin",
   "cover": "scenes/theater.webp",
-  "size": 3168207,
-  "version": "042eb62f1e56"
+  "size": 3238710,
+  "version": "05f0bc253abb"
  },
  {
   "name": "Lantern Crossing",
   "file": "scenes/festival.bin",
   "cover": "scenes/festival.webp",
-  "size": 3373681,
-  "version": "d1e52d5d4599"
+  "size": 3061685,
+  "version": "137f2848337c"
  },
  {
   "name": "Amethyst Express",
   "file": "scenes/mine.bin",
   "cover": "scenes/mine.webp",
-  "size": 3801060,
-  "version": "0834d9fbeea7"
+  "size": 3793929,
+  "version": "86cbecf8af48"
  },
  {
   "name": "Snowfall Lodge",
   "file": "scenes/snow.bin",
   "cover": "scenes/snow.webp",
-  "size": 3064834,
-  "version": "54f82a8e3f79"
+  "size": 3056419,
+  "version": "17f8d8fe04f2"
  },
  {
   "name": "Portal Run",
   "file": "scenes/nether.bin",
   "cover": "scenes/nether.webp",
-  "size": 3241956,
-  "version": "b4f749ddbcc8"
+  "size": 3232395,
+  "version": "2cbf16a483e0"
  }
 ];
 const letters={"0":[5,14,17,25,21,19,17,14,0],"1":[5,4,6,4,4,4,4,31,0],"2":[5,14,17,16,12,2,17,31,0],"3":[5,14,17,16,12,16,17,14,0],"4":[5,24,20,18,17,31,16,16,0],"5":[5,31,1,15,16,16,17,14,0],"6":[5,12,2,1,15,17,17,14,0],"7":[5,31,17,16,8,4,4,4,0],"8":[5,14,17,17,14,17,17,14,0],"9":[5,14,17,17,30,16,8,6,0]," ":[3,0,0,0,0,0,0,0,0],"!":[1,1,1,1,1,1,0,1,0],"\"":[3,5,5,0,0,0,0,0,0],"#":[5,10,10,31,10,31,10,10,0],"$":[5,4,30,1,14,16,15,4,0],"%":[5,17,9,8,4,2,18,17,0],"&":[5,4,10,4,22,13,9,22,0],"'":[1,1,1,0,0,0,0,0,0],"(":[3,4,2,1,1,1,2,4,0],")":[3,1,2,4,4,4,2,1,0],"*":[3,5,2,5,0,0,0,0,0],"+":[5,0,4,4,31,4,4,0,0],",":[1,0,0,0,0,0,0,1,1],"-":[5,0,0,0,31,0,0,0,0],".":[1,0,0,0,0,0,0,1,0],"/":[5,16,8,8,4,2,2,1,0],":":[1,0,0,1,0,0,0,1,0],";":[1,0,0,1,0,0,0,1,1],"\u003c":[4,8,4,2,1,2,4,8,0],"=":[5,0,0,31,0,0,31,0,0],">":[4,1,2,4,8,4,2,1,0],"?":[5,14,17,16,8,4,0,4,0],"@":[6,0,30,33,45,37,61,1,30],"A":[5,14,17,31,17,17,17,17,0],"B":[5,15,17,15,17,17,17,15,0],"C":[5,14,17,1,1,1,17,14,0],"D":[5,15,17,17,17,17,17,15,0],"E":[5,31,1,7,1,1,1,31,0],"F":[5,31,1,7,1,1,1,1,0],"G":[5,30,1,25,17,17,17,14,0],"H":[5,17,17,31,17,17,17,17,0],"I":[3,7,2,2,2,2,2,7,0],"J":[5,16,16,16,16,16,17,14,0],"K":[5,17,9,7,9,17,17,17,0],"L":[5,1,1,1,1,1,1,31,0],"M":[5,17,27,21,17,17,17,17,0],"N":[5,17,19,21,25,17,17,17,0],"O":[5,14,17,17,17,17,17,14,0],"P":[5,15,17,15,1,1,1,1,0],"Q":[5,14,17,17,17,17,9,22,0],"R":[5,15,17,15,17,17,17,17,0],"S":[5,30,1,14,16,16,17,14,0],"T":[5,31,4,4,4,4,4,4,0],"U":[5,17,17,17,17,17,17,14,0],"V":[5,17,17,17,17,10,10,4,0],"W":[5,17,17,17,17,21,27,17,0],"X":[5,17,10,4,10,17,17,17,0],"Y":[5,17,10,4,4,4,4,4,0],"Z":[5,31,16,8,4,2,1,31,0],"[":[3,7,1,1,1,1,1,7,0],"\\":[5,1,2,2,4,8,8,16,0],"]":[3,7,4,4,4,4,4,7,0],"^":[5,4,10,17,0,0,0,0,0],"_":[5,0,0,0,0,0,0,0,31],"`":[2,1,2,0,0,0,0,0,0],"a":[5,0,0,14,16,30,17,30,0],"b":[5,1,1,13,19,17,17,15,0],"c":[5,0,0,14,17,1,17,14,0],"d":[5,16,16,22,25,17,17,30,0],"e":[5,0,0,14,17,31,1,30,0],"f":[4,12,2,15,2,2,2,2,0],"g":[5,0,0,30,17,17,30,16,15],"h":[5,1,1,13,19,17,17,17,0],"i":[1,1,0,1,1,1,1,1,0],"j":[5,16,0,16,16,16,17,17,14],"k":[4,1,1,9,5,3,5,9,0],"l":[2,1,1,1,1,1,1,2,0],"m":[5,0,0,11,21,21,17,17,0],"n":[5,0,0,15,17,17,17,17,0],"o":[5,0,0,14,17,17,17,14,0],"p":[5,0,0,13,19,17,15,1,1],"q":[5,0,0,22,25,17,30,16,16],"r":[5,0,0,13,19,1,1,1,0],"s":[5,0,0,30,1,14,16,15,0],"t":[3,2,2,7,2,2,2,4,0],"u":[5,0,0,17,17,17,17,30,0],"v":[5,0,0,17,17,17,10,4,0],"w":[5,0,0,17,17,21,21,30,0],"x":[5,0,0,17,10,4,10,17,0],"y":[5,0,0,17,17,17,30,16,15],"z":[5,0,0,31,8,4,2,31,0],"{":[3,4,2,2,1,2,2,4,0],"|":[1,1,1,1,1,1,1,1,0],"}":[3,1,2,2,4,2,2,1,0],"~":[6,38,25,0,0,0,0,0,0]}, $=id=>document.getElementById(id);
@@ -149,7 +149,7 @@ async function openScene(i,alternate=false,plate=null,data=pack[i]){
     let sx=0,sy=0;
     for(let t=start*3;t<end*3;t++){sx+=pos[5*tri[t]];sy+=pos[5*tri[t]+1]}
     const pinX=end>start?sx/((end-start)*3):(x0+x1)/2,pinY=end>start?sy/((end-start)*3):y1+44;
-    return {pinX,pinY,spot:slot,slot,action:scene.actions[slot],parts:p.parts,atlas:pixels(a),aw:a.width,shadow:pixels(b),sw:b.width,sh:b.height,x:(x0+x1)/2,y:(y0+y1)/2,head:{x0,y0,x1,y1},role:'Player '+(slot+1)}
+    return {pinX,pinY,spot:slot,slot,parts:p.parts,atlas:pixels(a),aw:a.width,shadow:pixels(b),sw:b.width,sh:b.height,x:(x0+x1)/2,y:(y0+y1)/2,head:{x0,y0,x1,y1},role:'Player '+(slot+1)}
   }));
   return {bg,tri,pos,players,mapping,name:scene.name,pair:scene.pair}
 }
@@ -318,13 +318,14 @@ function drawHearts(ctx,shown){
  const center=(a.x+b.x)/2,unit=Math.min(13,Math.max(8,(a.head.x1-a.head.x0+b.head.x1-b.head.x0)/36));
  const high=Math.min(a.head.y0,b.head.y0),blocked=shown.flatMap(p=>[p.head,{x0:p.pinX-62,x1:p.pinX+62,y0:p.pinY-62,y1:p.pinY+62}]);
  let best=null;
- for(let size of [1,.84,.68])for(let dy of [0,-8,8,-15,14,-23])for(let dx of [0,5,-5,11,-11,16,-16]){
+ for(let single of [false,true])for(let size of [1,.82,.66,.56])for(let dy of [0,-4,3,-8,8,-15])for(let dx of [0,4,-4,8,-8,12,-12,17,-17,22,-22,28,-28]){
   const u=unit*size,x=center+dx*u,y=high+(dy-6.2)*u;
-  const box={x0:x-12.4*u,y0:y-8.6*u,x1:x+12.5*u,y1:y+6*u};
+  const w=single?5.5:12.4;
+  const box={x0:x-w*u,y0:y-(single?5.6:8.6)*u,x1:x+w*u,y1:y+5.5*u};
   if(box.y0<5||box.x0<4||box.x1>3836||box.y1>2155)continue;
   const occupied=blocked.some(h=>h.x1>box.x0&&h.x0<box.x1&&h.y1>box.y0&&h.y0<box.y1);
-  const score=(occupied?2000:0)+Math.abs(dy)+Math.abs(dx)*1.35+(1-size)*28;
-  if(!best||best.score>score)best={x,y,u,box,score}
+  const score=(occupied?2000:0)+Math.abs(dy)+Math.abs(dx)*1.15+(1-size)*32+(single?11:0);
+  if(!best||best.score>score)best={x,y,u,box,score,single}
  }
  if(!best)return [];
  function heart(x,y,size){
@@ -336,7 +337,8 @@ function drawHearts(ctx,shown){
   }})
  }
  const {x,y,u,box}=best;
- heart(x-8.3*u,y-3.4*u,.61*u);heart(x,y,u);heart(x+8.1*u,y-4.8*u,.73*u);
+ heart(x,y,u);
+ if(!best.single){heart(x-8.3*u,y-3.4*u,.61*u);heart(x+8.1*u,y-4.8*u,.73*u)}
  return [box]
 }
 function drawNames(ctx,shown,heartBoxes){
@@ -479,7 +481,7 @@ async function add(files,i){
 function highlight(i){
  if(i===hot)return;hot=i;
  const p=now?.players.find(p=>p.slot===i);
- $('hint').textContent=p?p.role+' · '+p.action:'Click a player or drop a PNG onto them.';
+ $('hint').textContent=p?p.role+(people[p.slot].tag?' · '+people[p.slot].tag:''):'Click a player or drop a PNG onto them.';
  for(let el of document.querySelectorAll('[data-slot]'))el.classList.toggle('hot',Number(el.dataset.slot)===i)
 }
 function findSlot(e){
@@ -535,7 +537,7 @@ function refresh(){
   if(!user.off&&!user.skin&&$('guides').checked){
    let pin=document.createElement('button');pin.className='pin';pin.dataset.slot=i;pin.textContent=i+1;
    pin.classList.toggle('together',isPartner(i));
-   pin.style.left=p.pinX/38.4+'%';pin.style.top=p.pinY/21.6+'%';pin.title=p.role+' · '+p.action;pin.setAttribute('aria-label','Choose a skin for '+p.role);$('pins').append(pin)
+   pin.style.left=p.pinX/38.4+'%';pin.style.top=p.pinY/21.6+'%';pin.title=p.role+(people[p.slot].tag?' · '+people[p.slot].tag:'');pin.setAttribute('aria-label','Choose a skin for '+p.role);$('pins').append(pin)
   }
  });
  hot=-2;highlight(-1);redraw()
