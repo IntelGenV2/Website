@@ -1,3 +1,29 @@
+// Set up the shared project page before the site's page.js runs.
+try {
+ if (location.pathname.endsWith('/index.html')) {
+  history.replaceState(null, '', location.pathname.slice(0, -10) + location.search + location.hash);
+ }
+ if (sessionStorage.getItem('intelgen-wipe-to') === location.pathname + location.search) {
+  document.documentElement.classList.add('wipe-arrival');
+  sessionStorage.removeItem('intelgen-wipe-to');
+ }
+} catch { /* Storage can be disabled. */ }
+
+function showConnection(online) {
+ const status = document.getElementById('sys-status');
+ status.textContent = online ? 'ONLINE' : 'OFFLINE';
+ status.classList.toggle('disconnected', !online);
+}
+showConnection(navigator.onLine);
+window.addEventListener('online', () => showConnection(true));
+window.addEventListener('offline', () => showConnection(false));
+// A cached launch can report a local network even without an internet route.
+// HEAD bypasses the offline GET cache and sends no player information.
+if (navigator.onLine && navigator.serviceWorker?.controller && !document.documentElement.classList.contains('portable')) {
+ fetch('manifest.json', {method:'HEAD', cache:'no-store', credentials:'omit'})
+  .catch(() => showConnection(false));
+}
+
 
 const pack=[
  {
@@ -516,18 +542,18 @@ function refresh(){
    row.classList.add('filled');
    pick.querySelector('.copy').hidden=true;
    const details=document.createElement('div'),label=document.createElement('label'),tag=document.createElement('input');
-   details.className='details';label.textContent=p.role+' · Name tag';tag.id=label.htmlFor='tag-'+i;
+   details.className='details';label.textContent=(i+1)+' · Name tag';tag.id=label.htmlFor='tag-'+i;
    tag.value=user.tag;tag.maxLength=16;tag.className='tagname';tag.placeholder='No tag';tag.autocomplete='off';tag.spellcheck=false;
    tag.oninput=()=>{user.tag=tag.value;if(isPartner(i)){for(const field of pairFields){const opt=Array.from(field.options).find(o=>Number(o.value)===i);if(opt)opt.textContent=user.tag.trim()?(i+1)+' · '+user.tag.trim():p.role}}requestAnimationFrame(redraw)};
    tag.onkeydown=e=>{if(e.key==='Enter')tag.blur()};details.append(label,tag);row.append(details);
    let sel=document.createElement('select');sel.setAttribute('aria-label','Arm style for player '+(i+1));sel.innerHTML='<option value="classic">Classic</option><option value="slim">Slim</option>';sel.value=user.arm;
    sel.onchange=()=>{user.arm=sel.value;redraw()};row.append(sel)
   }else{
-   const plus=document.createElement('button');plus.className='add';plus.textContent='+';
+   const plus=document.createElement('button');plus.className='add key';plus.textContent='+';
    plus.title='Add skin to '+p.role;plus.setAttribute('aria-label',plus.title);plus.onclick=()=>choose(i);row.append(plus)
   }
   if(!user.off){
-   let a=document.createElement('button');a.className='add remove';a.textContent='×';
+   let a=document.createElement('button');a.className='add remove key';a.textContent='×';
    a.title='Remove '+p.role;a.setAttribute('aria-label',a.title);a.onclick=()=>{user.off=true;alertText('');refresh()};row.append(a);
   }
   row.onpointerenter=()=>highlight(i);row.onpointerleave=()=>highlight(-1);
@@ -562,7 +588,7 @@ async function switchScene(i){
   if(n!==seq)return;
   layouts={group:result,couple};now=result;sceneIndex=i;
   document.querySelectorAll('.card').forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-pressed',i===j)});
-  alertText('');refresh();$('wait').hidden=true;$('save').disabled=false
+  alertText('');refresh();$('sceneName').textContent=pack[i].name;$('wait').hidden=true;$('save').disabled=false
  }catch(err){
   if(n!==seq)return;
   const msg=navigator.onLine?'Couldn’t load '+pack[i].name+'. Select the scene to try again.':'That scene is offline. Choose one you’ve opened before or reconnect to download it.';

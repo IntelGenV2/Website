@@ -5,8 +5,8 @@
   "scope": "./",
   "start_url": "./",
   "display": "standalone",
-  "theme_color": "#111216",
-  "background_color": "#111216",
+  "theme_color": "#1c1d22",
+  "background_color": "#1c1d22",
   "description": "Make a 4K Minecraft wallpaper with your friends. Pick a scene, drop in your skins and save it as a PNG.",
   "icons": [
     {

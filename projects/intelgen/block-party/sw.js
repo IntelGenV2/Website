@@ -1,7 +1,8 @@
 const prefix='ig-block-party-';
-const cacheName=prefix+'e74c61a1e56e';
+const cacheName=prefix+'cd548023cc63';
 const absolute=path=>new URL(path,self.registration.scope).href;
-const shell=["./","studio.js","studio.css","manifest.json","block-192.png","block-512.png","scenes/arena.webp","scenes/slumber.webp","scenes/drop.webp","scenes/splash.webp","scenes/workshop.webp","scenes/theater.webp","scenes/festival.webp","scenes/mine.webp","scenes/snow.webp","scenes/nether.webp","scenes/arena.bin"].map(absolute);
+const shell=["./","theme.js","studio.js","studio.css","manifest.json","block-192.png","block-512.png","scenes/arena.webp","scenes/slumber.webp","scenes/drop.webp","scenes/splash.webp","scenes/workshop.webp","scenes/theater.webp","scenes/festival.webp","scenes/mine.webp","scenes/snow.webp","scenes/nether.webp","scenes/arena.bin"].map(absolute);
+const theme=new URL(self.registration.scope).pathname==='/projects/intelgen/block-party/'?["/css/variables.css?v=a8ffb3de","/css/main.css?v=10d31328","/css/animations.css?v=3443dd84","/css/page.css?v=53288f60","/js/main.js?v=e8ace62b","/js/page.js?v=06af473e","/assets/c64/page-wipe.png","/assets/studio-256-icon.png?v=e0730895","/assets/github-mark.png","/assets/fonts/C64_Pro-STYLE.woff2","/assets/c64/panel.png","/assets/c64/key.png","/assets/c64/tab.png","/assets/c64/download-orange.png"].map(absolute):[];
 const scenes=["scenes/arena.bin","scenes/slumber.bin","scenes/drop.bin","scenes/splash.bin","scenes/workshop.bin","scenes/theater.bin","scenes/festival.bin","scenes/mine.bin","scenes/snow.bin","scenes/nether.bin"].map(absolute);
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
@@ -12,7 +13,10 @@ self.addEventListener('install',event=>{
    const old=await caches.open(key);
    for(const r of await old.keys())if(scenes.includes(r.url))saved.add(r.url)
   }
-  await cache.addAll([...saved].map(url=>new Request(url,{cache:'reload',credentials:'omit'})));
+  const fresh=url=>new Request(url,{cache:'reload',credentials:'omit'});
+  await cache.addAll([...saved].map(fresh));
+  // The public folder can also be served without the surrounding website.
+  try{await cache.addAll(theme.map(fresh))}catch{ /* Use the built-in editor styles. */ }
  })());
 });
 self.addEventListener('activate',event=>{
@@ -34,9 +38,10 @@ async function serve(url,strict=false){
 }
 self.addEventListener('fetch',event=>{
  const r=event.request;
- if(r.method!=='GET'||!r.url.startsWith(self.registration.scope))return;
- const url=r.mode==='navigate'&&[absolute('./'),absolute('index.html')].includes(r.url.split('?')[0])?absolute('./'):r.url;
- if(shell.includes(url)||scenes.includes(url))event.respondWith(serve(url));
+ // Only this app and its explicit shared theme files are handled here.
+ if(r.method!=='GET')return;
+ const url=r.mode==='navigate'&&[absolute('./'),absolute('index.html')].includes(r.url.split(/[?#]/,1)[0])?absolute('./'):r.url;
+ if(shell.includes(url)||scenes.includes(url)||theme.includes(url))event.respondWith(serve(url));
 });
 self.addEventListener('message',event=>{
  if(event.data!=='offline'||!event.ports[0])return;
