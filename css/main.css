@@ -26,7 +26,7 @@
 }
 .nav-github img { display:block; width:22px; height:auto; }
 .nav-brand { gap: 5px; font-size: 15px; letter-spacing: -.08em; white-space: nowrap; }
-.nav-brand-icon { width:32px; height:32px; flex:none; image-rendering:pixelated; }
+.nav-brand-icon { width:36px; height:36px; flex:none; }
 .brand-version { color: var(--red-bright); }
 .nav-links { gap: 3px; }
 .nav-path-trigger {

@@ -38,49 +38,30 @@
         .then(function (data) {
           var assets = data.assets || [];
           var rawTag = String(data.tag_name || data.name || '').trim();
-          var tag = rawTag.replace(/^v/i, '').replace(/^IntelGen Game Launcher\s*v?/i, '');
+          var tag = rawTag.replace(/^(?:(?:Studio 256|IntelGen) Game Launcher\s*)?v?/i, '');
           var label = tag ? ('v' + tag) : '';
+          var installer = null;
           byRepo[repo].forEach(function (a) {
-            var needle = (a.getAttribute('data-asset') || 'setup.exe').toLowerCase();
-            var match = null;
-            for (var i = 0; i < assets.length; i++) {
-              var name = String(assets[i].name || '').toLowerCase();
-              if (name.indexOf(needle) !== -1 && name.slice(-4) === '.exe' && name.indexOf('.sig') === -1) {
-                match = assets[i];
-                break;
-              }
-            }
-            if (!match) {
-              for (var j = 0; j < assets.length; j++) {
-                var n = String(assets[j].name || '').toLowerCase();
-                if (n.slice(-4) === '.exe' && n.indexOf('.sig') === -1) {
-                  match = assets[j];
-                  break;
-                }
-              }
-            }
-            if (match && match.browser_download_url) {
-              a.href = match.browser_download_url;
-              a.removeAttribute('target');
-              a.setAttribute('download', match.name || '');
-            }
+            var suffix = (a.getAttribute('data-asset') || 'setup.exe').toLowerCase();
+            var match = assets.find(function (asset) {
+              return asset.browser_download_url && String(asset.name || '').toLowerCase().endsWith(suffix);
+            });
+            if (!match) return;
+            a.href = match.browser_download_url;
+            a.removeAttribute('target');
+            a.setAttribute('download', match.name);
+            if (suffix.endsWith('setup.exe')) installer = match.browser_download_url;
           });
           if (label) {
             document.querySelectorAll('.js-gh-latest-meta').forEach(function (meta) {
-              meta.textContent = label + ' · x64 setup';
+              meta.textContent = label + ' · Windows x64';
             });
             document.querySelectorAll('script[type="application/ld+json"]').forEach(function (el) {
               try {
                 var json = JSON.parse(el.textContent);
-                if (json && json.name === 'IntelGen Game Launcher') {
+                if (json && json['@type'] === 'SoftwareApplication' && json.downloadUrl === 'https://github.com/' + repo + '/releases/latest') {
                   json.softwareVersion = tag;
-                  for (var k = 0; k < assets.length; k++) {
-                    var an = String(assets[k].name || '').toLowerCase();
-                    if (an.slice(-4) === '.exe' && an.indexOf('.sig') === -1) {
-                      json.downloadUrl = assets[k].browser_download_url;
-                      break;
-                    }
-                  }
+                  if (installer) json.downloadUrl = installer;
                   el.textContent = JSON.stringify(json, null, 2);
                 }
               } catch (err) { /* ignore */ }
