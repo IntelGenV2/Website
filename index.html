@@ -70,20 +70,20 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "url": "https://www.intelgenv2.com/projects/intelgen/block-party/",
+          "name": "Block Party"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "url": "https://www.intelgenv2.com/projects/nanolab/nanolab/",
           "name": "NanoLab 1"
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "url": "https://www.intelgenv2.com/projects/nanolab/nanolab-2/",
           "name": "NanoLab 2"
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "url": "https://www.intelgenv2.com/projects/misc/retro-computers/",
-          "name": "Retro Computers"
         },
         {
           "@type": "ListItem",
@@ -100,8 +100,15 @@
     (function () {
       try {
         var category = location.hash.replace(/^#(?:cat-)?/i, '').toLowerCase();
-        if (['system', 'intelgen', 'nanolab', 'misc'].includes(category)) {
-          location.replace('/projects/' + category + '/' + location.search);
+        var routes = {
+          system: '/projects/system/system-revival/',
+          intelgen: '/projects/intelgen/',
+          nanolab: '/projects/nanolab/',
+          misc: '/projects/misc/commodore-64/',
+          c64: '/projects/misc/commodore-64/'
+        };
+        if (Object.hasOwn(routes, category)) {
+          location.replace(routes[category] + location.search);
           return;
         }
         if (location.hash || sessionStorage.getItem('intelgen-session-booted') === '1') {
@@ -116,7 +123,7 @@
   </script>
   <link rel="stylesheet" href="/css/variables.css?v=a8ffb3de" />
   <link rel="stylesheet" href="/css/boot.css?v=70ad1b50" />
-  <link rel="stylesheet" href="/css/main.css?v=a8d35da6" />
+  <link rel="stylesheet" href="/css/main.css?v=10d31328" />
   <link rel="stylesheet" href="/css/animations.css?v=3443dd84" />
 </head>
 <body class="boot-active home-lock">
@@ -156,19 +163,9 @@
       <div class="nav-start">
         <a class="nav-brand" href="/"><img class="nav-brand-icon" src="/assets/studio-256-icon.png?v=e0730895" width="36" height="36" alt=""><span class="brand-text">IntelGen</span><span class="brand-version">V2</span></a>
         <nav id="nav-links" class="nav-links nav-path" aria-label="Site navigation">
-          <div class="nav-path-drop" data-cat="system">
-            <button type="button" class="nav-path-trigger" data-cat="system" aria-expanded="false" aria-haspopup="true" aria-controls="menu-system"><span>System</span></button>
-            <div id="menu-system" class="nav-path-menu" role="menu" hidden>
-              <a role="menuitem" href="/projects/system/system-revival/"><span>System Revival</span></a>
-            </div>
-          </div>
-          <div class="nav-path-drop" data-cat="intelgen">
-            <button type="button" class="nav-path-trigger" data-cat="intelgen" aria-expanded="false" aria-haspopup="true" aria-controls="menu-intelgen"><span>IntelGen</span></button>
-            <div id="menu-intelgen" class="nav-path-menu" role="menu" hidden>
-              <a role="menuitem" href="/projects/intelgen/intelgen-game-launcher/"><span>Studio 256 Game Launcher</span></a>
-              <a role="menuitem" href="/projects/intelgen/block-party/"><span>Block Party</span></a>
-            </div>
-          </div>
+          <a class="nav-path-trigger" data-cat="system" href="/projects/system/system-revival/">System Revival</a>
+          <a class="nav-path-trigger" data-cat="intelgen" href="/projects/intelgen/intelgen-game-launcher/">Game Launcher</a>
+          <a class="nav-path-trigger" href="/projects/intelgen/block-party/">Block Party</a>
           <div class="nav-path-drop" data-cat="nanolab">
             <button type="button" class="nav-path-trigger" data-cat="nanolab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-nanolab"><span>NanoLab</span></button>
             <div id="menu-nanolab" class="nav-path-menu" role="menu" hidden>
@@ -176,13 +173,7 @@
               <a role="menuitem" href="/projects/nanolab/nanolab-2/"><span>NanoLab 2</span></a>
             </div>
           </div>
-          <div class="nav-path-drop" data-cat="misc">
-            <button type="button" class="nav-path-trigger" data-cat="misc" aria-expanded="false" aria-haspopup="true" aria-controls="menu-misc"><span>Misc</span></button>
-            <div id="menu-misc" class="nav-path-menu" role="menu" hidden>
-              <a role="menuitem" href="/projects/misc/retro-computers/"><span>Retro Computers</span></a>
-              <a role="menuitem" href="/projects/misc/commodore-64/"><span>Commodore 64 Projects</span></a>
-            </div>
-          </div>
+          <a class="nav-path-trigger" data-cat="c64" href="/projects/misc/commodore-64/">C64</a>
           <a class="nav-path-trigger" href="/about/">About Me</a>
         </nav>
       </div>
@@ -238,6 +229,6 @@
 
 
   <script src="/js/main.js?v=e8ace62b"></script>
-  <script src="/js/boot.js?v=ea279608"></script>
+  <script src="/js/boot.js?v=51bdc1bf"></script>
 </body>
 </html>

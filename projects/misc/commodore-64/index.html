@@ -53,11 +53,11 @@
 }
   </script>
   <link rel="stylesheet" href="/css/variables.css?v=a8ffb3de" />
-  <link rel="stylesheet" href="/css/main.css?v=a8d35da6" />
+  <link rel="stylesheet" href="/css/main.css?v=10d31328" />
   <link rel="stylesheet" href="/css/animations.css?v=3443dd84" />
-  <link rel="stylesheet" href="/css/page.css?v=d69c71c8" />
+  <link rel="stylesheet" href="/css/page.css?v=53288f60" />
 </head>
-<body class="page-mode" data-category="misc">
+<body class="page-mode" data-category="c64">
   <img id="page-wipe" src="/assets/c64/page-wipe.png" alt="" aria-hidden="true" fetchpriority="high" />
   <div id="backdrop" aria-hidden="true"></div>
 
@@ -65,20 +65,10 @@
     <header class="site-nav">
       <div class="nav-start">
         <a class="nav-brand" href="/"><img class="nav-brand-icon" src="/assets/studio-256-icon.png?v=e0730895" width="36" height="36" alt=""><span class="brand-text">IntelGen</span><span class="brand-version">V2</span></a>
-                <nav id="nav-links" class="nav-links nav-path" aria-label="Site navigation">
-          <div class="nav-path-drop" data-cat="system">
-            <button type="button" class="nav-path-trigger" data-cat="system" aria-expanded="false" aria-haspopup="true" aria-controls="menu-system"><span>System</span></button>
-            <div id="menu-system" class="nav-path-menu" role="menu" hidden>
-              <a role="menuitem" href="/projects/system/system-revival/"><span>System Revival</span></a>
-            </div>
-          </div>
-          <div class="nav-path-drop" data-cat="intelgen">
-            <button type="button" class="nav-path-trigger" data-cat="intelgen" aria-expanded="false" aria-haspopup="true" aria-controls="menu-intelgen"><span>IntelGen</span></button>
-            <div id="menu-intelgen" class="nav-path-menu" role="menu" hidden>
-              <a role="menuitem" href="/projects/intelgen/intelgen-game-launcher/"><span>Studio 256 Game Launcher</span></a>
-              <a role="menuitem" href="/projects/intelgen/block-party/"><span>Block Party</span></a>
-            </div>
-          </div>
+        <nav id="nav-links" class="nav-links nav-path" aria-label="Site navigation">
+          <a class="nav-path-trigger" data-cat="system" href="/projects/system/system-revival/">System Revival</a>
+          <a class="nav-path-trigger" data-cat="intelgen" href="/projects/intelgen/intelgen-game-launcher/">Game Launcher</a>
+          <a class="nav-path-trigger" href="/projects/intelgen/block-party/">Block Party</a>
           <div class="nav-path-drop" data-cat="nanolab">
             <button type="button" class="nav-path-trigger" data-cat="nanolab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-nanolab"><span>NanoLab</span></button>
             <div id="menu-nanolab" class="nav-path-menu" role="menu" hidden>
@@ -86,13 +76,7 @@
               <a role="menuitem" href="/projects/nanolab/nanolab-2/"><span>NanoLab 2</span></a>
             </div>
           </div>
-          <div class="nav-path-drop" data-cat="misc">
-            <button type="button" class="nav-path-trigger" data-cat="misc" aria-expanded="false" aria-haspopup="true" aria-controls="menu-misc"><span>Misc</span></button>
-            <div id="menu-misc" class="nav-path-menu" role="menu" hidden>
-              <a role="menuitem" href="/projects/misc/retro-computers/"><span>Retro Computers</span></a>
-              <a role="menuitem" href="/projects/misc/commodore-64/"><span>Commodore 64 Projects</span></a>
-            </div>
-          </div>
+          <a class="nav-path-trigger" data-cat="c64" href="/projects/misc/commodore-64/" aria-current="page">C64</a>
           <a class="nav-path-trigger" href="/about/">About Me</a>
         </nav>
       </div>
@@ -107,13 +91,13 @@
     </header>
     <nav class="page-controls" aria-label="Page navigation">
       <a id="nav-home" class="key" href="/">Home</a>
-      <a class="key" href="/projects/misc/retro-computers/" aria-label="Previous: Retro Computers" title="Retro Computers">Previous</a>
+      <a class="key" href="/projects/nanolab/nanolab-2/" aria-label="Previous: NanoLab 2" title="NanoLab 2">Previous</a>
       <a class="key" href="/about/" aria-label="Next: About Me" title="About Me">Next</a>
     </nav>
 
     <main class="page-main">
       <div class="site-inner" style="--page-accent: #e8a000">
-        <header class="page-header panel"><p class="page-code tab">MSC-02</p><h1 class="page-title">Commodore 64 Projects</h1><p class="page-lead">Here’s what I’ve been making for the C64 under Studio 256. There are a few Flash games I wanted to play on it, a puzzle game of my own, and a disk browser for my SD2IEC.</p></header>
+        <header class="page-header panel"><p class="page-code tab">C64-01</p><h1 class="page-title">Commodore 64 Projects</h1><p class="page-lead">Here’s what I’ve been making for the C64 under Studio 256. There are a few Flash games I wanted to play on it, a puzzle game of my own, and a disk browser for my SD2IEC.</p></header>
         <div class="project-grid">
           <section class="project-card panel"><h2>Loophole</h2><figure><a class="photo-link" href="/assets/commodore/loophole.png" aria-label="Open full image: Seashore room with a moon, a flag and an exit above the waves"><img src="/assets/commodore/loophole.png" width="960" height="600" loading="lazy" alt="Seashore room with a moon, a flag and an exit above the waves"></a></figure><p>It’s the same door, red button and pit, but the trick changes each time. I made forty rooms across four worlds. This one is from Seashore.</p><div class="page-actions"><a class="btn game-download" href="https://github.com/IntelGenV2/Commodore-64/releases/download/loophole-v1.0.0/loophole.d64" aria-label="Download Loophole 1.0.0 (D64)">Download D64 · 1.0.0</a><a class="btn" href="https://github.com/IntelGenV2/Commodore-64/tree/main/games/loophole/source" aria-label="View source code for Loophole">Source code</a></div></section>
           <section class="project-card panel"><h2>Bloxorz</h2><figure><a class="photo-link" href="/assets/commodore/bloxorz.png" aria-label="Open full image: Orange block standing upright on the tiled platforms of stage two"><img src="/assets/commodore/bloxorz.png" width="960" height="600" loading="lazy" alt="Orange block standing upright on the tiled platforms of stage two"></a></figure><p>I ported Bloxorz to the C64 from the Flash game of the same name. I got all 33 stages into one load, including the passcodes.</p><div class="page-actions"><a class="btn game-download" href="https://github.com/IntelGenV2/Commodore-64/releases/download/bloxorz-v1.0.0/bloxorz.d64" aria-label="Download Bloxorz 1.0.0 (D64)">Download D64 · 1.0.0</a><a class="btn" href="https://github.com/IntelGenV2/Commodore-64/tree/main/games/bloxorz/source" aria-label="View source code for Bloxorz">Source code</a></div></section>

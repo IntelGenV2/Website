@@ -32,7 +32,7 @@
 .nav-path-trigger {
   color: #dedde3; background: transparent; border: 0; padding: 10px 7px; font-size: 10px; text-transform:uppercase;
 }
-.nav-path-trigger.is-active,.nav-path-trigger:hover,.nav-path-drop.is-open .nav-path-trigger { color: var(--red-bright); }
+.nav-path-trigger.is-active,.nav-path-trigger[aria-current="page"],.nav-path-trigger:hover,.nav-path-drop.is-open .nav-path-trigger { color: var(--red-bright); }
 .nav-path-drop { position: relative; }
 .nav-path-menu {
   position: absolute; top: 100%; z-index: 12; padding: 7px;

@@ -74,3 +74,6 @@ figcaption { margin-top:7px; color:#363039; font:14px/1.4 Consolas,'Courier New'
   min-height:24px; padding:4px 11px 6px; color:var(--ink);
   font:11px/1.25 var(--font-display); white-space:nowrap;
 }
+#retro-computers { margin-top:28px; scroll-margin-top:calc(var(--nav-h) + 12px); }
+#retro-computers h3 { margin:20px 0 6px; font-size:clamp(12px,1.3vw,14px); }
+#retro-computers strong { font-weight:bold; }
