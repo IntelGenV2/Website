@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function () {
+      try {
+        if (location.pathname.endsWith('/index.html')) {
+          history.replaceState(null, '', location.pathname.slice(0, -10) + location.search + location.hash);
+        }
+        if (sessionStorage.getItem('intelgen-wipe-to') === location.pathname + location.search) {
+          document.documentElement.classList.add('wipe-arrival');
+          sessionStorage.removeItem('intelgen-wipe-to');
+        }
+      } catch (e) { /* ignore */ }
+    })();
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="I’m IntelGenV2. I collect old computers, make games for the Commodore 64, and release my projects under the Studio 256 name." />
+  <title>About Me — IntelGen</title>
+  <link rel="canonical" href="https://www.intelgenv2.com/about-me/" />
+  <meta name="theme-color" content="#1c1d22" />
+  <meta name="author" content="IntelGen" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IntelGen" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="About Me — IntelGen" />
+  <meta property="og:description" content="I’m IntelGenV2. I collect old computers, make games for the Commodore 64, and release my projects under the Studio 256 name." />
+  <meta property="og:url" content="https://www.intelgenv2.com/about-me/" />
+  <meta property="og:image" content="https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About Me — IntelGen" />
+  <meta name="twitter:description" content="I’m IntelGenV2. I collect old computers, make games for the Commodore 64, and release my projects under the Studio 256 name." />
+  <meta name="twitter:image" content="https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4" />
+  <link rel="icon" href="/favicon.ico?v=2516659c" sizes="any" />
+  <link rel="icon" href="/assets/favicon-32.png?v=c3250e89" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2cffca0d" sizes="180x180" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About Me",
+  "description": "I’m IntelGenV2. I collect old computers, make games for the Commodore 64, and release my projects under the Studio 256 name.",
+  "url": "https://www.intelgenv2.com/about-me/",
+  "image": "https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "IntelGen",
+    "url": "https://www.intelgenv2.com/"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="/css/variables.css?v=a8ffb3de" />
+  <link rel="stylesheet" href="/css/main.css?v=afdc1d7a" />
+  <link rel="stylesheet" href="/css/animations.css?v=3443dd84" />
+  <link rel="stylesheet" href="/css/page.css?v=f882ccd1" />
+</head>
+<body class="page-mode">
+  <img id="page-wipe" src="/assets/c64/page-wipe.png" alt="" aria-hidden="true" fetchpriority="high" />
+  <div id="backdrop" aria-hidden="true"></div>
+
+  <div id="site" class="site-ready" aria-hidden="false">
+    <header class="site-nav">
+      <div class="nav-start">
+        <a class="nav-brand" href="/"><img class="nav-brand-icon" src="/assets/logo.png?v=f25255a0" width="30" height="30" alt=""><span class="brand-text">IntelGen</span><span class="brand-version">V2</span></a>
+        <nav id="nav-links" class="nav-links nav-path" aria-label="Site navigation">
+          <a class="nav-path-trigger" data-cat="system" href="/system-revival/">System Revival</a>
+          <a class="nav-path-trigger" data-cat="intelgen" href="/game-launcher/">Game Launcher</a>
+          <a class="nav-path-trigger" href="/block-party/">Block Party</a>
+          <div class="nav-path-drop" data-cat="nanolab">
+            <button type="button" class="nav-path-trigger" data-cat="nanolab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-nanolab"><span>NanoLab</span></button>
+            <div id="menu-nanolab" class="nav-path-menu" role="menu" hidden>
+              <a role="menuitem" href="/nanolab/1/"><span>NanoLab 1</span></a>
+              <a role="menuitem" href="/nanolab/2/"><span>NanoLab 2</span></a>
+            </div>
+          </div>
+          <a class="nav-path-trigger" data-cat="c64" href="/c64/">C64</a>
+          <a class="nav-path-trigger" href="/about-me/" aria-current="page">About Me</a>
+        </nav>
+      </div>
+      <div class="nav-end">
+        <div class="nav-status">
+          <span id="live-clock" class="live-clock">--:--:--</span>
+          <span class="status-pill" id="sys-status">ONLINE</span>
+        </div>
+        <a class="nav-github key" href="https://github.com/IntelGenV2" aria-label="IntelGenV2 on GitHub" title="IntelGenV2 on GitHub"><img src="/assets/github-mark.png" width="22" height="21" alt=""></a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </header>
+    <nav class="page-controls" aria-label="Page navigation">
+      <a id="nav-home" class="key" href="/">Home</a>
+      <a class="key" href="/c64/" aria-label="Previous: Commodore 64 Projects" title="Commodore 64 Projects">Previous</a>
+      <a class="key" href="/" aria-label="Next: Home" title="Home">Next</a>
+    </nav>
+
+    <main class="page-main">
+      <div class="site-inner">
+        <header class="page-header panel">
+          <h1 class="page-title">About Me</h1>
+          <p class="page-lead">I’m IntelGenV2. I collect old computers. The Commodore 64 is the one I make games and tools for. I use the Studio 256 name for every project I release.</p>
+        </header>
+        <article class="page-body panel about-body">
+          <h2>Making C64 games</h2>
+          <p>I want to make games, so I started by looking for ones simple enough to port to the C64. Gun Mayhem 2 was my first game for the platform. My port is called Gun Mayhem 64.</p>
+          <p>I wanted to play Bloxorz on the C64, so I ported all 33 stages, passcodes and all. Loophole is another one of my <a class="key" href="/c64/">C64 games</a>. You get a room, a button, and a door. The trick to getting out changes forty times.</p>
+          <h2>NanoLab</h2>
+          <p>On the hardware side, I built <a class="key" href="/nanolab/1/">NanoLab 1</a> with two classic Arduino Nanos (AVR). For <a class="key" href="/nanolab/2/">NanoLab 2</a>, I switched to two Nano R4s (ARM). I upgraded the display board for better graphics. On both machines, one board runs BASIC and the other drives the VGA display. I type programs on a PS/2 keyboard and save them to EEPROM.</p>
+        </article>
+        <section id="retro-computers" class="page-body panel" aria-labelledby="collection-title">
+          <h2 id="collection-title">Retro Computers</h2>
+          <h3>COMMODORE</h3>
+          <ul>
+            <li><strong>Commodore 64</strong> — 8-bit flagship home computer</li>
+            <li><strong>VIC-20</strong> — earlier Commodore micro, the smaller sibling</li>
+            <li><strong>Amiga 500</strong> — 16-bit multimedia classic</li>
+          </ul>
+
+          <h3>APPLE</h3>
+          <ul>
+            <li><strong>Apple IIe</strong> — the best Apple II</li>
+            <li><strong>Macintosh Plus</strong> — last of the original Mac case, before the SE</li>
+            <li><strong>iMac G3</strong> — the translucent all-in-one that brought color back</li>
+          </ul>
+
+          <h3>PC</h3>
+          <ul>
+            <li><strong>Dell Vostro 200</strong> — running <strong>Windows XP</strong></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/main.js?v=f8f3eefd"></script>
+  <script src="/js/page.js?v=06af473e"></script>
+</body>
+</html>

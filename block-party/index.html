@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Block Party — IntelGen</title>
+<meta name="description" content="Make a 4K Minecraft wallpaper with your friends. Pick a scene, drop in your skins and save it as a PNG.">
+<meta name="theme-color" content="#1c1d22">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://playerdb.co https://mc-heads.net; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://www.intelgenv2.com/block-party/">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="block-192.png"><link rel="apple-touch-icon" href="block-192.png">
+<template id="site-theme">
+<link rel="stylesheet" href="/css/variables.css?v=a8ffb3de" />
+<link rel="stylesheet" href="/css/main.css?v=afdc1d7a" />
+<link rel="stylesheet" href="/css/animations.css?v=3443dd84" />
+<link rel="stylesheet" href="/css/page.css?v=f882ccd1" />
+<script defer src="/js/main.js?v=f8f3eefd"></script>
+<script defer src="/js/page.js?v=06af473e"></script>
+</template>
+<script src="theme.js"></script>
+<link rel="stylesheet" href="studio.css">
+<script src="studio.js" defer></script>
+</head>
+<body class="page-mode" data-category="block-party">
+<img id="page-wipe" data-site-src="/assets/c64/page-wipe.png" alt="" aria-hidden="true" fetchpriority="high" />
+  <div id="backdrop" aria-hidden="true"></div>
+
+  <div id="site" class="site-ready" aria-hidden="false">
+    <header class="site-nav">
+      <div class="nav-start">
+        <a class="nav-brand" href="/"><img class="nav-brand-icon" data-site-src="/assets/logo.png?v=f25255a0" width="30" height="30" alt=""><span class="brand-text">IntelGen</span><span class="brand-version">V2</span></a>
+        <nav id="nav-links" class="nav-links nav-path" aria-label="Site navigation">
+          <a class="nav-path-trigger" data-cat="system" href="/system-revival/">System Revival</a>
+          <a class="nav-path-trigger" data-cat="intelgen" href="/game-launcher/">Game Launcher</a>
+          <a class="nav-path-trigger" href="#studio" aria-current="page">Block Party</a>
+          <div class="nav-path-drop" data-cat="nanolab">
+            <button type="button" class="nav-path-trigger" data-cat="nanolab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-nanolab"><span>NanoLab</span></button>
+            <div id="menu-nanolab" class="nav-path-menu" role="menu" hidden>
+              <a role="menuitem" href="/nanolab/1/"><span>NanoLab 1</span></a>
+              <a role="menuitem" href="/nanolab/2/"><span>NanoLab 2</span></a>
+            </div>
+          </div>
+          <a class="nav-path-trigger" data-cat="c64" href="/c64/">C64</a>
+          <a class="nav-path-trigger" href="/about-me/">About Me</a>
+        </nav>
+      </div>
+      <div class="nav-end">
+        <div class="nav-status">
+          <span id="live-clock" class="live-clock">--:--:--</span>
+          <span class="status-pill" id="sys-status">ONLINE</span>
+        </div>
+        <a class="nav-github key" href="https://github.com/IntelGenV2" aria-label="IntelGenV2 on GitHub" title="IntelGenV2 on GitHub"><img data-site-src="/assets/github-mark.png" width="22" height="21" alt=""></a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </header>
+    <nav class="page-controls" aria-label="Page navigation">
+      <a id="nav-home" class="key" href="/">Home</a>
+      <a class="key" href="/game-launcher/" aria-label="Previous: Game Launcher" title="Game Launcher">Previous</a>
+      <a class="key" href="/nanolab/1/" aria-label="Next: NanoLab 1" title="NanoLab 1">Next</a>
+    </nav>
+
+<main class="page-main studio" id="studio">
+  <div class="layout">
+    <div class="workspace">
+      <section class="panel editor" aria-labelledby="title">
+        <header class="editor-head">
+          <div class="title-group">
+            <span class="page-code tab">IG-02</span>
+            <h1 class="page-title" id="title">Block Party</h1>
+          </div>
+          <div class="tools">
+            <button class="btn" id="install">Install app</button>
+            <button class="btn primary" id="save" disabled><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Save 4K PNG</button>
+          </div>
+        </header>
+<div class="stage" id="stage"><canvas id="preview" width="1600" height="900" aria-label="Wallpaper preview. Click a player to choose a skin."></canvas><div id="pins"></div><div id="wait">Opening scene…</div></div>
+<div class="caption"><span class="minor" id="hint">Click a player or drop a PNG onto them.</span><div class="line" style="gap:15px;flex-wrap:wrap"><label class="toggle"><input type="checkbox" id="tags" checked>Name tags</label><label class="toggle"><input type="checkbox" id="guides" checked>Show empty slots</label></div></div>
+<div class="coupling" id="pairPanel">
+ <label class="toggle mainSwitch"><input type="checkbox" id="couple" aria-controls="pairChoices">Couple pose</label>
+ <span class="detailsText" id="pairHint">Choose two players to pose together.</span>
+ <div id="pairChoices" hidden>
+  <div class="linked"><select aria-label="First partner" id="partnerA"></select>
+  <img alt="" width="18" height="18" style="image-rendering:pixelated" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAkAAAAJCAYAAADgkQYQAAAACXBIWXMAAAsSAAALEgHS3X78AAAAP0lEQVQYlWNgQID/UIzOhoP//4WFwRidjargxAm4JDKGKcQqiaFoNw4FIHEUK9EVoivAUIhLAYpCfArgCtEFALujXEOann5wAAAAAElFTkSuQmCC">
+  <select aria-label="Second partner" id="partnerB"></select></div>
+  <label class="toggle"><input type="checkbox" id="hearts">Hearts</label>
+  <select id="heartKind" disabled aria-label="Minecraft heart style"><option value="hud">Health bar</option><option value="particle">Love particles</option></select>
+ </div>
+</div>
+      </section>
+      <section class="panel scenes" aria-labelledby="sceneTitle">
+        <div class="between">
+          <h2 class="tab" id="sceneTitle">Scenes</h2>
+          <span id="sceneName" aria-live="polite"></span>
+        </div>
+        <div class="cards" id="themes"></div>
+        <div class="appBar">
+          <button class="btn" id="offline" disabled>Save all scenes offline · 34 MB</button>
+          <span class="minor" role="status" id="offlineState"></span>
+        </div>
+      </section>
+    </div>
+<aside class="panel players" aria-labelledby="playersTitle"><div class="between"><h2 class="tab" id="playersTitle">Players</h2><span class="counter" id="count">0 / 10</span></div>
+<p class="help">Use a Java username or a skin PNG. Only players with skins show up in your wallpaper.</p>
+<button class="upload btn" id="byName"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Find by username</button>
+<div class="settings"><label class="toggle"><input type="checkbox" id="outer" checked>Outer layer</label><label class="toggle" title="Fill the sides of raised skin pixels, including hair, coats and sleeves."><input type="checkbox" id="depth" checked>3D outer layers</label></div>
+<div id="roster"></div>
+<button id="many" class="upload btn"><svg viewBox="0 0 20 20" class="icon" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M10 14V3m-4 4 4-4 4 4M3 13v4h14v-4"/></svg> Add multiple skins</button>
+<div id="status" role="status" aria-live="polite"></div><div class="between bottom"><button class="smallbtn" id="clear" disabled>Clear skins</button><button id="restoreAll" class="smallbtn" hidden>Restore all players</button></div>
+</aside></div>
+<footer>
+  <p>Skin PNGs stay on your device. Username searches use PlayerDB and MCHeads. Closing the app clears your players.</p>
+  <p>Unofficial Minecraft fan project. Not approved by or associated with Mojang or Microsoft.</p>
+</footer>
+<dialog class="panel" id="installHelp" aria-labelledby="installHeading">
+  <div class="between"><h2 id="installHeading">Install Block Party</h2><button id="closeHelp" class="close key" aria-label="Close">×</button></div>
+  <p>In Chrome or Edge, open the browser menu and choose the option to install this site as an app. On iPhone or iPad, open this page in Safari, tap Share and choose Add to Home Screen.</p>
+  <p>Choose Save all scenes offline to keep all ten scenes on this device. Username searches still need an internet connection.</p>
+</dialog>
+<input hidden type="file" accept="image/png,.png" id="file"></main>
+<dialog class="panel" id="skinDialog" aria-labelledby="skinTitle">
+<div class="between"><h2 id="skinTitle">Choose a skin</h2><button class="close key" id="dismiss" aria-label="Close">×</button></div>
+<form id="searchForm">
+<label for="target">Player slot</label><select id="target"></select>
+<label for="username">Minecraft Java username</label>
+<div class="line"><input type="text" id="username" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Enter username" required autofocus><button type="submit" id="find" class="btn primary">Use skin</button></div>
+<p id="lookupMessage" role="status" aria-live="polite"></p>
+<span class="minor">Looks up the public name on PlayerDB and fetches the skin from MCHeads. No sign-in needed.</span>
+</form>
+<div class="divider">or</div>
+<button id="png" class="upload btn">Choose a skin PNG</button>
+</dialog>
+</div></body></html>

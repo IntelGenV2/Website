@@ -48,7 +48,7 @@
     var hash = window.location.hash;
     if (!hash) return;
     /* Category hashes are view switches, not scroll targets */
-    if (/^#?(?:cat-)?(system|intelgen|nanolab|misc|c64)$/i.test(hash.replace(/^#/, ''))) return;
+    if (/^#?(?:cat-)?(system|system-revival|intelgen|game-launcher|block-party|nanolab|misc|c64|about-me)$/i.test(hash.replace(/^#/, ''))) return;
     var el = document.querySelector(hash);
     if (el) {
       requestAnimationFrame(function () {

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function () {
+      try {
+        if (location.pathname.endsWith('/index.html')) {
+          history.replaceState(null, '', location.pathname.slice(0, -10) + location.search + location.hash);
+        }
+        if (sessionStorage.getItem('intelgen-wipe-to') === location.pathname + location.search) {
+          document.documentElement.classList.add('wipe-arrival');
+          sessionStorage.removeItem('intelgen-wipe-to');
+        }
+      } catch (e) { /* ignore */ }
+    })();
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="My Commodore 64 games, Flash ports, disk tools and Studio 256 intro, with pictures from the builds." />
+  <title>Commodore 64 Projects — IntelGen</title>
+  <link rel="canonical" href="https://www.intelgenv2.com/c64/" />
+  <meta name="theme-color" content="#1c1d22" />
+  <meta name="author" content="IntelGen" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IntelGen" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Commodore 64 Projects — IntelGen" />
+  <meta property="og:description" content="My Commodore 64 games, Flash ports, disk tools and Studio 256 intro, with pictures from the builds." />
+  <meta property="og:url" content="https://www.intelgenv2.com/c64/" />
+  <meta property="og:image" content="https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Commodore 64 Projects — IntelGen" />
+  <meta name="twitter:description" content="My Commodore 64 games, Flash ports, disk tools and Studio 256 intro, with pictures from the builds." />
+  <meta name="twitter:image" content="https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4" />
+  <link rel="icon" href="/favicon.ico?v=2516659c" sizes="any" />
+  <link rel="icon" href="/assets/favicon-32.png?v=c3250e89" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2cffca0d" sizes="180x180" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Commodore 64 Projects",
+  "description": "My Commodore 64 games, Flash ports, disk tools and Studio 256 intro, with pictures from the builds.",
+  "url": "https://www.intelgenv2.com/c64/",
+  "image": "https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "IntelGen",
+    "url": "https://www.intelgenv2.com/"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="/css/variables.css?v=a8ffb3de" />
+  <link rel="stylesheet" href="/css/main.css?v=afdc1d7a" />
+  <link rel="stylesheet" href="/css/animations.css?v=3443dd84" />
+  <link rel="stylesheet" href="/css/page.css?v=f882ccd1" />
+</head>
+<body class="page-mode" data-category="c64">
+  <img id="page-wipe" src="/assets/c64/page-wipe.png" alt="" aria-hidden="true" fetchpriority="high" />
+  <div id="backdrop" aria-hidden="true"></div>
+
+  <div id="site" class="site-ready" aria-hidden="false">
+    <header class="site-nav">
+      <div class="nav-start">
+        <a class="nav-brand" href="/"><img class="nav-brand-icon" src="/assets/logo.png?v=f25255a0" width="30" height="30" alt=""><span class="brand-text">IntelGen</span><span class="brand-version">V2</span></a>
+        <nav id="nav-links" class="nav-links nav-path" aria-label="Site navigation">
+          <a class="nav-path-trigger" data-cat="system" href="/system-revival/">System Revival</a>
+          <a class="nav-path-trigger" data-cat="intelgen" href="/game-launcher/">Game Launcher</a>
+          <a class="nav-path-trigger" href="/block-party/">Block Party</a>
+          <div class="nav-path-drop" data-cat="nanolab">
+            <button type="button" class="nav-path-trigger" data-cat="nanolab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-nanolab"><span>NanoLab</span></button>
+            <div id="menu-nanolab" class="nav-path-menu" role="menu" hidden>
+              <a role="menuitem" href="/nanolab/1/"><span>NanoLab 1</span></a>
+              <a role="menuitem" href="/nanolab/2/"><span>NanoLab 2</span></a>
+            </div>
+          </div>
+          <a class="nav-path-trigger" data-cat="c64" href="/c64/" aria-current="page">C64</a>
+          <a class="nav-path-trigger" href="/about-me/">About Me</a>
+        </nav>
+      </div>
+      <div class="nav-end">
+        <div class="nav-status">
+          <span id="live-clock" class="live-clock">--:--:--</span>
+          <span class="status-pill" id="sys-status">ONLINE</span>
+        </div>
+        <a class="nav-github key" href="https://github.com/IntelGenV2" aria-label="IntelGenV2 on GitHub" title="IntelGenV2 on GitHub"><img src="/assets/github-mark.png" width="22" height="21" alt=""></a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </header>
+    <nav class="page-controls" aria-label="Page navigation">
+      <a id="nav-home" class="key" href="/">Home</a>
+      <a class="key" href="/nanolab/2/" aria-label="Previous: NanoLab 2" title="NanoLab 2">Previous</a>
+      <a class="key" href="/about-me/" aria-label="Next: About Me" title="About Me">Next</a>
+    </nav>
+
+    <main class="page-main">
+      <div class="site-inner" style="--page-accent: #e8a000">
+        <header class="page-header panel"><p class="page-code tab">C64-01</p><h1 class="page-title">Commodore 64 Projects</h1><p class="page-lead">Here’s what I’ve been making for the C64 under Studio 256. There are a few Flash games I wanted to play on it, a puzzle game of my own, and a disk browser for my SD2IEC.</p></header>
+        <div class="project-grid">
+          <section class="project-card panel"><h2>Loophole</h2><figure><a class="photo-link" href="/assets/commodore/loophole.png" aria-label="Open full image: Seashore room with a moon, a flag and an exit above the waves"><img src="/assets/commodore/loophole.png" width="960" height="600" loading="lazy" alt="Seashore room with a moon, a flag and an exit above the waves"></a></figure><p>It’s the same door, red button and pit, but the trick changes each time. I made forty rooms across four worlds. This one is from Seashore.</p><div class="page-actions"><a class="btn game-download" href="https://github.com/IntelGenV2/Commodore-64/releases/download/loophole-v1.0.0/loophole.d64" aria-label="Download Loophole 1.0.0 (D64)">Download D64 · 1.0.0</a><a class="btn" href="https://github.com/IntelGenV2/Commodore-64/tree/main/games/loophole/source" aria-label="View source code for Loophole">Source code</a></div></section>
+          <section class="project-card panel"><h2>Bloxorz</h2><figure><a class="photo-link" href="/assets/commodore/bloxorz.png" aria-label="Open full image: Orange block standing upright on the tiled platforms of stage two"><img src="/assets/commodore/bloxorz.png" width="960" height="600" loading="lazy" alt="Orange block standing upright on the tiled platforms of stage two"></a></figure><p>I ported Bloxorz to the C64 from the Flash game of the same name. I got all 33 stages into one load, including the passcodes.</p><div class="page-actions"><a class="btn game-download" href="https://github.com/IntelGenV2/Commodore-64/releases/download/bloxorz-v1.0.0/bloxorz.d64" aria-label="Download Bloxorz 1.0.0 (D64)">Download D64 · 1.0.0</a><a class="btn" href="https://github.com/IntelGenV2/Commodore-64/tree/main/games/bloxorz/source" aria-label="View source code for Bloxorz">Source code</a></div></section>
+          <section class="project-card panel"><h2>Awesome Tanks 2</h2><figure><a class="photo-link" href="/assets/commodore/tanks.png" aria-label="Open full image: Green player tank between walls and crates in sector one"><img src="/assets/commodore/tanks.png" width="960" height="600" loading="lazy" alt="Green player tank between walls and crates in sector one"></a></figure><p>There are 15 sectors from the Flash game. You uncover the map with the turret, shoot the bunkers and spend the coins on the tank. I put separate SID music in for the menu, combat and the campaign win.</p><div class="page-actions"><a class="btn game-download" href="https://github.com/IntelGenV2/Commodore-64/releases/download/awesome-tanks-2-v1.0.0/awesome-tanks-2.d64" aria-label="Download Awesome Tanks 2 1.0.0 (D64)">Download D64 · 1.0.0</a><a class="btn" href="https://github.com/IntelGenV2/Commodore-64/tree/main/games/awesome-tanks-2/source" aria-label="View source code for Awesome Tanks 2">Source code</a></div></section>
+          <section class="project-card panel"><h2>Battle Tanks</h2><figure><a class="photo-link" href="/assets/commodore/battle.png" aria-label="Open full image: Two cannon trajectories crossing a green hillside during a CPU turn"><img src="/assets/commodore/battle.png" width="640" height="400" loading="lazy" alt="Two cannon trajectories crossing a green hillside during a CPU turn"></a></figure><p>This one is based on Niklas Frykholm’s Macintosh game. Pick an angle and power, fire, then adjust for the wind. The hills take damage, so the next shot can have a very different path.</p><div class="page-actions"><a class="btn game-download" href="https://github.com/IntelGenV2/Commodore-64/releases/download/battle-tanks-v1.0.0/battle-tanks.d64" aria-label="Download Battle Tanks 1.0.0 (D64)">Download D64 · 1.0.0</a><a class="btn" href="https://github.com/IntelGenV2/Commodore-64/tree/main/games/battle-tanks/source" aria-label="View source code for Battle Tanks">Source code</a></div></section>
+          <section class="project-card panel"><h2>Pac-Xon</h2><figure><a class="photo-link" href="/assets/commodore/pacxon.png" aria-label="Open full image: Pac-Xon playfield with ghosts inside a blue border"><img src="/assets/commodore/pacxon.png" width="960" height="600" loading="lazy" alt="Pac-Xon playfield with ghosts inside a blue border"></a></figure><p>Leave the blue ground, draw a line and get back before a ghost hits the trail. Claim 80% and you’re through.</p><div class="page-actions"><a class="btn game-download" href="https://github.com/IntelGenV2/Commodore-64/releases/download/pac-xon-v1.0.0/pac-xon.prg" aria-label="Download Pac-Xon 1.0.0 (PRG)">Download PRG · 1.0.0</a><a class="btn" href="https://github.com/IntelGenV2/Commodore-64/tree/main/games/pac-xon/source" aria-label="View source code for Pac-Xon">Source code</a></div></section>
+          <section class="project-card panel"><h2>Gun Mayhem 64</h2><figure><a class="photo-link" href="/assets/commodore/mayhem.png" aria-label="Open full image: Two fighters with pistols on a purple platform arena"><img src="/assets/commodore/mayhem.png" width="640" height="400" loading="lazy" alt="Two fighters with pistols on a purple platform arena"></a></figure><p>My C64 take on Gun Mayhem 2. Here are the two fighters on one of the arenas.</p><div class="page-actions"><a class="btn game-download" href="https://github.com/IntelGenV2/Commodore-64/releases/download/gun-mayhem-64-v1.0.0/gun-mayhem-64.d64" aria-label="Download Gun Mayhem 64 1.0.0 (D64)">Download D64 · 1.0.0</a><a class="btn" href="https://github.com/IntelGenV2/Commodore-64/tree/main/games/gun-mayhem-64/source" aria-label="View source code for Gun Mayhem 64">Source code</a></div></section>
+          <section class="project-card panel"><h2>DIR2</h2><figure><a class="photo-link" href="/assets/commodore/dir.png" aria-label="Open full image: DIR2 file list on a blue-bordered C64 screen"><img src="/assets/commodore/dir.png" width="384" height="272" loading="lazy" alt="DIR2 file list on a blue-bordered C64 screen"></a></figure><p>For the SD2IEC I worked on a disk browser with popup file tools. The first load is only 16 disk blocks. It reads the extra tools from the card the first time I need them and keeps them in memory.</p></section>
+          <section class="project-card panel"><h2>Studio 256</h2><figure><a class="photo-link studio-logo" href="/assets/commodore/studio-256-presents.png?v=3ee67f28" aria-label="Open full image: Studio 256 on the C64, with a striped cartridge, four gold contacts and a rainbow loading bar"><img src="/assets/commodore/studio-256-presents.png?v=3ee67f28" width="960" height="600" loading="lazy" alt="Studio 256 on the C64, with a striped cartridge, four gold contacts and a rainbow loading bar"></a></figure><p>I made a C64 version of the Studio 256 cartridge for the intro to my games. The rainbow bar stays on screen while the game unpacks.</p></section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/main.js?v=f8f3eefd"></script>
+  <script src="/js/page.js?v=06af473e"></script>
+</body>
+</html>

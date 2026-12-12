@@ -146,7 +146,7 @@
         e.preventDefault();
         e.stopPropagation();
         if (canHover || drop.classList.contains('is-open')) {
-          goToPage('/projects/' + trigger.dataset.cat + '/');
+          goToPage('/' + trigger.dataset.cat + '/');
         } else {
           openMenu();
         }

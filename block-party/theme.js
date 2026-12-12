@@ -1,5 +1,5 @@
 // A copy served on its own uses the editor's built-in styles.
-if (new URL('.', location.href).pathname === '/projects/intelgen/block-party/') {
+if (new URL('.', location.href).pathname === '/block-party/') {
  const theme = document.getElementById('site-theme');
  const assets = theme.content;
  const scripts = [...assets.querySelectorAll('script')];

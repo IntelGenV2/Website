@@ -58,37 +58,37 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "url": "https://www.intelgenv2.com/projects/system/system-revival/",
+          "url": "https://www.intelgenv2.com/system-revival/",
           "name": "System Revival"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "url": "https://www.intelgenv2.com/projects/intelgen/intelgen-game-launcher/",
+          "url": "https://www.intelgenv2.com/game-launcher/",
           "name": "Studio 256 Game Launcher"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "url": "https://www.intelgenv2.com/projects/intelgen/block-party/",
+          "url": "https://www.intelgenv2.com/block-party/",
           "name": "Block Party"
         },
         {
           "@type": "ListItem",
           "position": 4,
-          "url": "https://www.intelgenv2.com/projects/nanolab/nanolab/",
+          "url": "https://www.intelgenv2.com/nanolab/1/",
           "name": "NanoLab 1"
         },
         {
           "@type": "ListItem",
           "position": 5,
-          "url": "https://www.intelgenv2.com/projects/nanolab/nanolab-2/",
+          "url": "https://www.intelgenv2.com/nanolab/2/",
           "name": "NanoLab 2"
         },
         {
           "@type": "ListItem",
           "position": 6,
-          "url": "https://www.intelgenv2.com/projects/misc/commodore-64/",
+          "url": "https://www.intelgenv2.com/c64/",
           "name": "Commodore 64 Projects"
         }
       ]
@@ -101,11 +101,15 @@
       try {
         var category = location.hash.replace(/^#(?:cat-)?/i, '').toLowerCase();
         var routes = {
-          system: '/projects/system/system-revival/',
-          intelgen: '/projects/intelgen/',
-          nanolab: '/projects/nanolab/',
-          misc: '/projects/misc/commodore-64/',
-          c64: '/projects/misc/commodore-64/'
+          system: '/system-revival/',
+          'system-revival': '/system-revival/',
+          intelgen: '/game-launcher/',
+          'game-launcher': '/game-launcher/',
+          'block-party': '/block-party/',
+          'about-me': '/about-me/',
+          nanolab: '/nanolab/',
+          misc: '/c64/',
+          c64: '/c64/'
         };
         if (Object.hasOwn(routes, category)) {
           location.replace(routes[category] + location.search);
@@ -123,7 +127,7 @@
   </script>
   <link rel="stylesheet" href="/css/variables.css?v=a8ffb3de" />
   <link rel="stylesheet" href="/css/boot.css?v=70ad1b50" />
-  <link rel="stylesheet" href="/css/main.css?v=10d31328" />
+  <link rel="stylesheet" href="/css/main.css?v=afdc1d7a" />
   <link rel="stylesheet" href="/css/animations.css?v=3443dd84" />
 </head>
 <body class="boot-active home-lock">
@@ -161,20 +165,20 @@
   <div id="site" class="hidden" aria-hidden="true">
     <header class="site-nav">
       <div class="nav-start">
-        <a class="nav-brand" href="/"><img class="nav-brand-icon" src="/assets/studio-256-icon.png?v=e0730895" width="36" height="36" alt=""><span class="brand-text">IntelGen</span><span class="brand-version">V2</span></a>
+        <a class="nav-brand" href="/"><img class="nav-brand-icon" src="/assets/logo.png?v=f25255a0" width="30" height="30" alt=""><span class="brand-text">IntelGen</span><span class="brand-version">V2</span></a>
         <nav id="nav-links" class="nav-links nav-path" aria-label="Site navigation">
-          <a class="nav-path-trigger" data-cat="system" href="/projects/system/system-revival/">System Revival</a>
-          <a class="nav-path-trigger" data-cat="intelgen" href="/projects/intelgen/intelgen-game-launcher/">Game Launcher</a>
-          <a class="nav-path-trigger" href="/projects/intelgen/block-party/">Block Party</a>
+          <a class="nav-path-trigger" data-cat="system" href="/system-revival/">System Revival</a>
+          <a class="nav-path-trigger" data-cat="intelgen" href="/game-launcher/">Game Launcher</a>
+          <a class="nav-path-trigger" href="/block-party/">Block Party</a>
           <div class="nav-path-drop" data-cat="nanolab">
             <button type="button" class="nav-path-trigger" data-cat="nanolab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-nanolab"><span>NanoLab</span></button>
             <div id="menu-nanolab" class="nav-path-menu" role="menu" hidden>
-              <a role="menuitem" href="/projects/nanolab/nanolab/"><span>NanoLab 1</span></a>
-              <a role="menuitem" href="/projects/nanolab/nanolab-2/"><span>NanoLab 2</span></a>
+              <a role="menuitem" href="/nanolab/1/"><span>NanoLab 1</span></a>
+              <a role="menuitem" href="/nanolab/2/"><span>NanoLab 2</span></a>
             </div>
           </div>
-          <a class="nav-path-trigger" data-cat="c64" href="/projects/misc/commodore-64/">C64</a>
-          <a class="nav-path-trigger" href="/about/">About Me</a>
+          <a class="nav-path-trigger" data-cat="c64" href="/c64/">C64</a>
+          <a class="nav-path-trigger" href="/about-me/">About Me</a>
         </nav>
       </div>
       <div class="nav-end">
@@ -204,19 +208,19 @@
             </p>
           </div>
           <nav id="cat-dock" class="cat-dock" aria-label="Main projects">
-            <a class="cat-hub-btn" href="/projects/system/system-revival/">
+            <a class="cat-hub-btn" href="/system-revival/">
               <img class="box-art" src="/assets/c64/system-box.png" alt="">
               <span class="cat-hub-name">System Revival</span>
             </a>
-            <a class="cat-hub-btn" href="/projects/intelgen/intelgen-game-launcher/">
+            <a class="cat-hub-btn" href="/game-launcher/">
               <img class="box-art" src="/assets/c64/intelgen-box.png" alt="">
               <span class="cat-hub-name">Game Launcher</span>
             </a>
-            <a class="cat-hub-btn" href="/projects/misc/commodore-64/">
+            <a class="cat-hub-btn" href="/c64/">
               <img class="box-art" src="/assets/c64/misc-box.png" alt="">
               <span class="cat-hub-name">Commodore 64</span>
             </a>
-            <a class="cat-hub-btn" href="/projects/nanolab/nanolab-2/">
+            <a class="cat-hub-btn" href="/nanolab/2/">
               <img class="box-art" src="/assets/c64/nanolab-box.png" alt="">
               <span class="cat-hub-name">NanoLab 2</span>
             </a>
@@ -228,7 +232,7 @@
   </div>
 
 
-  <script src="/js/main.js?v=e8ace62b"></script>
-  <script src="/js/boot.js?v=51bdc1bf"></script>
+  <script src="/js/main.js?v=f8f3eefd"></script>
+  <script src="/js/boot.js?v=3880167d"></script>
 </body>
 </html>

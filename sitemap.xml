@@ -6,52 +6,42 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.intelgenv2.com/projects/system/system-revival/</loc>
+    <loc>https://www.intelgenv2.com/system-revival/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.intelgenv2.com/projects/intelgen/intelgen-game-launcher/</loc>
+    <loc>https://www.intelgenv2.com/game-launcher/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.intelgenv2.com/projects/nanolab/nanolab/</loc>
+    <loc>https://www.intelgenv2.com/nanolab/1/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.intelgenv2.com/projects/nanolab/nanolab-2/</loc>
+    <loc>https://www.intelgenv2.com/nanolab/2/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.intelgenv2.com/projects/misc/commodore-64/</loc>
+    <loc>https://www.intelgenv2.com/c64/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.intelgenv2.com/projects/system/</loc>
+    <loc>https://www.intelgenv2.com/nanolab/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.intelgenv2.com/projects/intelgen/</loc>
+    <loc>https://www.intelgenv2.com/about-me/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.intelgenv2.com/projects/nanolab/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.intelgenv2.com/about/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.intelgenv2.com/projects/intelgen/block-party/</loc>
+    <loc>https://www.intelgenv2.com/block-party/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

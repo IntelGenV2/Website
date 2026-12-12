@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function () {
+      try {
+        if (location.pathname.endsWith('/index.html')) {
+          history.replaceState(null, '', location.pathname.slice(0, -10) + location.search + location.hash);
+        }
+        if (sessionStorage.getItem('intelgen-wipe-to') === location.pathname + location.search) {
+          document.documentElement.classList.add('wipe-arrival');
+          sessionStorage.removeItem('intelgen-wipe-to');
+        }
+      } catch (e) { /* ignore */ }
+    })();
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="NanoLab 1 runs BASIC on two classic Arduino Nanos, outputs video over VGA and saves programs to EEPROM." />
+  <title>NanoLab 1 — IntelGen</title>
+  <link rel="canonical" href="https://www.intelgenv2.com/nanolab/1/" />
+  <meta name="theme-color" content="#1c1d22" />
+  <meta name="author" content="IntelGen" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IntelGen" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="NanoLab 1 — IntelGen" />
+  <meta property="og:description" content="NanoLab 1 runs BASIC on two classic Arduino Nanos, outputs video over VGA and saves programs to EEPROM." />
+  <meta property="og:url" content="https://www.intelgenv2.com/nanolab/1/" />
+  <meta property="og:image" content="https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NanoLab 1 — IntelGen" />
+  <meta name="twitter:description" content="NanoLab 1 runs BASIC on two classic Arduino Nanos, outputs video over VGA and saves programs to EEPROM." />
+  <meta name="twitter:image" content="https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4" />
+  <link rel="icon" href="/favicon.ico?v=2516659c" sizes="any" />
+  <link rel="icon" href="/assets/favicon-32.png?v=c3250e89" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2cffca0d" sizes="180x180" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "NanoLab 1",
+  "description": "NanoLab 1 runs BASIC on two classic Arduino Nanos, outputs video over VGA and saves programs to EEPROM.",
+  "url": "https://www.intelgenv2.com/nanolab/1/",
+  "image": "https://www.intelgenv2.com/assets/og-image.png?v=ff9a51b4",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "IntelGen",
+    "url": "https://www.intelgenv2.com/"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="/css/variables.css?v=a8ffb3de" />
+  <link rel="stylesheet" href="/css/main.css?v=afdc1d7a" />
+  <link rel="stylesheet" href="/css/animations.css?v=3443dd84" />
+  <link rel="stylesheet" href="/css/page.css?v=f882ccd1" />
+</head>
+<body class="page-mode" data-category="nanolab">
+  <img id="page-wipe" src="/assets/c64/page-wipe.png" alt="" aria-hidden="true" fetchpriority="high" />
+  <div id="backdrop" aria-hidden="true"></div>
+
+  <div id="site" class="site-ready" aria-hidden="false">
+    <header class="site-nav">
+      <div class="nav-start">
+        <a class="nav-brand" href="/"><img class="nav-brand-icon" src="/assets/logo.png?v=f25255a0" width="30" height="30" alt=""><span class="brand-text">IntelGen</span><span class="brand-version">V2</span></a>
+        <nav id="nav-links" class="nav-links nav-path" aria-label="Site navigation">
+          <a class="nav-path-trigger" data-cat="system" href="/system-revival/">System Revival</a>
+          <a class="nav-path-trigger" data-cat="intelgen" href="/game-launcher/">Game Launcher</a>
+          <a class="nav-path-trigger" href="/block-party/">Block Party</a>
+          <div class="nav-path-drop" data-cat="nanolab">
+            <button type="button" class="nav-path-trigger" data-cat="nanolab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-nanolab"><span>NanoLab</span></button>
+            <div id="menu-nanolab" class="nav-path-menu" role="menu" hidden>
+              <a role="menuitem" href="/nanolab/1/"><span>NanoLab 1</span></a>
+              <a role="menuitem" href="/nanolab/2/"><span>NanoLab 2</span></a>
+            </div>
+          </div>
+          <a class="nav-path-trigger" data-cat="c64" href="/c64/">C64</a>
+          <a class="nav-path-trigger" href="/about-me/">About Me</a>
+        </nav>
+      </div>
+      <div class="nav-end">
+        <div class="nav-status">
+          <span id="live-clock" class="live-clock">--:--:--</span>
+          <span class="status-pill" id="sys-status">ONLINE</span>
+        </div>
+        <a class="nav-github key" href="https://github.com/IntelGenV2" aria-label="IntelGenV2 on GitHub" title="IntelGenV2 on GitHub"><img src="/assets/github-mark.png" width="22" height="21" alt=""></a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </header>
+    <nav class="page-controls" aria-label="Page navigation">
+      <a id="nav-home" class="key" href="/">Home</a>
+      <a class="key" href="/block-party/" aria-label="Previous: Block Party" title="Block Party">Previous</a>
+      <a class="key" href="/nanolab/2/" aria-label="Next: NanoLab 2" title="NanoLab 2">Next</a>
+    </nav>
+
+    <main class="page-main">
+      <div class="site-inner" style="--page-accent: #ff6a00">
+        <header class="page-header panel reveal reveal-delay-1">
+          <p class="page-code tab">NL-01</p>
+          <h1 class="page-title">NanoLab 1</h1>
+          <div class="page-meta">
+            <span class="page-type">Hardware</span>
+          </div>
+          <p class="page-lead">NanoLab 1 runs BASIC on two classic Arduino Nanos, outputs video over VGA and saves programs to EEPROM.</p>
+        </header>
+        <article class="page-body panel reveal reveal-delay-2">
+          <h2>OVERVIEW</h2>
+          <p>NanoLab 1 is a customized BASIC mini computer on two Arduino Nanos: one as CPU (interpreter + PS/2 keyboard) and one as GPU (VGA text renderer).</p>
+          <h2>WHAT IT CAN DO</h2>
+          <ul>
+            <li>Type and run integer TinyBASIC at a live <code>&gt;</code> prompt (variables A–Z, ~1 KB program buffer)</li>
+            <li>Store numbered programs, edit lines, browse a short command history with up/down</li>
+            <li>Full flow: <code>RUN</code>, <code>GOTO</code>/<code>GOSUB</code>, <code>IF</code>/<code>THEN</code>, <code>FOR</code>/<code>NEXT</code>, <code>DATA</code>/<code>READ</code>/<code>RESTORE</code></li>
+            <li>Print to VGA text, clear the screen, cycle text color, draw block graphics</li>
+            <li>Play tones on a piezo (<code>TONE</code>, <code>TONEW</code>, <code>!</code>) — enough for simple music programs</li>
+            <li>Save and load programs from EEPROM (<code>ESAVE</code>, <code>ELOAD</code>, <code>ECHAIN</code>, <code>ELIST</code>, <code>EFORMAT</code>)</li>
+            <li>Check free memory with <code>MEM</code>; break a running program with ESC</li>
+            <li>Short aliases for common work: <code>?</code> for INPUT, <code>.</code> for PRINT, <code>!</code> for TONEW</li>
+          </ul>
+          <h2>HIGHLIGHTS</h2>
+          <ul>
+            <li>Dual-Nano CPU/GPU split with a serial protocol between boards</li>
+            <li>VGA text output and PS/2 keyboard input</li>
+            <li>Boot flow with memory status and tones</li>
+            <li>Expanded BASIC commands, aliases, and EEPROM workflow tools</li>
+          </ul>
+          <ul class="page-specs">
+            <li><strong>Stack</strong> Dual Arduino Nano · Tiny BASIC · VGA</li>
+            <li><strong>Input</strong> PS/2 keyboard</li>
+            <li><strong>Display</strong> VGA text GPU board</li>
+            <li><strong>Language</strong> Integer TinyBASIC (A–Z, no floats/strings)</li>
+            <li><strong>Storage</strong> ~1 KB RAM buffer · EEPROM load/save</li>
+          </ul>
+        </article>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/main.js?v=f8f3eefd"></script>
+  <script src="/js/page.js?v=06af473e"></script>
+</body>
+</html>
