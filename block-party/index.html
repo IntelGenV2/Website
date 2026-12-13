@@ -77,8 +77,8 @@
  <strong>Pose</strong>
  <div class="sizes" id="poseChoices" role="group" aria-label="Scene pose">
   <button type="button" data-take="group" aria-pressed="true">Original</button>
-  <button type="button" data-take="reaction" aria-pressed="false">Reaction</button>
-  <button type="button" data-take="camera" aria-pressed="false">Portrait</button>
+  <button type="button" data-take="reaction" aria-pressed="false">Take 2</button>
+  <button type="button" data-take="camera" aria-pressed="false">Take 3</button>
  </div>
 </div>
       </section>
@@ -88,16 +88,11 @@
           <span id="sceneName" aria-live="polite"></span>
         </div>
         <div class="cards" id="themes"></div>
-        <div class="appBar">
-          <button class="btn" id="offline" disabled>Save all scenes offline · 134 MB</button>
-          <span class="minor" role="status" id="offlineState"></span>
-        </div>
+
       </section>
     </div>
 <aside class="panel players" aria-labelledby="playersTitle"><div class="between"><h2 class="tab" id="playersTitle">Players</h2><span class="counter" id="count">0 / 10</span></div>
-<p class="help">Add a Java username or skin PNG. Click × to hide a player, then Forget to clear their slot.</p>
-<button class="upload btn" id="byName"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Find by username</button>
-<button id="openGear" class="upload btn" disabled><canvas width="16" height="16" aria-hidden="true"></canvas>Tools &amp; armor</button>
+<p class="help">Choose a name to add or swap players. Use PNG for a skin, the gear icon for equipment and opacity, or × to hide a player.</p>
 <div class="settings"><label class="toggle"><input type="checkbox" id="outer" checked>Outer layer</label><label class="toggle" title="Fill the sides of raised skin pixels, including hair, coats and sleeves."><input type="checkbox" id="depth" checked>3D outer layers</label></div>
 <div class="memory">
  <label class="toggle"><input type="checkbox" id="rememberPlayers" checked disabled autocomplete="off" aria-describedby="playerSaveState">Remember players</label>
@@ -114,33 +109,36 @@
 <dialog class="panel" id="installHelp" aria-labelledby="installHeading">
   <div class="between"><h2 id="installHeading">Install Block Party</h2><button id="closeHelp" class="close key" aria-label="Close">×</button></div>
   <p>In Chrome or Edge, open the browser menu and choose the option to install this site as an app. On iPhone or iPad, open this page in Safari, tap Share and choose Add to Home Screen.</p>
-  <p>Choose Save all scenes offline to keep all 41 scenes on this device. Username searches still need an internet connection.</p>
+  <p>Scenes load as you open them. You can export a favorite template and import it later. Username searches need an internet connection.</p>
 </dialog>
 <input hidden type="file" accept="image/png,.png" id="file"></main>
 <dialog class="panel" id="skinDialog" aria-labelledby="skinTitle">
 <div class="between"><h2 id="skinTitle">Choose a skin</h2><button class="close key" id="dismiss" aria-label="Close">×</button></div>
 <div role="search" id="searchForm">
-<label for="target">Player slot</label><select id="target"></select>
-<label for="skinSearch">Minecraft Java player</label>
-<div class="line"><input type="search" id="skinSearch" enterkeyhint="search" inputmode="search" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Find a player" maxlength="16"><button type="button" id="find" class="btn primary">Use skin</button></div>
+<div class="identityModes"><button type="button" class="smallbtn" id="newName">+ New</button><button type="button" class="smallbtn" id="png">Upload PNG</button></div>
+<input type="hidden" id="target">
+<label for="skinSearch">Player name</label>
+<div class="line"><input type="search" id="skinSearch" enterkeyhint="search" inputmode="search" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Search or enter a name" maxlength="16"><button type="button" id="find" class="btn primary">Search</button></div>
+<div id="savedNames" aria-label="Saved players"></div>
 <p id="lookupMessage" role="status" aria-live="polite"></p>
-<span class="minor">Looks up the public name on PlayerDB and fetches the skin from MCHeads. No sign-in needed.</span>
+<div id="identityPreview" hidden></div>
+<div class="identityModes"><button id="nameOnly" class="smallbtn" disabled>Use name only</button><button id="applyPlayer" class="btn primary" disabled>Apply</button></div>
 </div>
-<div class="divider">or</div>
-<button id="png" class="upload btn">Choose a skin PNG</button>
 </dialog>
 <dialog id="gearDialog" class="panel siteGear" aria-labelledby="gearTitle">
  <div class="between gearTop"><h2 id="gearTitle">Tools &amp; armor</h2><button type="button" class="close key" id="gearClose" aria-label="Cancel equipment changes">×</button></div>
  <div class="gearLayout">
   <div class="gearView">
    <select id="gearPlayer" aria-label="Edit equipment for player"></select>
+   <label class="opacityLine" for="opacity">Opacity <output id="opacityReadout">100%</output></label>
+   <input type="range" id="opacity" min="0" max="100" step="1">
    <canvas id="gearPreview" width="480" height="560" aria-label="Equipped player in the current scene"></canvas>
    <p id="gearHint" class="minor" aria-live="polite"></p>
   </div>
   <div class="gearControls">
-   <div class="between"><h3>Armor</h3><span class="setName" id="setName">No armor</span></div>
+   <div class="between"><h3>Armor tier</h3><span class="setName" id="setName">No armor</span></div>
    <div id="gearSets" role="group" aria-label="Equip a full set"></div>
-   <div id="armorFields" class="gearFields"></div>
+   <details class="pieces"><summary>Individual pieces</summary><div id="armorFields" class="gearFields"></div></details>
    <div class="gearFields trimFields">
     <label>Armor trim<select id="trim"><option value="">None</option></select></label>
     <label>Trim material<select id="inlay"></select></label>
@@ -150,7 +148,7 @@
     <label class="toggle"><input id="gearGlint" type="checkbox">Enchanted glint</label>
     <label id="dyeControl" hidden>Leather dye <input id="leatherColor" type="color" aria-label="Leather dye"></label>
    </div>
-   <div class="between handsHead"><h3>Held items</h3><button class="smallbtn" id="swapTools">Swap hands</button></div>
+   <div class="between handsHead"><h3>Hands</h3><button class="smallbtn" id="swapTools">Swap hands</button></div>
    <div id="toolFields" class="gearFields"></div>
    <section id="gripPanel" hidden aria-labelledby="gripTitle">
     <div class="between"><h3 id="gripTitle"></h3><button class="smallbtn" id="gripDone">Done</button></div>

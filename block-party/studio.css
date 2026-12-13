@@ -179,9 +179,8 @@ html.portable {
 .portable .tab { padding:7px 10px; background:#434149; color:white; border-radius:3px; }
 
 /* Equipment editor, shared by the offline picker and IntelGen website. */
-#openGear{margin:0 0 12px;gap:9px;display:flex;align-items:center;justify-content:center}
-#openGear canvas,.editGear canvas,#gearSets canvas,.gearPick canvas{image-rendering:pixelated;display:block;width:24px;height:24px;flex:none}
-#openGear canvas{width:19px;height:19px}
+.editGear canvas,#gearSets canvas,.gearPick canvas{image-rendering:pixelated;display:block;width:24px;height:24px;flex:none}
+#gearDialog.plainTemplate{max-width:395px}#gearDialog.plainTemplate .gearLayout{display:block}#gearDialog.plainTemplate .gearControls,#gearDialog.plainTemplate #clearGear{display:none}
 .slot .add.editGear,.studio .slot .add.editGear{padding:0;position:relative}
 .editGear canvas{width:20px;height:20px}
 .slot .editGear.equipped:after{position:absolute;content:"";bottom:2px;right:2px;background:#ffba3b;width:5px;height:5px;border:1px solid #392d21}
@@ -290,6 +289,19 @@ html.portable {
 @media(max-height:500px){
  .gearView{position:static}
 }
+.opacityLine{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+#gearDialog #opacity{padding:0;width:100%;accent-color:var(--orange,#ee9f45);cursor:pointer}
+.pieces summary{cursor:pointer;font-size:14px}
+.pieces[open] summary{margin-bottom:8px}
+.handTools{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:6px 0;gap:4px}
+#gearDialog .handTools button{padding:3px;background:var(--well);display:grid;place-items:center;border:1px solid var(--edge);border-radius:4px;cursor:pointer}
+#gearDialog .handTools button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent);background:#513b27}
+.handTools canvas{width:100%;max-width:28px;height:auto;image-rendering:pixelated}
+@media(max-width:760px){
+ #toolFields .handTools,#toolFields [id^=tier-]{grid-column:1/-1;margin:0}
+ .gearView #gearPreview{grid-row:1/5}
+ .gearView{grid-template-rows:auto auto auto auto}
+}
 .trimFields{margin-top:12px}.trimFields label{display:grid;gap:4px;font-size:14px;min-width:0}.trimFields select{width:100%}.gearExtras{flex-wrap:wrap;gap:9px}#capeControl[hidden]{display:none!important}
 
 .railBar,.sizes,.railNav{display:flex;align-items:center;gap:6px;min-width:0}
@@ -302,7 +314,7 @@ html.portable {
 .railBar button:disabled{opacity:.42}
 #themes{display:flex;flex-wrap:nowrap;max-width:100%;margin:8px 0 10px;gap:14px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding:5px 5px 12px;scroll-padding:5px;scrollbar-color:#a4773a40 transparent}
 #themes .card{flex:0 0 calc((100% - 42px)/4);min-width:0;text-align:left;scroll-snap-align:start;white-space:normal}
-#themes .card[hidden],#presetLabel[hidden],#many[hidden]{display:none!important}
+.poseBar[hidden],#themes .card[hidden],#presetLabel[hidden],#many[hidden]{display:none!important}
 #themes .card:focus-visible,.railBar button:focus-visible{outline:3px solid #c86b0c;outline-offset:2px}
 #stage:focus{outline:none}
 #presetLabel{margin:6px 0 9px}
@@ -310,30 +322,30 @@ html.portable {
 @media(max-width:1100px){#themes .card{flex-basis:31%}}
 @media(max-width:700px){#themes .card{flex-basis:43%}.railBar button,.studio .railBar button:not(.btn,.key,.close){padding:6px 9px;font-size:13px}.studio .railNav button:not(.btn,.key,.close){font-size:21px;padding:0;width:30px}.railBar,.sizes,.railNav{gap:4px}}
 @media(max-width:360px){.railBar button,.studio .railBar button:not(.btn,.key,.close){padding:4px 7px}.railBar .railNav button,.studio .railNav button:not(.btn,.key,.close){padding:0;width:27px}}
-.slot.hasMenu .slotname{flex:0 0 34px}
-.assignment{display:grid;min-width:0;gap:4px;flex:1}
-.slot .savedSkin{min-width:0;width:100%;max-width:100%;text-overflow:ellipsis}
-.assignment .details{min-width:0;display:flex;align-items:center;gap:4px}
-.assignment .details label{font-size:0;display:block}
-.assignment .details label::before{content:"Tag";font-size:12px}
-.assignment .tagname{flex:1;min-width:0;width:100%}
-.slot .armStyle{max-width:74px}
-@media(max-width:420px){.slot .armStyle{max-width:64px}.slot.hasMenu .slotname{flex-basis:32px}.assignment .details label{position:absolute;clip-path:inset(50%)}}
-
+.slot{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.slot .slotname,.slot.filled .slotname{min-width:0;flex:1 1 90px;gap:6px;align-items:center;display:flex}
+.slot .nameBox{flex:1;min-width:0;text-align:left;font:inherit;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;padding:6px 7px;border:1px solid #90877888;border-radius:4px}
+.slot .slotname:hover .nameBox{background:#ffa33128;border-color:#dc8524}
+.slot .uploadOne,.studio .slot .uploadOne{font:600 11px/1 system-ui!important;min-width:38px;width:38px;padding:2px!important}
+.slot .details{display:flex;align-items:center;flex:1 0 100%;min-width:0;gap:5px;padding-left:40px;font-size:12px}
+.slot .details .tagname{flex:1;min-width:0;width:0}
+.slot .armStyle{max-width:84px}
+#skinDialog [hidden]{display:none!important}
+.identityModes,#identityPreview{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0;flex-wrap:wrap}
+#identityPreview{justify-content:flex-start;font-size:14px;overflow-wrap:anywhere}
+#savedNames{display:grid;margin:9px 0 0;max-height:166px;overflow:auto;gap:4px}
+#skinDialog .savedChoice{color:inherit;font:inherit;text-align:left;border:1px solid #90877877;background:transparent;cursor:pointer;padding:8px;border-radius:4px;overflow-wrap:anywhere}
+#skinDialog .savedChoice:hover{background:#ffb85238}
+#skinDialog .smallbtn{color:inherit}
+#skinDialog #applyPlayer{cursor:pointer;padding:9px 15px;background:var(--orange,#ffce76);color:#121212}
+#skinDialog button:disabled{opacity:.5;cursor:default}
+main:not(.studio) .templateFiles .btn{font-weight:600;padding:7px 12px;border-radius:5px;background:#3b3835;color:#fff}
+.studio .templateFiles .btn{color:var(--ink)}
+.templateFiles{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:0 0 8px}
+.templateFiles small{flex:1 1 160px}
 .railBar.poseBar{justify-content:flex-start;gap:14px;margin:12px 0 16px}
 .poseBar strong{font-size:14px}
-.slot.hasMenu.filled{display:grid;grid-template-columns:34px minmax(0,1fr) 68px 30px 30px;align-items:center;gap:5px}
-.slot.hasMenu.filled .assignment{display:contents}
-.slot.hasMenu.filled .slotname{grid-area:1/1/3/2}
-.slot.hasMenu.filled .savedSkin{grid-area:1/2/2/4;min-width:0;width:100%;max-width:none}
-.slot.hasMenu.filled .details{grid-area:2/2/3/3}
-.slot.hasMenu.filled .details label{position:absolute;clip-path:inset(50%)}
-.slot.hasMenu.filled .details input{min-width:0;width:100%}
-.slot.hasMenu.filled .armStyle{grid-area:2/3/3/4;width:100%;min-width:0}
-.slot.hasMenu.filled .editGear{grid-area:1/4/3/5}
-.slot.hasMenu.filled .remove{grid-area:1/5/3/6}
-@media(max-width:430px){.railBar.poseBar{gap:6px}.poseBar strong{font-size:12px}.slot.hasMenu.filled{gap:3px}}
-
+@media(max-width:430px){.railBar.poseBar{gap:6px}.poseBar strong{font-size:12px}.slot{gap:3px}}
 @media(max-width:430px){
  .poseBar .sizes{flex:1 0 100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
  .poseBar button,.studio .poseBar button:not(.btn,.key,.close){min-width:0;padding:5px 1px;font-size:clamp(9px,3vw,12px)}
