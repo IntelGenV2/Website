@@ -114,8 +114,7 @@
 .module-item { height:100%; }
 .module-item:hover,.module-item:focus-within { translate:0 -1px; }
 .module-item-link { display:block; padding:23px 7% 29px; }
-.module-code,.project-type,.project-path,.module-more { font-size:10px; }
-.module-code { color:#36315d; }
+.project-type,.project-path,.module-more { font-size:10px; }
 .project-head { margin:.5em 0; }
 .module-name { font-size: clamp(16px,1.8vw,24px); line-height:1.45; }
 .project-type { color:#4b435d; }

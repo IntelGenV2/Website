@@ -20,13 +20,11 @@
 .layout { display:grid; grid-template-columns:minmax(0,1fr) clamp(335px,26%,405px); gap:clamp(10px,1.2vw,21px); align-items:start; }
 .workspace, .players, .editor, .scenes, .card, .slotname, .details, .copy, #pairChoices, .linked { min-width:0; }
 .editor, .scenes { padding:clamp(22px,2.35vw,40px) 4% clamp(37px,3.6vw,62px); }
-.editor-head, .between, .caption, .appBar, .title-group, .tools, .line, .toggle, .slot, .slotname,
+.editor-head, .between, .caption, .appBar, .tools, .line, .toggle, .slot, .slotname,
 .settings, .coupling, .linked, #pairChoices { display:flex; align-items:center; gap:10px; }
 .editor-head, .between, .caption, .appBar { justify-content:space-between; }
 .editor-head, .caption, .settings, .appBar, .coupling, #pairChoices { flex-wrap:wrap; }
 .editor-head { margin:0 0 clamp(12px,1vw,18px); }
-.title-group { gap:clamp(10px,1.1vw,18px); }
-.studio .page-code { font-size:clamp(10px,.82vw,13px); }
 .studio .page-title { font-size:clamp(20px,2.1vw,34px); }
 .tools { gap:6px; }
 .stage { background:var(--board); position:relative; overflow:hidden; aspect-ratio:16/9; box-shadow:0 0 0 3px var(--ink); }
@@ -121,14 +119,11 @@ dialog .btn { flex:none; }
 .divider::before, .divider::after { content:""; flex:1; height:1px; background:var(--line); }
 @media (max-width:1190px) {
   .studio .btn { font-size:10px; padding:11px 13px 15px; }
-  .title-group { gap:8px; }
-  .studio .page-code { font-size:9px; }
   .cards { gap:12px 9px; }
   .card span { font-size:14px; }
   .caption { font-size:14px; }
 }
 @media (min-width:901px) and (max-width:1080px) {
-  .studio .page-code { display:none; }
   #save svg { display:none; }
   .cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }
@@ -144,7 +139,7 @@ dialog .btn { flex:none; }
 @media (max-width:680px) {
   .studio { width:calc(100% - 16px); padding-top:10px; }
   .editor-head { gap:9px; }
-  .title-group { flex-basis:100%; }
+  .editor-head .page-title { flex-basis:100%; }
   .tools { flex:1; }
   .tools .btn { flex:1; padding-inline:6px; }
   .caption, .coupling { gap:7px; font-size:14px; }
