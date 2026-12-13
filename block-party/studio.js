@@ -121,8 +121,8 @@ const pack=[
   "name": "The Floor Is Lava",
   "file": "scenes/lava.bin",
   "cover": "scenes/lava.webp",
-  "size": 2553819,
-  "version": "317e256c645d"
+  "size": 2544605,
+  "version": "9e43b8cda7ac"
  },
  {
   "name": "Fireworks on the Roof",
