@@ -74,8 +74,8 @@
             <button class="btn primary" id="save" disabled><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Save 4K PNG</button>
           </div>
         </header>
-<div class="stage" id="stage"><canvas id="preview" width="1600" height="900" aria-label="Wallpaper preview. Click a player to choose a skin."></canvas><div id="pins"></div><div id="wait">Opening scene…</div></div>
-<div class="caption"><span class="minor" id="hint">Click a player or drop a PNG onto them.</span><div class="line" style="gap:15px;flex-wrap:wrap"><label class="toggle"><input type="checkbox" id="tags" checked>Name tags</label><label class="toggle"><input type="checkbox" id="guides" checked>Show empty slots</label></div></div>
+<div class="stage" id="stage" tabindex="-1" role="region" aria-label="Wallpaper preview"><canvas id="preview" width="1600" height="900" aria-label="Wallpaper preview. Click a player to choose a skin."></canvas><div id="pins"></div><div id="wait">Opening scene…</div></div>
+<div class="caption"><button type="button" id="swapPlayers" class="smallbtn" aria-pressed="false">Swap positions</button><span class="minor" id="hint">Click a player or drop a PNG onto them.</span><div class="line" style="gap:15px;flex-wrap:wrap"><label class="toggle"><input type="checkbox" id="tags" checked>Name tags</label><label class="toggle"><input type="checkbox" id="guides" checked>Show empty slots</label></div></div>
 <div class="coupling" id="pairPanel">
  <label class="toggle mainSwitch"><input type="checkbox" id="couple" aria-controls="pairChoices">Couple pose</label>
  <span class="detailsText" id="pairHint">Choose two players to pose together.</span>
@@ -95,7 +95,7 @@
         </div>
         <div class="cards" id="themes"></div>
         <div class="appBar">
-          <button class="btn" id="offline" disabled>Save all scenes offline · 71 MB</button>
+          <button class="btn" id="offline" disabled>Save all scenes offline · 99 MB</button>
           <span class="minor" role="status" id="offlineState"></span>
         </div>
       </section>
@@ -109,29 +109,29 @@
  <label class="toggle"><input type="checkbox" id="rememberPlayers" checked disabled autocomplete="off" aria-describedby="playerSaveState">Remember players</label>
  <span class="minor" id="playerSaveState" role="status">Checking this browser…</span>
 </div>
-<div id="roster"></div>
+<div id="lineup" hidden></div><label id="presetLabel" class="toggle" hidden><input id="presetItems" type="checkbox" checked> Scene items</label><div id="roster"></div>
 <button id="many" class="upload btn"><svg viewBox="0 0 20 20" class="icon" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M10 14V3m-4 4 4-4 4 4M3 13v4h14v-4"/></svg> Add multiple skins</button>
 <div id="status" role="status" aria-live="polite"></div><div class="between bottom"><button class="smallbtn" id="clear" disabled>Clear skins</button><button id="restoreAll" class="smallbtn" hidden>Restore all players</button></div>
 </aside></div>
 <footer>
-  <p>Skins and gear are saved in this browser. Turn off Remember players to remove the saved copy. Username searches use PlayerDB and MCHeads.</p>
+  <p>Skins and gear are saved in this browser. Turn off Remember players to remove the saved copy. Username searches use PlayerDB and MCHeads. Equipped capes load from Minecraft’s texture server.</p>
   <p>Unofficial Minecraft fan project. Not approved by or associated with Mojang or Microsoft.</p>
 </footer>
 <dialog class="panel" id="installHelp" aria-labelledby="installHeading">
   <div class="between"><h2 id="installHeading">Install Block Party</h2><button id="closeHelp" class="close key" aria-label="Close">×</button></div>
   <p>In Chrome or Edge, open the browser menu and choose the option to install this site as an app. On iPhone or iPad, open this page in Safari, tap Share and choose Add to Home Screen.</p>
-  <p>Choose Save all scenes offline to keep all 22 scenes on this device. Username searches still need an internet connection.</p>
+  <p>Choose Save all scenes offline to keep all 42 scenes on this device. Username searches still need an internet connection.</p>
 </dialog>
 <input hidden type="file" accept="image/png,.png" id="file"></main>
 <dialog class="panel" id="skinDialog" aria-labelledby="skinTitle">
 <div class="between"><h2 id="skinTitle">Choose a skin</h2><button class="close key" id="dismiss" aria-label="Close">×</button></div>
-<form id="searchForm">
+<div role="search" id="searchForm">
 <label for="target">Player slot</label><select id="target"></select>
-<label for="username">Minecraft Java username</label>
-<div class="line"><input type="text" id="username" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Enter username" required autofocus><button type="submit" id="find" class="btn primary">Use skin</button></div>
+<label for="skinSearch">Minecraft Java player</label>
+<div class="line"><input type="search" id="skinSearch" enterkeyhint="search" inputmode="search" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Find a player" maxlength="16"><button type="button" id="find" class="btn primary">Use skin</button></div>
 <p id="lookupMessage" role="status" aria-live="polite"></p>
 <span class="minor">Looks up the public name on PlayerDB and fetches the skin from MCHeads. No sign-in needed.</span>
-</form>
+</div>
 <div class="divider">or</div>
 <button id="png" class="upload btn">Choose a skin PNG</button>
 </dialog>
@@ -147,7 +147,12 @@
    <div class="between"><h3>Armor</h3><span class="setName" id="setName">No armor</span></div>
    <div id="gearSets" role="group" aria-label="Equip a full set"></div>
    <div id="armorFields" class="gearFields"></div>
+   <div class="gearFields trimFields">
+    <label>Armor trim<select id="trim"><option value="">None</option></select></label>
+    <label>Trim material<select id="inlay"></select></label>
+   </div>
    <div class="between gearExtras">
+    <label id="capeControl" class="toggle" hidden><input id="wearCape" type="checkbox">Account cape</label>
     <label class="toggle"><input id="gearGlint" type="checkbox">Enchanted glint</label>
     <label id="dyeControl" hidden>Leather dye <input id="leatherColor" type="color" aria-label="Leather dye"></label>
    </div>
