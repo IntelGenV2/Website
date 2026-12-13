@@ -28,182 +28,205 @@ if (navigator.onLine && navigator.serviceWorker?.controller && !document.documen
 const pack=[
  {
   "name": "Knockback",
+  "gripIndex": 0,
   "capacity": 10,
   "file": "scenes/arena.bin",
   "cover": "scenes/arena.webp",
-  "size": 3286220,
-  "version": "a3be43ae4f01"
+  "size": 4223075,
+  "version": "abcdb74a6910"
  },
  {
   "name": "Pillow Fort",
+  "gripIndex": 1,
   "capacity": 10,
   "file": "scenes/slumber.bin",
   "cover": "scenes/slumber.webp",
-  "size": 3547253,
-  "version": "9acdf96dd358"
+  "size": 5067138,
+  "version": "89ab2e7c6545"
  },
  {
   "name": "Free Fall",
+  "gripIndex": 2,
   "capacity": 10,
   "file": "scenes/drop.bin",
   "cover": "scenes/drop.webp",
-  "size": 3388371,
-  "version": "d836636598c5"
+  "size": 5106249,
+  "version": "2c493ef87edf"
  },
  {
   "name": "Splash Tag",
+  "gripIndex": 3,
   "capacity": 10,
   "file": "scenes/splash.bin",
   "cover": "scenes/splash.webp",
-  "size": 3684345,
-  "version": "96f16e865a01"
+  "size": 4535318,
+  "version": "619c0e1e1944"
  },
  {
   "name": "Redstone Rapids",
+  "gripIndex": 4,
   "capacity": 10,
   "file": "scenes/workshop.bin",
   "cover": "scenes/workshop.webp",
-  "size": 4008465,
-  "version": "6784213cb46b"
+  "size": 5472529,
+  "version": "69a80efa7a61"
  },
  {
   "name": "Midnight Matinee",
+  "gripIndex": 5,
   "capacity": 10,
   "file": "scenes/theater.bin",
   "cover": "scenes/theater.webp",
-  "size": 3413314,
-  "version": "3cd0827c8640"
+  "size": 4720955,
+  "version": "cebec406fd14"
  },
  {
   "name": "Lantern Crossing",
+  "gripIndex": 6,
   "capacity": 10,
   "file": "scenes/festival.bin",
   "cover": "scenes/festival.webp",
-  "size": 3241209,
-  "version": "3f91e17fa8db"
+  "size": 4773414,
+  "version": "c1047b8255f3"
  },
  {
   "name": "Amethyst Express",
+  "gripIndex": 7,
   "capacity": 10,
   "file": "scenes/mine.bin",
   "cover": "scenes/mine.webp",
-  "size": 4028941,
-  "version": "4d34efc2f07b"
+  "size": 4933273,
+  "version": "f2b18659edc3"
  },
  {
   "name": "Snowfall Lodge",
+  "gripIndex": 8,
   "capacity": 10,
   "file": "scenes/snow.bin",
   "cover": "scenes/snow.webp",
-  "size": 3243580,
-  "version": "809a17d7b5f8"
+  "size": 4442932,
+  "version": "59d752a3b1b5"
  },
  {
   "name": "Portal Run",
+  "gripIndex": 9,
   "capacity": 10,
   "file": "scenes/nether.bin",
   "cover": "scenes/nether.webp",
-  "size": 3429550,
-  "version": "fe6fb2f9bcb6"
+  "size": 4405349,
+  "version": "03187a20dc87"
  },
  {
   "name": "Last Train Out",
+  "gripIndex": 10,
   "capacity": 10,
   "file": "scenes/train.bin",
   "cover": "scenes/train.webp",
-  "size": 2540651,
-  "version": "85289ceaa78b"
+  "size": 4199486,
+  "version": "76b5db891e81"
  },
  {
   "name": "First Night",
+  "gripIndex": 11,
   "capacity": 10,
   "file": "scenes/firstnight.bin",
   "cover": "scenes/firstnight.webp",
-  "size": 2655637,
-  "version": "64c65008bdde"
+  "size": 4315594,
+  "version": "b0162ca4e522"
  },
  {
   "name": "Ice Boat Grand Prix",
+  "gripIndex": 12,
   "capacity": 10,
   "file": "scenes/prix.bin",
   "cover": "scenes/prix.webp",
-  "size": 2249415,
-  "version": "a7abe6106f7f"
+  "size": 4552964,
+  "version": "6f640683876e"
  },
  {
   "name": "The Floor Is Lava",
+  "gripIndex": 13,
   "capacity": 10,
   "file": "scenes/lava.bin",
   "cover": "scenes/lava.webp",
-  "size": 2743057,
-  "version": "2c257d19780b"
+  "size": 4477575,
+  "version": "d9e32aa0f01c"
  },
  {
   "name": "Fireworks on the Roof",
+  "gripIndex": 14,
   "capacity": 10,
   "file": "scenes/roof.bin",
   "cover": "scenes/roof.webp",
-  "size": 3703536,
-  "version": "683f4758a390"
+  "size": 4589331,
+  "version": "1bedfe0779a2"
  },
  {
   "name": "The Gang",
+  "gripIndex": 15,
   "capacity": 10,
   "file": "scenes/gang.bin",
   "cover": "scenes/gang.webp",
-  "size": 2553963,
-  "version": "5f0baa0732a2"
+  "size": 3767438,
+  "version": "343c2c5e0058"
  },
  {
   "name": "You Said Starter Base",
+  "gripIndex": 16,
   "capacity": 10,
   "file": "scenes/fort.bin",
   "cover": "scenes/fort.webp",
-  "size": 3514059,
-  "version": "08ac3ee4a7d4"
+  "size": 5097626,
+  "version": "488511350c74"
  },
  {
   "name": "Everybody Sneak",
+  "gripIndex": 17,
   "capacity": 10,
   "file": "scenes/sneak.bin",
   "cover": "scenes/sneak.webp",
-  "size": 2420261,
-  "version": "4f602de1a3ad"
+  "size": 4690669,
+  "version": "4cba9543cc4c"
  },
  {
   "name": "Aquarium After Hours",
+  "gripIndex": 18,
   "capacity": 10,
   "file": "scenes/aquarium.bin",
   "cover": "scenes/aquarium.webp",
-  "size": 3646880,
-  "version": "dc74fc2c369c"
+  "size": 4548971,
+  "version": "a489c8848f1e"
  },
  {
   "name": "Last Hoop Wins",
+  "gripIndex": 19,
   "capacity": 10,
   "file": "scenes/hoops.bin",
   "cover": "scenes/hoops.webp",
-  "size": 2481363,
-  "version": "0364b6e4f397"
+  "size": 4047885,
+  "version": "016916c1d809"
  },
  {
   "name": "The Map Room",
+  "gripIndex": 20,
   "capacity": 10,
   "file": "scenes/maproom.bin",
   "cover": "scenes/maproom.webp",
-  "size": 3964806,
-  "version": "9ca8c5e08d6c"
+  "size": 4904265,
+  "version": "312c8c9abfae"
  },
  {
   "name": "Chicken Delivery",
+  "gripIndex": 21,
   "capacity": 10,
   "file": "scenes/chickens.bin",
   "cover": "scenes/chickens.webp",
-  "size": 2759262,
-  "version": "2b5eb7e5e9d9"
+  "size": 5152224,
+  "version": "dbefb6097a48"
  },
  {
   "name": "Last Torch",
+  "gripIndex": 22,
   "capacity": 1,
   "items": [
    {
@@ -213,22 +236,24 @@ const pack=[
   ],
   "file": "scenes/torch.bin",
   "cover": "scenes/torch.webp",
-  "size": 1003643,
-  "version": "e40cc1a752b0"
+  "size": 1186247,
+  "version": "b78055bbd349"
  },
  {
   "name": "One More Block",
+  "gripIndex": 23,
   "capacity": 1,
   "items": [
    {}
   ],
   "file": "scenes/desktop.bin",
   "cover": "scenes/desktop.webp",
-  "size": 924298,
-  "version": "7e5cd030d0eb"
+  "size": 1103278,
+  "version": "90a2add2c2c0"
  },
  {
   "name": "Packed for Anything",
+  "gripIndex": 24,
   "capacity": 1,
   "items": [
    {
@@ -238,33 +263,36 @@ const pack=[
   ],
   "file": "scenes/packed.bin",
   "cover": "scenes/packed.webp",
-  "size": 795291,
-  "version": "f2ce3f0f37fb"
+  "size": 976360,
+  "version": "6489da0fb29b"
  },
  {
   "name": "Respawn Point",
+  "gripIndex": 25,
   "capacity": 1,
   "items": [
    {}
   ],
   "file": "scenes/respawn.bin",
   "cover": "scenes/respawn.webp",
-  "size": 1536405,
-  "version": "fe258d9d3a75"
+  "size": 1734365,
+  "version": "d310961fcff7"
  },
  {
   "name": "One Dirt Short",
+  "gripIndex": 26,
   "capacity": 1,
   "items": [
    {}
   ],
   "file": "scenes/bridge.bin",
   "cover": "scenes/bridge.webp",
-  "size": 2711641,
-  "version": "13226b062edb"
+  "size": 2878876,
+  "version": "5b5fe7417505"
  },
  {
   "name": "First Diamond",
+  "gripIndex": 27,
   "capacity": 1,
   "items": [
    {
@@ -274,22 +302,24 @@ const pack=[
   ],
   "file": "scenes/diamond.bin",
   "cover": "scenes/diamond.webp",
-  "size": 916406,
-  "version": "0c14d20e6f1c"
+  "size": 1109357,
+  "version": "86618ed9a267"
  },
  {
   "name": "End of the Line",
+  "gripIndex": 28,
   "capacity": 1,
   "items": [
    {}
   ],
   "file": "scenes/station.bin",
   "cover": "scenes/station.webp",
-  "size": 1243876,
-  "version": "4b5ba2f10deb"
+  "size": 1408186,
+  "version": "15575d6ab32d"
  },
  {
   "name": "The Wrong Bucket",
+  "gripIndex": 29,
   "capacity": 1,
   "items": [
    {
@@ -298,24 +328,24 @@ const pack=[
   ],
   "file": "scenes/bucket.bin",
   "cover": "scenes/bucket.webp",
-  "size": 1537468,
-  "version": "4054df2084d5"
+  "size": 1726629,
+  "version": "0791b845571a"
  },
  {
   "name": "The Night Shift",
+  "gripIndex": 30,
   "capacity": 1,
   "items": [
-   {
-    "left": "lantern"
-   }
+   {}
   ],
   "file": "scenes/keeper.bin",
   "cover": "scenes/keeper.webp",
-  "size": 1335638,
-  "version": "a742f5cb1b69"
+  "size": 1530839,
+  "version": "25ba293c7586"
  },
  {
   "name": "Inventory Full",
+  "gripIndex": 31,
   "capacity": 1,
   "items": [
    {
@@ -324,11 +354,12 @@ const pack=[
   ],
   "file": "scenes/inventory.bin",
   "cover": "scenes/inventory.webp",
-  "size": 930982,
-  "version": "88463a873a8c"
+  "size": 1109801,
+  "version": "d1d5e83fb79f"
  },
  {
   "name": "Look Up!",
+  "gripIndex": 32,
   "capacity": 2,
   "items": [
    {},
@@ -336,11 +367,12 @@ const pack=[
   ],
   "file": "scenes/lookup.bin",
   "cover": "scenes/lookup.webp",
-  "size": 987133,
-  "version": "5c353187ad10"
+  "size": 1383525,
+  "version": "303f8c71c81b"
  },
  {
   "name": "Half a Heart",
+  "gripIndex": 33,
   "capacity": 2,
   "items": [
    {
@@ -352,27 +384,12 @@ const pack=[
   ],
   "file": "scenes/hearts.bin",
   "cover": "scenes/hearts.webp",
-  "size": 1398074,
-  "version": "d6f2995f37bc"
- },
- {
-  "name": "Wrong End",
-  "capacity": 2,
-  "items": [
-   {
-    "left": "iron_pickaxe"
-   },
-   {
-    "right": "iron_pickaxe"
-   }
-  ],
-  "file": "scenes/tunnels.bin",
-  "cover": "scenes/tunnels.webp",
-  "size": 893669,
-  "version": "823a7ba904f2"
+  "size": 1506207,
+  "version": "3adfa4111fc7"
  },
  {
   "name": "Double Take",
+  "gripIndex": 35,
   "capacity": 2,
   "items": [
    {},
@@ -380,11 +397,12 @@ const pack=[
   ],
   "file": "scenes/mirror.bin",
   "cover": "scenes/mirror.webp",
-  "size": 1075787,
-  "version": "543d885f74e5"
+  "size": 1765340,
+  "version": "5ea854011c63"
  },
  {
   "name": "Missed the Boat",
+  "gripIndex": 36,
   "capacity": 2,
   "items": [
    {},
@@ -392,11 +410,12 @@ const pack=[
   ],
   "file": "scenes/dock.bin",
   "cover": "scenes/dock.webp",
-  "size": 2393639,
-  "version": "eb09b145df3d"
+  "size": 3023563,
+  "version": "d6af48f9f329"
  },
  {
   "name": "One Bed Short",
+  "gripIndex": 37,
   "capacity": 2,
   "items": [
    {},
@@ -404,11 +423,12 @@ const pack=[
   ],
   "file": "scenes/bedtime.bin",
   "cover": "scenes/bedtime.webp",
-  "size": 1505763,
-  "version": "b5afdda78519"
+  "size": 1584722,
+  "version": "70cf135ab01f"
  },
  {
   "name": "Trade Offer",
+  "gripIndex": 38,
   "capacity": 2,
   "items": [
    {
@@ -420,11 +440,12 @@ const pack=[
   ],
   "file": "scenes/market.bin",
   "cover": "scenes/market.webp",
-  "size": 1151193,
-  "version": "65bf299aff03"
+  "size": 1517145,
+  "version": "aefbfdd08b40"
  },
  {
   "name": "Hold the Ladder",
+  "gripIndex": 39,
   "capacity": 2,
   "items": [
    {},
@@ -432,11 +453,12 @@ const pack=[
   ],
   "file": "scenes/ladder.bin",
   "cover": "scenes/ladder.webp",
-  "size": 1914773,
-  "version": "421986bab791"
+  "size": 2108926,
+  "version": "e84ba705b9c4"
  },
  {
   "name": "Photo Finish",
+  "gripIndex": 40,
   "capacity": 2,
   "items": [
    {
@@ -448,11 +470,12 @@ const pack=[
   ],
   "file": "scenes/finish.bin",
   "cover": "scenes/finish.webp",
-  "size": 1487352,
-  "version": "bad15411e29d"
+  "size": 1783526,
+  "version": "250625eb41c3"
  },
  {
   "name": "Save Me a Seat",
+  "gripIndex": 41,
   "capacity": 2,
   "items": [
    {
@@ -464,15 +487,16 @@ const pack=[
   ],
   "file": "scenes/swing.bin",
   "cover": "scenes/swing.webp",
-  "size": 1894497,
-  "version": "fa640d7ea312"
+  "size": 2071123,
+  "version": "5f51cbd14f4f"
  }
 ];
 const letters={"0":[5,14,17,25,21,19,17,14,0],"1":[5,4,6,4,4,4,4,31,0],"2":[5,14,17,16,12,2,17,31,0],"3":[5,14,17,16,12,16,17,14,0],"4":[5,24,20,18,17,31,16,16,0],"5":[5,31,1,15,16,16,17,14,0],"6":[5,12,2,1,15,17,17,14,0],"7":[5,31,17,16,8,4,4,4,0],"8":[5,14,17,17,14,17,17,14,0],"9":[5,14,17,17,30,16,8,6,0]," ":[3,0,0,0,0,0,0,0,0],"!":[1,1,1,1,1,1,0,1,0],"\"":[3,5,5,0,0,0,0,0,0],"#":[5,10,10,31,10,31,10,10,0],"$":[5,4,30,1,14,16,15,4,0],"%":[5,17,9,8,4,2,18,17,0],"&":[5,4,10,4,22,13,9,22,0],"'":[1,1,1,0,0,0,0,0,0],"(":[3,4,2,1,1,1,2,4,0],")":[3,1,2,4,4,4,2,1,0],"*":[3,5,2,5,0,0,0,0,0],"+":[5,0,4,4,31,4,4,0,0],",":[1,0,0,0,0,0,0,1,1],"-":[5,0,0,0,31,0,0,0,0],".":[1,0,0,0,0,0,0,1,0],"/":[5,16,8,8,4,2,2,1,0],":":[1,0,0,1,0,0,0,1,0],";":[1,0,0,1,0,0,0,1,1],"\u003c":[4,8,4,2,1,2,4,8,0],"=":[5,0,0,31,0,0,31,0,0],">":[4,1,2,4,8,4,2,1,0],"?":[5,14,17,16,8,4,0,4,0],"@":[6,0,30,33,45,37,61,1,30],"A":[5,14,17,31,17,17,17,17,0],"B":[5,15,17,15,17,17,17,15,0],"C":[5,14,17,1,1,1,17,14,0],"D":[5,15,17,17,17,17,17,15,0],"E":[5,31,1,7,1,1,1,31,0],"F":[5,31,1,7,1,1,1,1,0],"G":[5,30,1,25,17,17,17,14,0],"H":[5,17,17,31,17,17,17,17,0],"I":[3,7,2,2,2,2,2,7,0],"J":[5,16,16,16,16,16,17,14,0],"K":[5,17,9,7,9,17,17,17,0],"L":[5,1,1,1,1,1,1,31,0],"M":[5,17,27,21,17,17,17,17,0],"N":[5,17,19,21,25,17,17,17,0],"O":[5,14,17,17,17,17,17,14,0],"P":[5,15,17,15,1,1,1,1,0],"Q":[5,14,17,17,17,17,9,22,0],"R":[5,15,17,15,17,17,17,17,0],"S":[5,30,1,14,16,16,17,14,0],"T":[5,31,4,4,4,4,4,4,0],"U":[5,17,17,17,17,17,17,14,0],"V":[5,17,17,17,17,10,10,4,0],"W":[5,17,17,17,17,21,27,17,0],"X":[5,17,10,4,10,17,17,17,0],"Y":[5,17,10,4,4,4,4,4,0],"Z":[5,31,16,8,4,2,1,31,0],"[":[3,7,1,1,1,1,1,7,0],"\\":[5,1,2,2,4,8,8,16,0],"]":[3,7,4,4,4,4,4,7,0],"^":[5,4,10,17,0,0,0,0,0],"_":[5,0,0,0,0,0,0,0,31],"`":[2,1,2,0,0,0,0,0,0],"a":[5,0,0,14,16,30,17,30,0],"b":[5,1,1,13,19,17,17,15,0],"c":[5,0,0,14,17,1,17,14,0],"d":[5,16,16,22,25,17,17,30,0],"e":[5,0,0,14,17,31,1,30,0],"f":[4,12,2,15,2,2,2,2,0],"g":[5,0,0,30,17,17,30,16,15],"h":[5,1,1,13,19,17,17,17,0],"i":[1,1,0,1,1,1,1,1,0],"j":[5,16,0,16,16,16,17,17,14],"k":[4,1,1,9,5,3,5,9,0],"l":[2,1,1,1,1,1,1,2,0],"m":[5,0,0,11,21,21,17,17,0],"n":[5,0,0,15,17,17,17,17,0],"o":[5,0,0,14,17,17,17,14,0],"p":[5,0,0,13,19,17,15,1,1],"q":[5,0,0,22,25,17,30,16,16],"r":[5,0,0,13,19,1,1,1,0],"s":[5,0,0,30,1,14,16,15,0],"t":[3,2,2,7,2,2,2,4,0],"u":[5,0,0,17,17,17,17,30,0],"v":[5,0,0,17,17,17,10,4,0],"w":[5,0,0,17,17,21,21,30,0],"x":[5,0,0,17,10,4,10,17,0],"y":[5,0,0,17,17,17,30,16,15],"z":[5,0,0,31,8,4,2,31,0],"{":[3,4,2,2,1,2,2,4,0],"|":[1,1,1,1,1,1,1,1,0],"}":[3,1,2,2,4,2,2,1,0],"~":[6,38,25,0,0,0,0,0,0]}, $=id=>document.getElementById(id);
 const blank=(off=false)=>({skin:null,arm:'classic',name:'',tag:'',off});
 const people=Array.from({length:10},()=>blank());
 let now=null,sceneIndex=-1,hitmap,hot=-1,slotIndex=0,seq=0;
-let layouts=null,partners=[0,1],paired=false;
+let layouts=null,take='group';
+const poseHistory=new Map();
 // A scene uses a view of the saved roster. Changing the size never
 // truncates the roster or changes a player's saved gear and name.
 const lineup={1:[0],2:[0,1],10:people.map((_,i)=>i)};
@@ -481,25 +505,7 @@ const sceneCapacity=s=>s?.capacity||10;
 const slots=()=>lineup[layouts?.group.players.length||10];
 const castHere=()=>slots().map(i=>people[i]);
 function syncLineup(){
- const box=$('lineup'),order=slots();
- box.hidden=order.length===10;box.replaceChildren();
- if(!box.hidden)order.forEach((slot,j)=>{
-  const sel=document.createElement('select');
-  sel.setAttribute('aria-label',order.length===1?'Solo player':'Player in position '+(j+1));
-  for(let i=0;i<people.length;i++){
-   const p=people[i],label=p.skin?(p.tag||p.name||'Skin'):'Empty';
-   sel.add(new Option((i+1)+' · '+label+(p.off?' (hidden)':''),i))
-  }
-  sel.value=slot;
-  sel.onchange=()=>{
-   const next=Number(sel.value),other=order.indexOf(next);
-   if(other!==-1)order[other]=order[j];
-   order[j]=next;
-   if(order.length===2)partners=order.slice();
-   refresh()
-  };
-  box.append(sel)
- });
+ const order=slots();
  $('many').hidden=order.length===1;
  $('clear').textContent=order.length===10?'Clear skins':order.length===2?'Clear both':'Clear skin';
  $('restoreAll').textContent=order.length===10?'Restore all players':'Restore';
@@ -524,7 +530,7 @@ function presentStage(){
 const rail=$('themes');
 const controls=document.createElement('div');
 controls.className='railBar';
-controls.innerHTML='<div role="group" class="sizes" aria-label="Players in scene"><button type="button" data-size="1">Solo</button><button type="button" data-size="2">Duo</button><button type="button" data-size="10">Group</button></div><div class="railNav"><button type="button" id="railPrev" aria-label="Previous locations">‹</button><button type="button" id="railNext" aria-label="Next locations">›</button></div>';
+controls.innerHTML='<div role="group" class="sizes" aria-label="Players in scene"><button type="button" data-size="1">Solo</button><button type="button" data-size="2">Duo</button><button type="button" data-size="10">Group</button></div><div class="railNav"><button type="button" id="railPrev" aria-label="Previous locations">&lsaquo;</button><button type="button" id="railNext" aria-label="Next locations">&rsaquo;</button></div>';
 rail.before(controls);
 rail.tabIndex=0;rail.setAttribute('aria-label','Locations');rail.setAttribute('role','region');
 const sizeButtons=[...controls.querySelectorAll('[data-size]')];
@@ -566,88 +572,48 @@ for(const b of sizeButtons)b.onclick=()=>{
 };
 presetItems.onchange=redraw;
 
-// Swap the occupied poses, keeping each roster entry and its equipment together.
-const seating=new Map(),swapButton=$('swapPlayers');
-let swapping=false,firstSwap=-1;
-function swapMode(on){
- swapping=on;firstSwap=-1;refresh()
+// The menu is attached to the pose. Its value always refers to a saved
+// player, including their name tag, model, armor and hand settings.
+const seating=new Map();
+function savedSkinMenu(player){
+ const menu=document.createElement('select');
+ menu.className='savedSkin';
+ menu.setAttribute('aria-label','Saved skin for position '+(player.spot+1));
+ const order=now.players.slice().sort((a,b)=>a.spot-b.spot).map(p=>p.slot);
+ for(const [i,p] of people.entries()){
+  const title=p.skin?p.name.replace(/\.png$/i,'')||p.tag:'Empty';
+  const name=(i+1)+'. '+title+(p.off?' (hidden)':'');
+  menu.add(new Option(name,i))
+ }
+ menu.value=String(player.slot);
+ menu.title=menu.selectedOptions[0].text;
+ menu.onchange=()=>{
+  const next=Number(menu.value),prev=player.slot,other=order.indexOf(next);
+  if(other>=0)order[other]=prev;
+  order[player.spot]=next;
+  if(order.length===10)seating.set(sceneIndex,order);
+  else lineup[order.length]=order;
+  refresh();
+  alertText(other<0?'Player '+(next+1)+' selected.':'Swapped players '+(prev+1)+' and '+(next+1)+'.')
+ };
+ return menu
 }
-function swapControls(){
- const solo=slots().length===1;
- if(solo)swapping=false;
- swapButton.hidden=solo;
- swapButton.disabled=castHere().filter(p=>!p.off).length<2&&!swapping;
- swapButton.setAttribute('aria-pressed',String(swapping));
- swapButton.textContent=swapping?'Cancel swap':'Swap positions';
- $('hint').textContent=swapping?firstSwap<0?'Choose the first player.':'Player '+(firstSwap+1)+' selected. Choose another player.':'Click a player or drop a PNG onto them.'
-}
-function choosePosition(i){
- if(i<0||people[i].off)return;
- if(firstSwap<0||firstSwap===i){firstSwap=firstSwap===i?-1:i;refresh();return}
- const a=firstSwap,b=i;
- const order=now.players.slice().sort((p,q)=>p.spot-q.spot).map(p=>p.slot===a?b:p.slot===b?a:p.slot);
- if(order.length===2)lineup[2]=order;
- else seating.set(sceneIndex,order);
- if(paired)partners=now.pair.map(n=>order[n-1]);
- swapping=false;firstSwap=-1;
- refresh();alertText('Swapped players '+(a+1)+' and '+(b+1)+'.')
-}
-swapButton.onclick=()=>swapMode(!swapping);
-document.addEventListener('keydown',e=>{if(swapping&&e.key==='Escape')swapMode(false)});
-$('roster').addEventListener('click',e=>{
- if(!swapping)return;
- const row=e.target.closest('.slot');
- if(row){e.preventDefault();e.stopPropagation();choosePosition(Number(row.dataset.slot))}
-},true);
 
-const pairFields=[$('partnerA'),$('partnerB')];
-function isPartner(i){return paired&&partners.includes(i)}
+const takeButtons=Array.from($('poseChoices').children);
+for(const b of takeButtons)b.onclick=()=>{
+ if(!layouts||!$('wait').hidden)return;
+ take=b.dataset.take;
+ poseHistory.set(sceneIndex,take);refresh()
+};
 function applyLayout(){
  if(!layouts)return;
- const active=slots().filter(i=>!people[i].off);
- if(layouts.couple&&(active.length<2||partners.some(i=>people[i].off)))$('couple').checked=false;
- $('couple').disabled=!layouts.couple||active.length<2;
- $('pairPanel').hidden=!layouts.couple;
- paired=!!layouts.couple&&$('couple').checked;
- $('pairChoices').hidden=!paired;$('pairHint').hidden=paired;
- $('pairHint').textContent=active.length<2?'Restore two players to enable this pose.':'Choose two players to pose together.';
- $('pairPanel').classList.toggle('active',paired);
- now=paired?layouts.couple:layouts.group;
- const order=(seating.get(sceneIndex)||slots()).slice();
- if(order.length===2&&!partners.every(i=>order.includes(i)))partners=order.slice();
- if(paired){
-  now.pair.forEach((num,j)=>{
-   const other=order.indexOf(partners[j]),anchor=num-1;
-   [order[other],order[anchor]]=[order[anchor],order[other]]
-  });
-  pairFields.forEach((el,j)=>{
-   el.replaceChildren();
-   for(const i of active){
-    const tag=people[i].tag?.trim();
-    el.add(new Option(tag?(i+1)+' · '+tag:'Player '+(i+1),String(i)));
-   }
-   el.value=String(partners[j])
-  })
- }
+ now=layouts[take];
+ for(const b of takeButtons)b.setAttribute('aria-pressed',String(b.dataset.take===take));
+ const order=seating.get(sceneIndex)||slots();
  for(const p of now.players){
   p.slot=order[p.spot];p.role='Player '+(p.slot+1)
  }
 }
-$('couple').onchange=()=>{
- if($('couple').checked){
-  const available=slots().filter(i=>!people[i].off);
-  const full=available.filter(i=>people[i].skin);
-  if(partners.some(i=>!available.includes(i))||full.some(i=>!partners.includes(i))&&partners.some(i=>!people[i].skin))
-   partners=[...full,...available.filter(i=>!people[i].skin)].slice(0,2)
- }
- refresh()
-};
-pairFields.forEach((el,j)=>el.onchange=()=>{
- const chosen=Number(el.value);
- if(chosen===partners[1-j])partners[1-j]=partners[j];
- partners[j]=chosen;refresh()
-});
-$('hearts').onchange=()=>{$('heartKind').disabled=!$('hearts').checked;redraw()};$('heartKind').onchange=redraw;
 function canvas(w,h){let c=document.createElement('canvas');c.width=w;c.height=h;return c}
 function alertText(s){$('status').textContent=s}
 function picture(url){return new Promise((ok,fail)=>{let im=new Image();im.onload=()=>ok(im);im.onerror=()=>fail(Error('Could not read this image. Choose a skin PNG.'));im.src=url})}
@@ -696,7 +662,7 @@ function armorTex(tier,legs,x,y,dye,pattern,inlay){
 // A placement override belongs to this scene and pose, not to every
 // subsequent pose where the same player may have a different arm angle.
 function gripKey(slot=gearSlot){
- return sceneIndex+'/'+(now===layouts.couple?'pair':'group')+'/'+now.players.find(p=>p.slot===slot).spot
+ return (pack[sceneIndex].gripIndex??sceneIndex)+'/'+take+'/'+now.players.find(p=>p.slot===slot).spot
 }
 const defaultGrip=[0,0,0,0,0,0];
 function gripAt(eq,hand,slot=gearSlot){return eq[hand+'Grip'][gripKey(slot)]||defaultGrip}
@@ -1088,7 +1054,6 @@ $('openGear').onclick=()=>{
  openGear(filled??slots().find(i=>!people[i].off))
 };
 
-
 // Skin pixels are local browser data. Save normalized textures, never files,
 // account responses, image URLs, canvas elements or renderer caches.
 function restoredGear(saved){
@@ -1102,7 +1067,7 @@ function restoredGear(saved){
   if(typeof saved[hand]==='string'&&Object.hasOwn(kit.held,saved[hand]))result[hand]=saved[hand];
   const key=hand+'Grip';
   for(const [pose,values] of Object.entries(saved[key]||{})){
-   if(/^\d+\/(group|pair)\/\d$/.test(pose)&&Array.isArray(values)&&values.length===6&&
+   if(/^\d+\/(group|reaction|camera)\/\d$/.test(pose)&&Array.isArray(values)&&values.length===6&&
       values.every((n,i)=>Number.isFinite(n)&&Math.abs(n)<=(i<3?6:180)))result[key][pose]=values
   }
  }
@@ -1237,7 +1202,7 @@ const playerMemory=(()=>{
 })();
 
 async function openScene(i,alternate=false,plate=null,data=pack[i]){
-  let scene=alternate?data.couple:data,m=scene.manifest,src=alternate?{...data.files,...scene.files}:scene.files;
+  let scene=alternate?data[alternate]:data,m=scene.manifest,src=alternate?{...data.files,...scene.files}:scene.files;
   function img(file){return picture('data:image/'+(file.endsWith('webp')?'webp':'png')+';base64,'+src[file])}
   const raw=bytes(src[m.mesh.file]),q=bytes(src[m.positions.file]),header=new DataView(q.buffer);
   const [bg,mf,pf]=await Promise.all([plate||img(m.background),unpack(raw,20),unpack(q,36)]);
@@ -1259,7 +1224,7 @@ async function openScene(i,alternate=false,plate=null,data=pack[i]){
     return {pinX,pinY,spot:slot,slot,parts:p.parts,atlas:pixels(a),aw:a.width,shadow:pixels(b),sw:b.width,sh:b.height,x:(x0+x1)/2,y:(y0+y1)/2,head:{x0,y0,x1,y1},role:'Player '+(slot+1)}
   }));
   const zMin=header.getFloat32(24,true),zFactor=header.getFloat32(32,true)/(header.getFloat32(28,true)-zMin);
-  return {bg,tri,pos,players,mapping,name:scene.name,pair:scene.pair,rig:scene.rig,zMin,zFactor}
+  return {bg,tri,pos,players,mapping,name:scene.name,rig:scene.rig,zMin,zFactor}
 }
 
 // Match the four corners of a skin pixel across Blender's two UV layers.
@@ -1445,44 +1410,11 @@ function drawStage(target,save=false){
   }
   ctx.putImageData(dst,0,start)
  }
- const heartBoxes=paired&&$('hearts').checked?drawHearts(ctx,shown):[];
- if($('tags').checked)drawNames(ctx,shown,heartBoxes)
+ if($('tags').checked)drawNames(ctx,shown)
 }
-const sprites={"hud":[[null,null,"#000000","#000000",null,"#000000","#000000",null,null],[null,"#000000","#ff1313","#ff1313","#000000","#ff1313","#ff1313","#000000",null],["#000000","#ff1313","#ffc8c8","#ff1313","#ff1313","#ff1313","#ff1313","#ff1313","#000000"],["#000000","#ff1313","#ff1313","#ff1313","#ff1313","#ff1313","#ff1313","#ff1313","#000000"],["#000000","#bb1313","#ff1313","#ff1313","#ff1313","#ff1313","#ff1313","#bb1313","#000000"],[null,"#000000","#bb1313","#ff1313","#ff1313","#ff1313","#bb1313","#000000",null],[null,null,"#000000","#bb1313","#ff1313","#bb1313","#000000",null,null],[null,null,null,"#000000","#bb1313","#000000",null,null,null],[null,null,null,null,"#000000",null,null,null,null]],"particle":[[null,null,null,null,null,null,null,null],[null,"#d32a2a","#d32a2a",null,null,"#d32a2a","#d32a2a",null],["#d32a2a","#ff8484","#f06c6c","#d32a2a","#d32a2a","#9e1a1a","#9e1a1a","#891414"],["#d32a2a","#f06c6c","#d32a2a","#9e1a1a","#9e1a1a","#9e1a1a","#9e1a1a","#891414"],["#d32a2a","#d32a2a","#9e1a1a","#9e1a1a","#9e1a1a","#9e1a1a","#891414","#891414"],[null,"#d32a2a","#9e1a1a","#9e1a1a","#9e1a1a","#891414","#891414",null],[null,null,"#891414","#891414","#891414","#891414",null,null],[null,null,null,"#891414","#891414",null,null,null]]};
-function drawHearts(ctx,shown){
- const pair=shown.filter(p=>isPartner(p.slot));
- if(pair.length!==2)return [];
- const [a,b]=pair.sort((p,q)=>p.x-q.x),factor=ctx.canvas.width/3840;
- const grid=sprites[$('heartKind').value];
- const center=(a.x+b.x)/2,unit=Math.min(13,Math.max(8,(a.head.x1-a.head.x0+b.head.x1-b.head.x0)/36));
- const high=Math.min(a.head.y0,b.head.y0),blocked=shown.flatMap(p=>[p.head,{x0:p.pinX-62,x1:p.pinX+62,y0:p.pinY-62,y1:p.pinY+62}]);
- let best=null;
- for(let single of [false,true])for(let size of [1,.82,.66,.56])for(let dy of [0,-4,3,-8,8,-15])for(let dx of [0,4,-4,8,-8,12,-12,17,-17,22,-22,28,-28]){
-  const u=unit*size,x=center+dx*u,y=high+(dy-6.2)*u;
-  const w=single?5.5:12.4;
-  const box={x0:x-w*u,y0:y-(single?5.6:8.6)*u,x1:x+w*u,y1:y+5.5*u};
-  if(box.y0<5||box.x0<4||box.x1>3836||box.y1>2155)continue;
-  const occupied=blocked.some(h=>h.x1>box.x0&&h.x0<box.x1&&h.y1>box.y0&&h.y0<box.y1);
-  const score=(occupied?2000:0)+Math.abs(dy)+Math.abs(dx)*1.15+(1-size)*32+(single?11:0);
-  if(!best||best.score>score)best={x,y,u,box,score,single}
- }
- if(!best)return [];
- function heart(x,y,size){
-  const px=q=>Math.round(q*factor);
-  grid.forEach((row,j)=>{for(let i=0;i<row.length;i++)if(row[i]){
-   ctx.fillStyle=row[i];
-   const l=x+(i-grid.length/2)*size,t=y+(j-grid.length/2)*size;
-   ctx.fillRect(px(l),px(t),px(l+size)-px(l),px(t+size)-px(t))
-  }})
- }
- const {x,y,u,box}=best;
- heart(x,y,u);
- if(!best.single){heart(x-8.3*u,y-3.4*u,.61*u);heart(x+8.1*u,y-4.8*u,.73*u)}
- return [box]
-}
-function drawNames(ctx,shown,heartBoxes){
+function drawNames(ctx,shown){
  const factor=ctx.canvas.width/3840;
- const blocked=[...shown.map(p=>p.head),...heartBoxes],placed=[];
+ const blocked=[...shown.map(p=>p.head)],placed=[];
  const overlaps=(a,b)=>a.x0<b.x1+9&&a.x1>b.x0-9&&a.y0<b.y1+9&&a.y1>b.y0-9;
  for(let p of [...shown].sort((a,b)=>a.y-b.y)){
   const name=people[p.slot].tag?.trim();
@@ -1663,7 +1595,7 @@ async function add(files,i){
 function highlight(i){
  if(i===hot)return;hot=i;
  const p=now?.players.find(p=>p.slot===i);
- if(!swapping)$('hint').textContent=p?p.role+(people[p.slot].tag?' · '+people[p.slot].tag:''):'Click a player or drop a PNG onto them.';
+ $('hint').textContent=p?p.role+(people[p.slot].tag?' · '+people[p.slot].tag:''):'Click a player or drop a PNG onto them.';
  for(let el of document.querySelectorAll('[data-slot]'))el.classList.toggle('hot',Number(el.dataset.slot)===i)
 }
 function findSlot(e){
@@ -1682,11 +1614,12 @@ function refresh(){
  $('openGear').disabled=castHere().every(p=>p.off);
  gearIcon($('openGear').querySelector('canvas'),'diamond_pickaxe');
  $('roster').replaceChildren();$('pins').replaceChildren();
- syncLineup();swapControls();
- slots().forEach(i=>{
+ syncLineup();
+ const showNames=slots().length<10||people.some(p=>p.skin);
+ now.players.slice().sort((a,b)=>a.spot-b.spot).forEach(({slot:i})=>{
   const user=people[i];
   let p=now.players.find(x=>x.slot===i),row=document.createElement('div');row.className='slot';row.dataset.slot=i;
-  row.classList.toggle('together',isPartner(i));row.classList.toggle('chosen',swapping&&firstSwap===i);
+  row.classList.toggle('hasMenu',showNames);
   row.innerHTML='<button class="slotname"><span class="num"></span><span class="copy"><b></b><small></small></span></button>';
   row.querySelector('.num').append(user.skin&&!user.off?user.skin.icon:String(i+1).padStart(2,'0'));
   row.querySelector('b').textContent=p.role;
@@ -1694,6 +1627,12 @@ function refresh(){
   let pick=row.querySelector('.slotname');
   pick.title='Choose a skin for '+p.role;pick.setAttribute('aria-label',pick.title);
   pick.onclick=()=>choose(i);
+  if(showNames){
+   pick.querySelector('.copy').hidden=true;
+   const box=document.createElement('div');box.className='assignment';
+   const menu=savedSkinMenu(p);
+   box.append(menu);row.append(box)
+  }
   if(user.off){
    row.classList.add('inactive');
    let restore=document.createElement('button');restore.className='restore';restore.textContent='Restore';
@@ -1710,9 +1649,9 @@ function refresh(){
    const details=document.createElement('div'),label=document.createElement('label'),tag=document.createElement('input');
    details.className='details';label.textContent=(i+1)+' · Name tag';tag.id=label.htmlFor='tag-'+i;
    tag.value=user.tag;tag.maxLength=16;tag.className='tagname';tag.placeholder='No tag';cleanInput(tag);
-   tag.oninput=()=>{user.tag=tag.value;playerMemory.save();if(isPartner(i)){for(const field of pairFields){const opt=Array.from(field.options).find(o=>Number(o.value)===i);if(opt)opt.textContent=user.tag.trim()?(i+1)+' · '+user.tag.trim():p.role}}requestAnimationFrame(redraw)};
-   tag.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();tag.blur();redraw()}};details.append(label,tag);row.append(details);
-   let sel=document.createElement('select');sel.setAttribute('aria-label','Arm style for player '+(i+1));sel.innerHTML='<option value="classic">Classic</option><option value="slim">Slim</option>';sel.value=user.arm;
+   tag.oninput=()=>{user.tag=tag.value;playerMemory.save();requestAnimationFrame(redraw)};
+   tag.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();tag.blur();redraw()}};details.append(label,tag);row.querySelector('.assignment').append(details);
+   let sel=document.createElement('select');sel.className='armStyle';sel.setAttribute('aria-label','Arm style for player '+(i+1));sel.innerHTML='<option value="classic">Classic</option><option value="slim">Slim</option>';sel.value=user.arm;
    sel.onchange=()=>{user.arm=sel.value;playerMemory.save();redraw()};row.append(sel)
   }else{
    const plus=document.createElement('button');plus.className='add key';plus.textContent='+';
@@ -1727,10 +1666,9 @@ function refresh(){
   row.ondragover=e=>{e.preventDefault();highlight(i)};row.ondragleave=()=>highlight(-1);
   row.ondrop=e=>{e.preventDefault();highlight(-1);add(e.dataTransfer.files,i)};
   $('roster').append(row);
-  if(!user.off&&(swapping||!user.skin&&$('guides').checked)){
-   let pin=document.createElement('button');pin.className='pin';pin.dataset.slot=i;pin.textContent=i+1;pin.classList.toggle('chosen',swapping&&firstSwap===i);
-   pin.classList.toggle('together',isPartner(i));
-   pin.style.left=p.pinX/38.4+'%';pin.style.top=p.pinY/21.6+'%';pin.title=p.role+(people[p.slot].tag?' · '+people[p.slot].tag:'');pin.setAttribute('aria-label',(swapping?'Swap position of ':'Choose a skin for ')+p.role);$('pins').append(pin)
+  if(!user.off&&!user.skin&&$('guides').checked){
+   let pin=document.createElement('button');pin.className='pin';pin.dataset.slot=i;pin.textContent=i+1;
+   pin.style.left=p.pinX/38.4+'%';pin.style.top=p.pinY/21.6+'%';pin.title=p.role+(people[p.slot].tag?' · '+people[p.slot].tag:'');pin.setAttribute('aria-label','Choose a skin for '+p.role);$('pins').append(pin)
   }
  });
  hot=-2;highlight(-1);redraw()
@@ -1752,11 +1690,12 @@ async function switchScene(i,focus=false){
   if(n!==seq)return;
   const [result,room]=await Promise.all([openScene(i,false,null,data),unpackSetDepth(data.setDepth)]);
   result.setDepth=room;
-  const couple=data.couple?await openScene(i,true,result.bg,data):null;
+  const [reaction,camera]=await Promise.all(['reaction','camera'].map(key=>openScene(i,key,result.bg,data)));
   if(n!==seq)return;
-  if(couple)couple.setDepth=room;
+  reaction.setDepth=camera.setDepth=room;
   if(draftGear)closeGear(false);
-  swapping=false;firstSwap=-1;layouts={group:result,couple};now=result;sceneIndex=i;
+  layouts={group:result,reaction,camera};sceneIndex=i;
+  take=poseHistory.get(i)||'group';now=layouts[take];
   lastScene.set(sceneCapacity(pack[i]),i);showRail(i);
   if(pack[i].file&&(i||location.hash)){
     try{history.replaceState(history.state,'',sceneHash(pack[i]))}catch{}
@@ -1792,7 +1731,7 @@ function clearPlayers(slot=null){
 }
 $('clear').onclick=()=>clearPlayers();
 $('many').onclick=()=>{if(now)choose(-1)};
-$('stage').onclick=e=>{if(!now)return;let i=findSlot(e);if(swapping)choosePosition(i);else if(i>=0)choose(i)};
+$('stage').onclick=e=>{if(!now)return;let i=findSlot(e);if(i>=0)choose(i)};
 $('stage').onpointermove=e=>{let i=findSlot(e);$('stage').style.cursor=i<0?'default':'pointer';highlight(i)};
 $('stage').onpointerleave=()=>highlight(-1);
 $('stage').ondragover=e=>{e.preventDefault();$('stage').classList.add('drag');highlight(findSlot(e))};
@@ -1806,7 +1745,7 @@ $('save').onclick=async()=>{
  try{
   await new Promise(ok=>setTimeout(ok,50));
   let c=canvas(3840,2160);drawStage(c,true);
-  let filename=now.name.replaceAll(' ','-')+'-4K.png';
+  let filename=now.name.replaceAll(' ','-')+(take==='group'?'':'-'+take)+'-4K.png';
   const blob=await new Promise(ok=>c.toBlob(ok,'image/png'));
   if(!blob)throw Error('PNG export failed. Try another browser.');
   const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download=filename;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),45000);

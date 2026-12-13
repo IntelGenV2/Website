@@ -18,12 +18,12 @@
 .btn:hover:not(:disabled), .key:hover, .slot .add:hover { filter:brightness(1.07); }
 .studio .icon, #save svg { width:18px; height:18px; flex:none; }
 .layout { display:grid; grid-template-columns:minmax(0,1fr) clamp(335px,26%,405px); gap:clamp(10px,1.2vw,21px); align-items:start; }
-.workspace, .players, .editor, .scenes, .card, .slotname, .details, .copy, #pairChoices, .linked { min-width:0; }
+.workspace, .players, .editor, .scenes, .card, .slotname, .details, .copy { min-width:0; }
 .editor, .scenes { padding:clamp(22px,2.35vw,40px) 4% clamp(37px,3.6vw,62px); }
 .editor-head, .between, .caption, .appBar, .tools, .line, .toggle, .slot, .slotname,
-.settings, .coupling, .linked, #pairChoices { display:flex; align-items:center; gap:10px; }
+.settings { display:flex; align-items:center; gap:10px; }
 .editor-head, .between, .caption, .appBar { justify-content:space-between; }
-.editor-head, .caption, .settings, .appBar, .coupling, #pairChoices { flex-wrap:wrap; }
+.editor-head, .caption, .settings, .appBar { flex-wrap:wrap; }
 .editor-head { margin:0 0 clamp(12px,1vw,18px); }
 .studio .page-title { font-size:clamp(20px,2.1vw,34px); }
 .tools { gap:6px; }
@@ -36,27 +36,19 @@
   display:grid; place-items:center; background:#141213da; border:1px solid #fff9; border-radius:4px;
   color:white; font:clamp(9px,.85vw,13px)/1 var(--font-display); box-shadow:0 2px 0 #0006;
 }
-#pins .pin.together { background:#7b2343; border-color:#ffd5de; }
 #pins .pin:is(:focus-visible,:hover,.hot) { color:var(--ink); background:var(--red-bright); border-color:var(--ink); }
 #pins .pin:focus-visible { outline-color:white; }
-.caption, .coupling, .settings { font-size:15px; }
+.caption, .settings { font-size:15px; }
 .caption { padding:16px 0 12px; }
 .minor, .detailsText, .help, .details label { color:#39373e; }
 #hint { min-width:0; overflow-wrap:anywhere; }
 .toggle { cursor:pointer; gap:7px; white-space:nowrap; }
 .toggle input { width:17px; height:17px; margin:0; accent-color:#433e43; cursor:pointer; }
-.coupling { border-top:1px solid var(--line); padding-top:12px; gap:12px; }
-.coupling.active .mainSwitch { color:#791937; }
-.coupling input { accent-color:#901a41; }
-#pairChoices { flex:1 1 360px; }
-.linked { flex:1 1 234px; gap:6px; }
 select, #skinSearch, .tagname {
   font:15px/1.3 var(--text); min-width:0; padding:6px; color:var(--ink); background:var(--paper);
   border:1px solid #858079; border-radius:2px;
 }
 select { cursor:pointer; }
-.linked select { flex:1; }
-#heartKind { font-size:14px; }
 .scenes { margin-top:clamp(12px,1.1vw,22px); }
 #sceneName, .counter { font:clamp(10px,.85vw,13px)/1.5 var(--font-display); text-align:right; }
 .cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px 12px; margin:16px 0; }
@@ -93,8 +85,6 @@ select { cursor:pointer; }
 .slot .remove:hover, .close:hover { color:#951929; }
 .slot.inactive { color:#605c5a; }
 .slot.inactive .num { background:#6a6668; }
-.slot.together .num { background:#802542; box-shadow:0 0 0 2px #802542; }
-.slot.together b, .slot.together .details label { color:#71223d; }
 .slot:is(:hover,.hot,:focus-within) .num { background:var(--orange); color:var(--ink); }
 .slot.filled .slotname { flex:0 0 34px; }
 .details { flex:1; }
@@ -134,7 +124,6 @@ dialog .btn { flex:none; }
   .slot { min-height:53px; }
   .tagname { font-size:16px; }
   .editor, .scenes { padding:23px 5% 30px; }
-  .linked { flex-basis:100%; }
 }
 @media (max-width:680px) {
   .studio { width:calc(100% - 16px); padding-top:10px; }
@@ -142,7 +131,7 @@ dialog .btn { flex:none; }
   .editor-head .page-title { flex-basis:100%; }
   .tools { flex:1; }
   .tools .btn { flex:1; padding-inline:6px; }
-  .caption, .coupling { gap:7px; font-size:14px; }
+  .caption { gap:7px; font-size:14px; }
   .cards { display:flex; gap:13px; scroll-snap-type:x proximity; overflow:auto; padding:5px 5px 12px; margin:8px -5px 2px; }
   .card { flex:none; width:39%; scroll-snap-align:center; }
   .scenes { padding:16px 5% 22px; margin-top:9px; }
@@ -303,7 +292,7 @@ html.portable {
 }
 .trimFields{margin-top:12px}.trimFields label{display:grid;gap:4px;font-size:14px;min-width:0}.trimFields select{width:100%}.gearExtras{flex-wrap:wrap;gap:9px}#capeControl[hidden]{display:none!important}
 
-.railBar,.sizes,.railNav,#lineup{display:flex;align-items:center;gap:6px;min-width:0}
+.railBar,.sizes,.railNav{display:flex;align-items:center;gap:6px;min-width:0}
 .railBar{justify-content:space-between;margin:14px 0 6px;flex-wrap:wrap}
 .railBar button,.studio .railBar button:not(.btn,.key,.close){margin:0;display:grid;place-items:center;color:inherit;padding:7px 13px;min-height:37px;background:transparent;border:1px solid currentColor;font:600 15px/1.1 inherit;cursor:pointer;border-radius:6px}
 .studio .railBar button:not(.btn,.key,.close){font:14px/1.15 var(--font-display);border:2px solid var(--ink);border-radius:0;box-shadow:0 2px 0 var(--ink)}
@@ -313,18 +302,39 @@ html.portable {
 .railBar button:disabled{opacity:.42}
 #themes{display:flex;flex-wrap:nowrap;max-width:100%;margin:8px 0 10px;gap:14px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding:5px 5px 12px;scroll-padding:5px;scrollbar-color:#a4773a40 transparent}
 #themes .card{flex:0 0 calc((100% - 42px)/4);min-width:0;text-align:left;scroll-snap-align:start;white-space:normal}
-#themes .card[hidden],#lineup[hidden],#presetLabel[hidden],#many[hidden]{display:none!important}
+#themes .card[hidden],#presetLabel[hidden],#many[hidden]{display:none!important}
 #themes .card:focus-visible,.railBar button:focus-visible{outline:3px solid #c86b0c;outline-offset:2px}
 #stage:focus{outline:none}
-#lineup{flex-wrap:wrap;margin:12px 0}
-#lineup select{min-width:0;flex:1 1 125px;max-width:100%;padding:6px}
 #presetLabel{margin:6px 0 9px}
 #skinSearch{min-width:0;width:100%;flex:1}
 @media(max-width:1100px){#themes .card{flex-basis:31%}}
 @media(max-width:700px){#themes .card{flex-basis:43%}.railBar button,.studio .railBar button:not(.btn,.key,.close){padding:6px 9px;font-size:13px}.studio .railNav button:not(.btn,.key,.close){font-size:21px;padding:0;width:30px}.railBar,.sizes,.railNav{gap:4px}}
 @media(max-width:360px){.railBar button,.studio .railBar button:not(.btn,.key,.close){padding:4px 7px}.railBar .railNav button,.studio .railNav button:not(.btn,.key,.close){padding:0;width:27px}}
+.slot.hasMenu .slotname{flex:0 0 34px}
+.assignment{display:grid;min-width:0;gap:4px;flex:1}
+.slot .savedSkin{min-width:0;width:100%;max-width:100%;text-overflow:ellipsis}
+.assignment .details{min-width:0;display:flex;align-items:center;gap:4px}
+.assignment .details label{font-size:0;display:block}
+.assignment .details label::before{content:"Tag";font-size:12px}
+.assignment .tagname{flex:1;min-width:0;width:100%}
+.slot .armStyle{max-width:74px}
+@media(max-width:420px){.slot .armStyle{max-width:64px}.slot.hasMenu .slotname{flex-basis:32px}.assignment .details label{position:absolute;clip-path:inset(50%)}}
 
-#swapPlayers{font-size:13px;padding:5px 9px;cursor:pointer}
-#swapPlayers[hidden]{display:none!important}
-#swapPlayers[aria-pressed=true],.pin.chosen,.slot.chosen .num{background:#ffcc70!important;color:#1b1a17!important;outline:2px solid #fff}
-#stage:focus{outline:none}#stage:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.railBar.poseBar{justify-content:flex-start;gap:14px;margin:12px 0 16px}
+.poseBar strong{font-size:14px}
+.slot.hasMenu.filled{display:grid;grid-template-columns:34px minmax(0,1fr) 68px 30px 30px;align-items:center;gap:5px}
+.slot.hasMenu.filled .assignment{display:contents}
+.slot.hasMenu.filled .slotname{grid-area:1/1/3/2}
+.slot.hasMenu.filled .savedSkin{grid-area:1/2/2/4;min-width:0;width:100%;max-width:none}
+.slot.hasMenu.filled .details{grid-area:2/2/3/3}
+.slot.hasMenu.filled .details label{position:absolute;clip-path:inset(50%)}
+.slot.hasMenu.filled .details input{min-width:0;width:100%}
+.slot.hasMenu.filled .armStyle{grid-area:2/3/3/4;width:100%;min-width:0}
+.slot.hasMenu.filled .editGear{grid-area:1/4/3/5}
+.slot.hasMenu.filled .remove{grid-area:1/5/3/6}
+@media(max-width:430px){.railBar.poseBar{gap:6px}.poseBar strong{font-size:12px}.slot.hasMenu.filled{gap:3px}}
+
+@media(max-width:430px){
+ .poseBar .sizes{flex:1 0 100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+ .poseBar button,.studio .poseBar button:not(.btn,.key,.close){min-width:0;padding:5px 1px;font-size:clamp(9px,3vw,12px)}
+}
