@@ -190,3 +190,83 @@ html.portable {
 .portable .btn { display:inline-flex; align-items:center; justify-content:center; gap:5px; padding:12px; font:bold 13px var(--text); }
 .portable .primary { background:var(--orange); }
 .portable .tab { padding:7px 10px; background:#434149; color:white; border-radius:3px; }
+
+/* Equipment editor, shared by the offline picker and IntelGen website. */
+#openGear{margin:0 0 12px;gap:9px;display:flex;align-items:center;justify-content:center}
+#openGear canvas,.editGear canvas,#gearSets canvas,.gearPick canvas{image-rendering:pixelated;display:block;width:24px;height:24px;flex:none}
+#openGear canvas{width:19px;height:19px}
+.slot .add.editGear,.studio .slot .add.editGear{padding:0;position:relative}
+.editGear canvas{width:20px;height:20px}
+.slot .editGear.equipped:after{position:absolute;content:"";bottom:2px;right:2px;background:#ffba3b;width:5px;height:5px;border:1px solid #392d21}
+#gearDialog{--edge:#41434d;--muted:#bcbfcb;--well:#15161d;--accent:#ffce73;--field:#22242c;width:min(855px,96vw);max-height:94vh;max-height:94dvh;max-width:96vw;overflow:auto;padding:24px;margin:auto;box-sizing:border-box}
+#gearDialog [hidden]{display:none!important}
+#gearDialog *,#gearDialog *:before{min-width:0;box-sizing:border-box}
+.studio~#gearDialog,#gearDialog.siteGear{--edge:#a39d94;--muted:#494545;--well:#c1bbb1;--field:#eee9dc;--accent:#f4a23a;color:var(--ink);padding:36px 39px 50px}
+.gearTop{margin:0 0 15px}
+#gearTitle{margin:0}
+.gearLayout{display:grid;grid-template-columns:minmax(0, .74fr) minmax(0,1.26fr);gap:25px}
+.gearView{display:flex;flex-direction:column;gap:10px}
+#gearDialog select{margin:0;max-width:100%;padding:8px 5px;font-size:15px;min-height:37px}
+#gearPlayer{font-weight:600}
+#gearPreview{display:block;width:100%;height:auto;aspect-ratio:6/7;background:#111217;outline:2px solid var(--edge);border-radius:4px;align-self:center}
+#gearDialog .minor,.setName{font-size:13px;color:var(--muted);line-height:1.45;margin:0}
+#gearDialog h3{line-height:1.25;margin:0;font-size:17px;font-weight:600}
+#gearSets{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:10px 0 14px}
+#gearSets button{padding:3px;margin:0;aspect-ratio:1;display:grid;place-items:center;background:var(--well);border:1px solid var(--edge);border-radius:5px;cursor:pointer}
+#gearSets button:hover,#gearSets button:focus-visible{border-color:var(--accent);filter:brightness(1.15)}
+#gearSets button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent);background:#513b27}
+#gearSets canvas{width:90%;height:auto;max-width:34px}
+.gearFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+.gearPick,.gearExtras label,.gearActions,.tilt,#gearDialog .angle{display:flex;align-items:center;gap:7px}
+#gearDialog label{margin:0;font-size:14px;font-weight:500;line-height:1.3}
+.gearPick{margin-top:4px}
+.gearPick canvas{width:28px;height:28px;background:#313139;padding:2px;border-radius:4px}
+.gearPick select{flex:1}
+.gearExtras{min-height:33px;margin-top:10px}
+.gearExtras input[type=checkbox]{accent-color:var(--accent);margin:0}
+#leatherColor{cursor:pointer;padding:0;border:none;width:29px;height:25px;background:none}
+.handsHead{border-top:1px solid var(--edge);padding:13px 0 9px;margin-top:8px}
+#gearDialog .smallbtn,#gearDialog .resetTilt{background:none;padding:0;border:0;text-decoration:underline;text-underline-offset:3px;font:inherit;font-size:13px;color:inherit}
+.tilt{margin-top:8px}
+#gearDialog .angle{flex:1;font-size:13px;color:var(--muted)}
+.angle input{width:100%;accent-color:var(--accent);margin:0}
+#gearDialog .resetTilt{min-width:36px}
+.gearActions{border-top:1px solid var(--edge);margin-top:16px;padding-top:15px;justify-content:flex-end;gap:10px}
+.gearActions .smallbtn{margin-right:auto}
+#gearDialog:not(.siteGear) .btn{background:var(--field);padding:10px 18px;border-radius:8px;font-weight:600}
+#gearDialog:not(.siteGear) .primary{background:var(--gold);color:#15161d}
+#gearDialog.siteGear .gearActions .btn{font-size:11px}
+@media(max-width:760px){
+ #gearDialog,#gearDialog.siteGear{padding:24px 22px 30px}
+ .gearLayout{grid-template-columns:minmax(0,1fr);gap:14px}
+ .gearView{display:grid;grid-template-columns:34% minmax(0,1fr);grid-template-rows:auto 1fr;gap:9px 16px}
+ #gearPreview{grid-column:1;grid-row:1/3;max-height:195px;max-width:167px}
+ #gearDialog{width:min(506px,97vw)}
+ .gearTop{margin-bottom:10px}
+ #gearDialog select{font-size:16px}
+ .gearFields{gap:9px}
+ #gearSets{margin:7px 0 10px}
+ .gearActions{margin-top:12px;padding-top:12px;gap:6px}
+ #gearDialog .gearActions .btn{padding:11px 10px 13px}
+ #gearDialog.siteGear .gearActions .btn{font-size:10px}
+ .gearPick{gap:4px}.gearPick canvas{width:23px;height:23px}
+}
+@media(max-width:500px){
+ #toolFields{grid-template-columns:minmax(0,1fr);gap:10px}
+ #toolFields .gearField{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:5px;align-items:center}
+ #toolFields .gearPick{grid-row:2;grid-column:1/3;margin-top:0}
+ #toolFields .tilt{margin-top:0;gap:3px}
+ #toolFields .tilt .angle{gap:3px}
+ #gearDialog .gearActions .smallbtn{font-size:12px}
+}
+@media(max-width:400px){
+ #gearDialog,#gearDialog.siteGear{padding:20px 17px 27px}
+ .gearExtras{gap:3px;flex-wrap:wrap}
+ #gearDialog label,#gearDialog .minor{font-size:12px}
+ .gearFields{gap:6px}#gearDialog .gearActions .btn{padding-inline:7px}
+ #gearDialog.siteGear .gearActions .btn{font-size:9px}
+ #gearSets{gap:3px}
+ #gearSets button{padding:1px}
+ .gearPick canvas{width:20px;height:20px}
+ #gearTitle{font-size:14px}
+}

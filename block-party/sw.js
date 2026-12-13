@@ -1,5 +1,5 @@
 const prefix='ig-block-party-';
-const cacheName=prefix+'32c6520af9d1';
+const cacheName=prefix+'97e78352382b';
 const absolute=path=>new URL(path,self.registration.scope).href;
 const shell=["./","theme.js","studio.js","studio.css","manifest.json","block-192.png","block-512.png","scenes/arena.webp","scenes/slumber.webp","scenes/drop.webp","scenes/splash.webp","scenes/workshop.webp","scenes/theater.webp","scenes/festival.webp","scenes/mine.webp","scenes/snow.webp","scenes/nether.webp","scenes/train.webp","scenes/firstnight.webp","scenes/prix.webp","scenes/lava.webp","scenes/roof.webp","scenes/gang.webp","scenes/arena.bin"].map(absolute);
 const theme=new URL(self.registration.scope).pathname==='/block-party/'?["/css/variables.css?v=a8ffb3de","/css/main.css?v=afdc1d7a","/css/animations.css?v=3443dd84","/css/page.css?v=f882ccd1","/js/main.js?v=f8f3eefd","/js/page.js?v=06af473e","/assets/c64/page-wipe.png","/assets/logo.png?v=f25255a0","/assets/github-mark.png","/assets/fonts/C64_Pro-STYLE.woff2","/assets/c64/panel.png","/assets/c64/key.png","/assets/c64/tab.png","/assets/c64/download-orange.png"].map(absolute):[];

@@ -95,7 +95,7 @@
         </div>
         <div class="cards" id="themes"></div>
         <div class="appBar">
-          <button class="btn" id="offline" disabled>Save all scenes offline · 49 MB</button>
+          <button class="btn" id="offline" disabled>Save all scenes offline · 52 MB</button>
           <span class="minor" role="status" id="offlineState"></span>
         </div>
       </section>
@@ -103,6 +103,7 @@
 <aside class="panel players" aria-labelledby="playersTitle"><div class="between"><h2 class="tab" id="playersTitle">Players</h2><span class="counter" id="count">0 / 10</span></div>
 <p class="help">Use a Java username or a skin PNG. Only players with skins show up in your wallpaper.</p>
 <button class="upload btn" id="byName"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Find by username</button>
+<button id="openGear" class="upload btn" disabled><canvas width="16" height="16" aria-hidden="true"></canvas>Tools &amp; armor</button>
 <div class="settings"><label class="toggle"><input type="checkbox" id="outer" checked>Outer layer</label><label class="toggle" title="Fill the sides of raised skin pixels, including hair, coats and sleeves."><input type="checkbox" id="depth" checked>3D outer layers</label></div>
 <div id="roster"></div>
 <button id="many" class="upload btn"><svg viewBox="0 0 20 20" class="icon" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M10 14V3m-4 4 4-4 4 4M3 13v4h14v-4"/></svg> Add multiple skins</button>
@@ -130,4 +131,27 @@
 <div class="divider">or</div>
 <button id="png" class="upload btn">Choose a skin PNG</button>
 </dialog>
+<dialog id="gearDialog" class="panel siteGear" aria-labelledby="gearTitle">
+ <div class="between gearTop"><h2 id="gearTitle">Tools &amp; armor</h2><button type="button" class="close key" id="gearClose" aria-label="Cancel equipment changes">×</button></div>
+ <div class="gearLayout">
+  <div class="gearView">
+   <select id="gearPlayer" aria-label="Edit equipment for player"></select>
+   <canvas id="gearPreview" width="480" height="560" aria-label="Equipped player in the current scene"></canvas>
+   <p id="gearHint" class="minor" aria-live="polite"></p>
+  </div>
+  <div class="gearControls">
+   <div class="between"><h3>Armor</h3><span class="setName" id="setName">No armor</span></div>
+   <div id="gearSets" role="group" aria-label="Equip a full set"></div>
+   <div id="armorFields" class="gearFields"></div>
+   <div class="between gearExtras">
+    <label class="toggle"><input id="gearGlint" type="checkbox">Enchanted glint</label>
+    <label id="dyeControl" hidden>Leather dye <input id="leatherColor" type="color" aria-label="Leather dye"></label>
+   </div>
+   <div class="between handsHead"><h3>Held items</h3><button class="smallbtn" id="swapTools">Swap hands</button></div>
+   <div id="toolFields" class="gearFields"></div>
+  </div>
+ </div>
+ <div class="gearActions"><button id="clearGear" class="smallbtn">Clear player gear</button><button id="cancelGear" class="btn">Cancel</button><button id="applyGear" class="btn primary">Apply</button></div>
+</dialog>
+
 </div></body></html>
