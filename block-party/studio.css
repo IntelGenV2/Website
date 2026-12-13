@@ -217,7 +217,7 @@ html.portable {
 #gearSets button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent);background:#513b27}
 #gearSets canvas{width:90%;height:auto;max-width:34px}
 .gearFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
-.gearPick,.gearExtras label,.gearActions,.tilt,#gearDialog .angle{display:flex;align-items:center;gap:7px}
+.gearPick,.gearExtras label,.gearActions{display:flex;align-items:center;gap:7px}
 #gearDialog label{margin:0;font-size:14px;font-weight:500;line-height:1.3}
 .gearPick{margin-top:4px}
 .gearPick canvas{width:28px;height:28px;background:#313139;padding:2px;border-radius:4px}
@@ -226,11 +226,7 @@ html.portable {
 .gearExtras input[type=checkbox]{accent-color:var(--accent);margin:0}
 #leatherColor{cursor:pointer;padding:0;border:none;width:29px;height:25px;background:none}
 .handsHead{border-top:1px solid var(--edge);padding:13px 0 9px;margin-top:8px}
-#gearDialog .smallbtn,#gearDialog .resetTilt{background:none;padding:0;border:0;text-decoration:underline;text-underline-offset:3px;font:inherit;font-size:13px;color:inherit}
-.tilt{margin-top:8px}
-#gearDialog .angle{flex:1;font-size:13px;color:var(--muted)}
-.angle input{width:100%;accent-color:var(--accent);margin:0}
-#gearDialog .resetTilt{min-width:36px}
+#gearDialog .smallbtn{background:none;padding:0;border:0;text-decoration:underline;text-underline-offset:3px;font:inherit;font-size:13px;color:inherit}
 .gearActions{border-top:1px solid var(--edge);margin-top:16px;padding-top:15px;justify-content:flex-end;gap:10px}
 .gearActions .smallbtn{margin-right:auto}
 #gearDialog:not(.siteGear) .btn{background:var(--field);padding:10px 18px;border-radius:8px;font-weight:600}
@@ -253,10 +249,8 @@ html.portable {
 }
 @media(max-width:500px){
  #toolFields{grid-template-columns:minmax(0,1fr);gap:10px}
- #toolFields .gearField{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:5px;align-items:center}
+ #toolFields .gearField{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px;align-items:center}
  #toolFields .gearPick{grid-row:2;grid-column:1/3;margin-top:0}
- #toolFields .tilt{margin-top:0;gap:3px}
- #toolFields .tilt .angle{gap:3px}
  #gearDialog .gearActions .smallbtn{font-size:12px}
 }
 @media(max-width:400px){
@@ -269,4 +263,43 @@ html.portable {
  #gearSets button{padding:1px}
  .gearPick canvas{width:20px;height:20px}
  #gearTitle{font-size:14px}
+}
+.gearView{position:sticky;top:0;align-self:start}
+#gearDialog .adjustGrip{display:block;width:100%;margin-top:7px;background:var(--field);border:1px solid var(--edge);border-radius:5px;cursor:pointer;line-height:1.3;color:inherit;font-size:14px;padding:7px 3px;box-shadow:none}
+#gearDialog .adjustGrip[aria-expanded=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--accent);color:#15161d}
+.adjustGrip.tuned:before{content:"• ";font-weight:bold}
+#gripPanel{margin-top:15px;padding-top:12px;border-top:1px solid var(--edge);scroll-margin-bottom:12px}
+#gearDialog #gripTitle{font-size:15px}
+#gripPanel h4{font:inherit;font-size:13px;font-weight:600;color:var(--muted);margin:12px 0 6px}
+.gripCols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gripField{display:grid;grid-template-columns:52px minmax(0,1fr) 52px 13px;align-items:center;gap:5px;min-height:35px}
+#gearDialog .gripField label,.gripField span{font-size:13px}
+#gearDialog .gripField input{display:block;margin:0;width:100%;accent-color:var(--accent);font:inherit;font-size:14px;line-height:1.2}
+#gearDialog .gripField input[type=range]{appearance:auto;box-shadow:none;background:none;border:0;padding:0;cursor:pointer;height:25px}
+#gearDialog .gripField input[type=number]{background:var(--field);color:inherit;border:1px solid var(--edge);padding:4px 2px;text-align:center;border-radius:4px;appearance:textfield}
+.gripField input::-webkit-inner-spin-button{appearance:none}
+.gripField span{color:var(--muted)}
+.gripFooter{gap:5px;margin-top:10px}
+#gripReset{white-space:nowrap}
+#gearDialog .smallbtn:disabled{opacity:.55;cursor:default}
+@media(max-width:830px){
+ .gripCols{grid-template-columns:1fr;gap:0}
+ .gripField{grid-template-columns:62px minmax(0,1fr) 61px 17px}
+ #gearDialog .gripField input[type=number]{font-size:16px}
+}
+@media(max-width:760px){
+ .gearLayout{display:block}
+ .gearView{top:-10px;z-index:2;background:#1c1d22;margin-bottom:12px;padding-block:10px;border-bottom:1px solid var(--edge)}
+ #gearDialog.siteGear .gearView{background:#dcd7ce}
+ .gearView:before{content:"";position:absolute;top:-16px;right:0;left:0;height:17px;background:inherit}
+ #gearPreview{max-width:117px;max-height:137px}
+ #gearDialog .adjustGrip{font-size:13px}
+}
+@media(max-width:500px){
+ #gearDialog .adjustGrip{margin-top:0;padding:4px 5px;width:auto;justify-self:end}
+ #gearDialog .gearActions .btn{min-height:37px}
+ .gripFooter{flex-wrap:wrap}
+}
+@media(max-height:500px){
+ .gearView{position:static}
 }
