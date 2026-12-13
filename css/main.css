@@ -1,8 +1,14 @@
 /* Each skin is a complete, transparent PNG. Text is normal HTML. */
-.panel, .key, .tab, .bar, .btn, .nav-toggle {
+.key, .tab, .bar, .nav-toggle {
   border:0; background:transparent var(--art) center / 100% 100% no-repeat;
 }
-.panel { --art:url('../assets/c64/panel.png'); }
+/* Scale the angled edges separately so the PNG corners keep their shape. */
+.panel, .btn { border:0 solid transparent; background:transparent; }
+.panel {
+  --art:url('../assets/c64/panel.png');
+  border-image:var(--art) 48 fill / clamp(20px, 2.5vw, 32px);
+}
+.btn { border-image:var(--art) 24 fill / 9px; }
 .tab { --art:url('../assets/c64/tab.png'); }
 .bar { --art:url('../assets/c64/bar.png'); }
 .key,.btn,.nav-toggle { --art:url('../assets/c64/key.png'); }
