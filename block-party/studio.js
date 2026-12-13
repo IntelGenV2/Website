@@ -582,6 +582,149 @@ $('openGear').onclick=()=>{
 };
 
 
+// Skin pixels are local browser data. Save normalized textures, never files,
+// account responses, image URLs, canvas elements or renderer caches.
+function restoredGear(saved){
+ const result=emptyGear();
+ if(!saved||typeof saved!=='object')return result;
+ for(const slot of kit.pieces){
+  const value=saved[slot];
+  if(kit.armor.includes(value)||(slot==='helmet'&&value==='turtle_scute'))result[slot]=value
+ }
+ for(const hand of ['left','right']){
+  if(typeof saved[hand]==='string'&&Object.hasOwn(kit.held,saved[hand]))result[hand]=saved[hand];
+  const key=hand+'Grip';
+  for(const [pose,values] of Object.entries(saved[key]||{})){
+   if(/^\d+\/(group|pair)\/\d$/.test(pose)&&Array.isArray(values)&&values.length===6&&
+      values.every((n,i)=>Number.isFinite(n)&&Math.abs(n)<=(i<3?6:180)))result[key][pose]=values
+  }
+ }
+ if(typeof saved.dye==='string'&&/^#[\da-f]{6}$/i.test(saved.dye))result.dye=saved.dye;
+ result.enchanted=saved.enchanted===true;
+ return result
+}
+function restoredSkin(record){
+ if(!record)return null;
+ const {size,rgba}=record;
+ if(!Number.isInteger(size)||size<64||size>1024||size%64||
+    !(rgba instanceof Uint8ClampedArray)||rgba.length!==size*size*4)return null;
+ const surface=canvas(size,size);
+ surface.getContext('2d').putImageData(new ImageData(rgba,size,size),0,0);
+ return {size,rgba,icon:skinIcon(surface)}
+}
+const playerMemory=(()=>{
+ const toggle=$('rememberPlayers'),note=$('playerSaveState');
+ let db=null,channel=null,snapshot='',textures=[],serial=0,ready=false;
+ function status(text){
+  if(note.textContent!==text)note.textContent=text
+ }
+ function report(){
+  const filled=people.filter(p=>p.skin).length;
+  if(!toggle.checked)status('Saving is off. Closing this tab clears these players.');
+  else if(filled)status(filled===1?'1 skin saved in this browser.':filled+' skins saved in this browser.');
+  else status('Skins and gear stay in this browser.')
+ }
+ function unavailable(message){
+  channel?.close();channel=null;
+  db?.close();db=null;toggle.disabled=true;toggle.checked=false;
+  status(message)
+ }
+ function rows(){
+  return people.map(({name,tag,off,arm},i)=>({name,tag,off,arm,gear:gear[i]}))
+ }
+ function restore(records){
+  const saved=records.find(r=>r.id==='players');
+  toggle.checked=saved?.remember!==false;
+  if(toggle.checked&&Array.isArray(saved?.rows)){
+   for(const [i,row] of saved.rows.slice(0,people.length).entries()){
+    if(!row||typeof row!=='object')continue;
+    const p=blank(row.off===true);
+    p.skin=restoredSkin(records.find(r=>r.id===i));
+    if(p.skin){
+     p.name=typeof row.name==='string'?row.name.slice(0,255):'';
+     p.tag=typeof row.tag==='string'?row.tag.slice(0,16):'';
+     p.arm=row.arm==='slim'?'slim':'classic'
+    }
+    people[i]=p;gear[i]=restoredGear(row.gear)
+   }
+  }
+  snapshot=JSON.stringify(rows());textures=people.map(p=>p.skin);
+  ready=true;toggle.disabled=false;report();
+  // Never broadcast player data. Guard other open tabs from writing their
+  // stale copy back after a player is forgotten or saving is switched off.
+  try{
+   channel=new BroadcastChannel('block-party-players');
+   channel.onmessage=()=>unavailable('Players changed in another tab. Reload to use the updated list.')
+  }catch{ /* Browser does not allow cross-tab notifications. */ }
+ }
+ const opened=new Promise(resolve=>{
+  let settled=false;
+  function fail(){
+   if(settled)return;
+   settled=true;clearTimeout(timer);
+   unavailable('Browser storage is unavailable. Changes will last for this tab only.');
+   resolve()
+  }
+  // A blocked database should not prevent the wallpaper editor from opening.
+  const timer=setTimeout(fail,5000);
+  try{
+   const request=indexedDB.open('block-party-players',1);
+   request.onupgradeneeded=()=>request.result.createObjectStore('roster',{keyPath:'id'});
+   request.onblocked=request.onerror=fail;
+   request.onsuccess=()=>{
+    if(settled){request.result.close();return}
+    db=request.result;
+    db.onversionchange=()=>unavailable('Reload to use the updated player storage.');
+    try{
+     const read=db.transaction('roster').objectStore('roster').getAll();
+     read.onerror=fail;
+     read.onsuccess=()=>{
+      if(settled)return;
+      try{restore(read.result)}catch{fail();return}
+      settled=true;clearTimeout(timer);resolve()
+     }
+    }catch{fail()}
+   }
+  }catch{fail()}
+ });
+ function save(force=false){
+  if(!ready||!db||(!toggle.checked&&!force))return;
+  const remember=toggle.checked;
+  const state=remember?rows():[],json=JSON.stringify(state);
+  const skins=remember?people.map(p=>p.skin):[];
+  if(!force&&json===snapshot&&skins.every((s,i)=>s===textures[i]))return;
+  const previous=textures,token=++serial;
+  // Queue every write before returning from the input event. Do not put
+  // them in a get() callback, which could be lost during an immediate reload.
+  let tx;
+  const failed=()=>unavailable('Couldn’t update saved players. Earlier saves may remain. Check your browser storage.');
+  try{
+   tx=db.transaction('roster','readwrite');
+   const store=tx.objectStore('roster');
+   if(force)store.clear();
+   skins.forEach((s,i)=>{
+    if(!force&&s===previous[i])return;
+    if(s)store.put({id:i,size:s.size,rgba:s.rgba});
+    else store.delete(i)
+   });
+   store.put({id:'players',remember,rows:state});
+   tx.oncomplete=()=>{
+    if(!db||token!==serial)return;
+    report();
+    channel?.postMessage('changed')
+   };
+   tx.onabort=failed;
+   tx.commit?.();
+   snapshot=json;textures=skins
+  }catch{
+   try{tx?.abort()}catch{}
+   failed()
+  }
+ }
+ toggle.onchange=()=>save(true);
+ return {opened,save}
+})();
+
 async function openScene(i,alternate=false,plate=null,data=pack[i]){
   let scene=alternate?data.couple:data,m=scene.manifest,src=alternate?{...data.files,...scene.files}:scene.files;
   function img(file){return picture('data:image/'+(file.endsWith('webp')?'webp':'png')+';base64,'+src[file])}
@@ -846,6 +989,12 @@ function drawNames(ctx,shown,heartBoxes){
   }
  }
 }
+function skinIcon(c){
+ const f=c.width/64;
+ let icon=canvas(32,32),ic=icon.getContext('2d');ic.imageSmoothingEnabled=false;
+ ic.drawImage(c,8*f,8*f,8*f,8*f,0,0,32,32);ic.drawImage(c,40*f,8*f,8*f,8*f,0,0,32,32);
+ return icon
+}
 async function readSkin(file){
  const b=new Uint8Array(await file.slice(0,24).arrayBuffer());
  if(b.length!==24||b[0]!==137||b[1]!==80||b[2]!==78||b[3]!==71)throw Error('Choose a PNG skin file.');
@@ -867,8 +1016,7 @@ async function readSkin(file){
  if(!opaque)throw Error('This PNG is entirely transparent.');
  if(opaque===n*n)for(let [x,y,w,ht] of [[32,0,32,16],[0,32,64,16],[0,48,16,16],[48,48,16,16]])g.clearRect(x*f,y*f,w*f,ht*f);
  for(let j=20*f;j<32*f;j++)if(data[(j*n+54*f)*4+3]<128)slim++;
- let icon=canvas(32,32),ic=icon.getContext('2d');ic.imageSmoothingEnabled=false;
- ic.drawImage(c,8*f,8*f,8*f,8*f,0,0,32,32);ic.drawImage(c,40*f,8*f,8*f,8*f,0,0,32,32);
+ const icon=skinIcon(c);
  const tag=(file.name||'').replace(/\.png$/i,'').replace(/[^ -~]/g,'').trim().slice(0,16);
  return {skin:{rgba:g.getImageData(0,0,n,n).data,size:n,icon},name:file.name,tag,off:false,arm:h===n&&slim>9*f?'slim':'classic'}
 }
@@ -956,9 +1104,10 @@ function findSlot(e){
 function redraw(){if(now)drawStage($('preview'))}
 function refresh(){
  if(!layouts)return;
+ playerMemory.save();
  applyLayout();
  let count=people.filter(p=>p.skin&&!p.off).length;
- $('count').textContent=count+' / 10 filled';$('clear').disabled=!people.some(p=>p.skin);$('many').disabled=!people.some(p=>!p.off&&!p.skin);
+ $('count').textContent=count+' / 10 filled';$('clear').disabled=!people.some(p=>p.skin||p.off)&&!gear.some(hasGear);$('many').disabled=!people.some(p=>!p.off&&!p.skin);
  $('restoreAll').hidden=!people.some(p=>p.off);
  $('openGear').disabled=people.every(p=>p.off);
  gearIcon($('openGear').querySelector('canvas'),'diamond_pickaxe');
@@ -977,17 +1126,22 @@ function refresh(){
    row.classList.add('inactive');
    let restore=document.createElement('button');restore.className='restore';restore.textContent='Restore';
    restore.setAttribute('aria-label','Restore '+p.role);
-   restore.onclick=()=>{user.off=false;alertText('');refresh()};row.append(restore)
+   restore.onclick=()=>{user.off=false;alertText('');refresh()};row.append(restore);
+   if(user.skin||hasGear(gear[i])){
+    const forget=document.createElement('button');forget.className='smallbtn forget';forget.textContent='Forget';
+    forget.setAttribute('aria-label','Forget player '+(i+1)+' and their gear');
+    forget.onclick=()=>clearPlayers(i);row.append(forget)
+   }
   }else if(user.skin){
    row.classList.add('filled');
    pick.querySelector('.copy').hidden=true;
    const details=document.createElement('div'),label=document.createElement('label'),tag=document.createElement('input');
    details.className='details';label.textContent=(i+1)+' · Name tag';tag.id=label.htmlFor='tag-'+i;
    tag.value=user.tag;tag.maxLength=16;tag.className='tagname';tag.placeholder='No tag';tag.autocomplete='off';tag.spellcheck=false;
-   tag.oninput=()=>{user.tag=tag.value;if(isPartner(i)){for(const field of pairFields){const opt=Array.from(field.options).find(o=>Number(o.value)===i);if(opt)opt.textContent=user.tag.trim()?(i+1)+' · '+user.tag.trim():p.role}}requestAnimationFrame(redraw)};
+   tag.oninput=()=>{user.tag=tag.value;playerMemory.save();if(isPartner(i)){for(const field of pairFields){const opt=Array.from(field.options).find(o=>Number(o.value)===i);if(opt)opt.textContent=user.tag.trim()?(i+1)+' · '+user.tag.trim():p.role}}requestAnimationFrame(redraw)};
    tag.onkeydown=e=>{if(e.key==='Enter')tag.blur()};details.append(label,tag);row.append(details);
    let sel=document.createElement('select');sel.setAttribute('aria-label','Arm style for player '+(i+1));sel.innerHTML='<option value="classic">Classic</option><option value="slim">Slim</option>';sel.value=user.arm;
-   sel.onchange=()=>{user.arm=sel.value;redraw()};row.append(sel)
+   sel.onchange=()=>{user.arm=sel.value;playerMemory.save();redraw()};row.append(sel)
   }else{
    const plus=document.createElement('button');plus.className='add key';plus.textContent='+';
    plus.title='Add skin to '+p.role;plus.setAttribute('aria-label',plus.title);plus.onclick=()=>choose(i);row.append(plus)
@@ -995,7 +1149,7 @@ function refresh(){
   if(!user.off){
    row.append(gearButton(i));
    let a=document.createElement('button');a.className='add remove key';a.textContent='×';
-   a.title='Remove '+p.role;a.setAttribute('aria-label',a.title);a.onclick=()=>{user.off=true;alertText('');refresh()};row.append(a);
+   a.title='Hide '+p.role;a.setAttribute('aria-label',a.title);a.onclick=()=>{user.off=true;alertText('');refresh()};row.append(a);
   }
   row.onpointerenter=()=>highlight(i);row.onpointerleave=()=>highlight(-1);
   row.ondragover=e=>{e.preventDefault();highlight(i)};row.ondragleave=()=>highlight(-1);
@@ -1022,7 +1176,7 @@ async function switchScene(i){
  const n=++seq;
  $('wait').hidden=false;$('wait').textContent='Opening '+pack[i].name+'…';$('save').disabled=true;
  try{
-  const [data]=await Promise.all([loadSceneData(pack[i]),kitReady]);
+  const [data]=await Promise.all([loadSceneData(pack[i]),kitReady,playerMemory.opened]);
   if(n!==seq)return;
   const [result,room]=await Promise.all([openScene(i,false,null,data),unpackSetDepth(data.setDepth)]);
   result.setDepth=room;
@@ -1049,14 +1203,27 @@ $('guides').onchange=refresh;$('depth').onchange=$('tags').onchange=redraw;
 $('outer').onchange=()=>{$('depth').disabled=!$('outer').checked;redraw()};
 $('restoreAll').textContent='Restore all players';
 $('restoreAll').onclick=()=>{people.forEach(p=>p.off=false);alertText('');refresh()};
-$('clear').onclick=()=>{const old=people.slice(),oldGear=gear;gear=people.map(emptyGear);people.forEach((p,i)=>people[i]=blank());refresh();alertText('All skins cleared. ');let undo=document.createElement('button');undo.textContent='Undo';undo.className='smallbtn';undo.onclick=()=>{gear=oldGear;old.forEach((p,i)=>people[i]=p);alertText('');refresh()};$('status').append(undo)};
-$('many').onclick=()=>choose(-1);
+function clearPlayers(slot=null){
+ const old=people.slice(),oldGear=gear.slice();
+ people.forEach((p,i)=>{
+  if(slot===null||slot===i){people[i]=blank();gear[i]=emptyGear()}
+ });
+ refresh();alertText(slot===null?'All skins and gear cleared. ':'Player '+(slot+1)+' forgotten. ');
+ const undo=document.createElement('button');undo.textContent='Undo';undo.className='smallbtn';
+ undo.onclick=()=>{
+  old.forEach((p,i)=>{if(slot===null||slot===i){gear[i]=oldGear[i];people[i]=p}});
+  alertText('');refresh()
+ };
+ $('status').append(undo)
+}
+$('clear').onclick=()=>clearPlayers();
+$('many').onclick=()=>{if(now)choose(-1)};
 $('stage').onclick=e=>{if(!now)return;let i=findSlot(e);if(i>=0)choose(i)};
 $('stage').onpointermove=e=>{let i=findSlot(e);$('stage').style.cursor=i<0?'default':'pointer';highlight(i)};
 $('stage').onpointerleave=()=>highlight(-1);
 $('stage').ondragover=e=>{e.preventDefault();$('stage').classList.add('drag');highlight(findSlot(e))};
 $('stage').ondragleave=()=>{$('stage').classList.remove('drag');highlight(-1)};
-$('stage').ondrop=e=>{e.preventDefault();$('stage').classList.remove('drag');let i=findSlot(e);highlight(-1);add(e.dataTransfer.files,e.dataTransfer.files.length>1?-1:i)};
+$('stage').ondrop=e=>{e.preventDefault();if(!now)return;$('stage').classList.remove('drag');let i=findSlot(e);highlight(-1);add(e.dataTransfer.files,e.dataTransfer.files.length>1?-1:i)};
 for(let t of ['dragover','drop'])document.addEventListener(t,e=>e.preventDefault());
 $('save').onclick=async()=>{
  if(!now)return;

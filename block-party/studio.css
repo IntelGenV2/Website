@@ -74,6 +74,9 @@ select { cursor:pointer; }
 .players { padding:clamp(39px,3.1vw,48px) 7% clamp(55px,4.3vw,65px); }
 .help { margin:12px 0; font-size:15px; }
 .upload { width:100%; }
+.memory { margin-bottom:12px; font-size:14px; }
+.memory .minor { display:block; margin-top:4px; font-size:13px; line-height:1.35; }
+.slot .forget { font-size:13px; }
 .settings { margin:12px 0; justify-content:space-between; gap:6px; font-size:14px; }
 .slot { min-height:49px; gap:6px; border-top:1px solid var(--line); padding:6px 0; }
 .slotname { text-align:left; flex:1; }

@@ -101,16 +101,20 @@
       </section>
     </div>
 <aside class="panel players" aria-labelledby="playersTitle"><div class="between"><h2 class="tab" id="playersTitle">Players</h2><span class="counter" id="count">0 / 10</span></div>
-<p class="help">Use a Java username or a skin PNG. Only players with skins show up in your wallpaper.</p>
+<p class="help">Add a Java username or skin PNG. Click × to hide a player, then Forget to clear their slot.</p>
 <button class="upload btn" id="byName"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Find by username</button>
 <button id="openGear" class="upload btn" disabled><canvas width="16" height="16" aria-hidden="true"></canvas>Tools &amp; armor</button>
 <div class="settings"><label class="toggle"><input type="checkbox" id="outer" checked>Outer layer</label><label class="toggle" title="Fill the sides of raised skin pixels, including hair, coats and sleeves."><input type="checkbox" id="depth" checked>3D outer layers</label></div>
+<div class="memory">
+ <label class="toggle"><input type="checkbox" id="rememberPlayers" checked disabled autocomplete="off" aria-describedby="playerSaveState">Remember players</label>
+ <span class="minor" id="playerSaveState" role="status">Checking this browser…</span>
+</div>
 <div id="roster"></div>
 <button id="many" class="upload btn"><svg viewBox="0 0 20 20" class="icon" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M10 14V3m-4 4 4-4 4 4M3 13v4h14v-4"/></svg> Add multiple skins</button>
 <div id="status" role="status" aria-live="polite"></div><div class="between bottom"><button class="smallbtn" id="clear" disabled>Clear skins</button><button id="restoreAll" class="smallbtn" hidden>Restore all players</button></div>
 </aside></div>
 <footer>
-  <p>Skin PNGs stay on your device. Username searches use PlayerDB and MCHeads. Closing the app clears your players.</p>
+  <p>Skins and gear are saved in this browser. Turn off Remember players to remove the saved copy. Username searches use PlayerDB and MCHeads.</p>
   <p>Unofficial Minecraft fan project. Not approved by or associated with Mojang or Microsoft.</p>
 </footer>
 <dialog class="panel" id="installHelp" aria-labelledby="installHeading">
