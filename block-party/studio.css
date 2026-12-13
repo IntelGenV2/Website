@@ -61,7 +61,7 @@ select { cursor:pointer; }
 #heartKind { font-size:14px; }
 .scenes { margin-top:clamp(12px,1.1vw,22px); }
 #sceneName, .counter { font:clamp(10px,.85vw,13px)/1.5 var(--font-display); text-align:right; }
-.cards { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:15px 12px; margin:16px 0; }
+.cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px 12px; margin:16px 0; }
 .card { display:flex; flex-direction:column; text-align:left; gap:7px; }
 .card img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; box-shadow:0 0 0 1px var(--ink); }
 .card span { font-size:15px; line-height:1.16; }

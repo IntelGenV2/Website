@@ -95,6 +95,48 @@ const pack=[
   "cover": "scenes/nether.webp",
   "size": 3237479,
   "version": "ca236838e14a"
+ },
+ {
+  "name": "Last Train Out",
+  "file": "scenes/train.bin",
+  "cover": "scenes/train.webp",
+  "size": 2330062,
+  "version": "0c9e3145cf50"
+ },
+ {
+  "name": "First Night",
+  "file": "scenes/firstnight.bin",
+  "cover": "scenes/firstnight.webp",
+  "size": 2458601,
+  "version": "f1d8fbbf4dc3"
+ },
+ {
+  "name": "Ice Boat Grand Prix",
+  "file": "scenes/prix.bin",
+  "cover": "scenes/prix.webp",
+  "size": 2007211,
+  "version": "4934d15e48f7"
+ },
+ {
+  "name": "The Floor Is Lava",
+  "file": "scenes/lava.bin",
+  "cover": "scenes/lava.webp",
+  "size": 2553819,
+  "version": "317e256c645d"
+ },
+ {
+  "name": "Fireworks on the Roof",
+  "file": "scenes/roof.bin",
+  "cover": "scenes/roof.webp",
+  "size": 3303680,
+  "version": "a4a973f5c61d"
+ },
+ {
+  "name": "The Gang",
+  "file": "scenes/gang.bin",
+  "cover": "scenes/gang.webp",
+  "size": 2422436,
+  "version": "0b0cc9a1f616"
  }
 ];
 const letters={"0":[5,14,17,25,21,19,17,14,0],"1":[5,4,6,4,4,4,4,31,0],"2":[5,14,17,16,12,2,17,31,0],"3":[5,14,17,16,12,16,17,14,0],"4":[5,24,20,18,17,31,16,16,0],"5":[5,31,1,15,16,16,17,14,0],"6":[5,12,2,1,15,17,17,14,0],"7":[5,31,17,16,8,4,4,4,0],"8":[5,14,17,17,14,17,17,14,0],"9":[5,14,17,17,30,16,8,6,0]," ":[3,0,0,0,0,0,0,0,0],"!":[1,1,1,1,1,1,0,1,0],"\"":[3,5,5,0,0,0,0,0,0],"#":[5,10,10,31,10,31,10,10,0],"$":[5,4,30,1,14,16,15,4,0],"%":[5,17,9,8,4,2,18,17,0],"&":[5,4,10,4,22,13,9,22,0],"'":[1,1,1,0,0,0,0,0,0],"(":[3,4,2,1,1,1,2,4,0],")":[3,1,2,4,4,4,2,1,0],"*":[3,5,2,5,0,0,0,0,0],"+":[5,0,4,4,31,4,4,0,0],",":[1,0,0,0,0,0,0,1,1],"-":[5,0,0,0,31,0,0,0,0],".":[1,0,0,0,0,0,0,1,0],"/":[5,16,8,8,4,2,2,1,0],":":[1,0,0,1,0,0,0,1,0],";":[1,0,0,1,0,0,0,1,1],"\u003c":[4,8,4,2,1,2,4,8,0],"=":[5,0,0,31,0,0,31,0,0],">":[4,1,2,4,8,4,2,1,0],"?":[5,14,17,16,8,4,0,4,0],"@":[6,0,30,33,45,37,61,1,30],"A":[5,14,17,31,17,17,17,17,0],"B":[5,15,17,15,17,17,17,15,0],"C":[5,14,17,1,1,1,17,14,0],"D":[5,15,17,17,17,17,17,15,0],"E":[5,31,1,7,1,1,1,31,0],"F":[5,31,1,7,1,1,1,1,0],"G":[5,30,1,25,17,17,17,14,0],"H":[5,17,17,31,17,17,17,17,0],"I":[3,7,2,2,2,2,2,7,0],"J":[5,16,16,16,16,16,17,14,0],"K":[5,17,9,7,9,17,17,17,0],"L":[5,1,1,1,1,1,1,31,0],"M":[5,17,27,21,17,17,17,17,0],"N":[5,17,19,21,25,17,17,17,0],"O":[5,14,17,17,17,17,17,14,0],"P":[5,15,17,15,1,1,1,1,0],"Q":[5,14,17,17,17,17,9,22,0],"R":[5,15,17,15,17,17,17,17,0],"S":[5,30,1,14,16,16,17,14,0],"T":[5,31,4,4,4,4,4,4,0],"U":[5,17,17,17,17,17,17,14,0],"V":[5,17,17,17,17,10,10,4,0],"W":[5,17,17,17,17,21,27,17,0],"X":[5,17,10,4,10,17,17,17,0],"Y":[5,17,10,4,4,4,4,4,0],"Z":[5,31,16,8,4,2,1,31,0],"[":[3,7,1,1,1,1,1,7,0],"\\":[5,1,2,2,4,8,8,16,0],"]":[3,7,4,4,4,4,4,7,0],"^":[5,4,10,17,0,0,0,0,0],"_":[5,0,0,0,0,0,0,0,31],"`":[2,1,2,0,0,0,0,0,0],"a":[5,0,0,14,16,30,17,30,0],"b":[5,1,1,13,19,17,17,15,0],"c":[5,0,0,14,17,1,17,14,0],"d":[5,16,16,22,25,17,17,30,0],"e":[5,0,0,14,17,31,1,30,0],"f":[4,12,2,15,2,2,2,2,0],"g":[5,0,0,30,17,17,30,16,15],"h":[5,1,1,13,19,17,17,17,0],"i":[1,1,0,1,1,1,1,1,0],"j":[5,16,0,16,16,16,17,17,14],"k":[4,1,1,9,5,3,5,9,0],"l":[2,1,1,1,1,1,1,2,0],"m":[5,0,0,11,21,21,17,17,0],"n":[5,0,0,15,17,17,17,17,0],"o":[5,0,0,14,17,17,17,14,0],"p":[5,0,0,13,19,17,15,1,1],"q":[5,0,0,22,25,17,30,16,16],"r":[5,0,0,13,19,1,1,1,0],"s":[5,0,0,30,1,14,16,15,0],"t":[3,2,2,7,2,2,2,4,0],"u":[5,0,0,17,17,17,17,30,0],"v":[5,0,0,17,17,17,10,4,0],"w":[5,0,0,17,17,21,21,30,0],"x":[5,0,0,17,10,4,10,17,0],"y":[5,0,0,17,17,17,30,16,15],"z":[5,0,0,31,8,4,2,31,0],"{":[3,4,2,2,1,2,2,4,0],"|":[1,1,1,1,1,1,1,1,0],"}":[3,1,2,2,4,2,2,1,0],"~":[6,38,25,0,0,0,0,0,0]}, $=id=>document.getElementById(id);
@@ -587,6 +629,9 @@ async function switchScene(i){
   const couple=data.couple?await openScene(i,true,result.bg,data):null;
   if(n!==seq)return;
   layouts={group:result,couple};now=result;sceneIndex=i;
+  if(pack[i].file&&(i||location.hash)){
+    try{history.replaceState(history.state,'',sceneHash(pack[i]))}catch{}
+  }
   document.querySelectorAll('.card').forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-pressed',i===j)});
   alertText('');refresh();$('sceneName').textContent=pack[i].name;$('wait').hidden=true;$('save').disabled=false
  }catch(err){
@@ -630,7 +675,13 @@ pack.forEach((s,i)=>{
  let b=document.createElement('button');b.className='card';let image=document.createElement('img');image.alt='';image.src=s.cover||'data:image/webp;base64,'+s.thumb;
  let name=document.createElement('span');name.textContent=s.name;b.append(image,name);b.onclick=()=>switchScene(i);$('themes').append(b)
 });
-if(pack.length)switchScene(0);
+function sceneHash(scene){return '#'+scene.name.toLowerCase().replace(/[^a-z0-9]+/g,'-')}
+function openLinkedScene(){
+ const index=pack.findIndex(scene=>sceneHash(scene)===location.hash.toLowerCase());
+ if(pack.length)switchScene(Math.max(0,index))
+}
+addEventListener('hashchange',openLinkedScene);
+openLinkedScene();
 
 // Keep the editor and reusable templates offline. Skins stay in this window.
 let installPrompt;
