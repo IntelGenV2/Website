@@ -62,199 +62,1903 @@ const pack=[
     "right": "iron_axe"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "netherite_sword"
+    },
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "diamond_axe"
+    },
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "stone_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {
+     "right": "crossbow"
+    },
+    {
+     "right": "golden_sword"
+    },
+    {
+     "right": "iron_axe"
+    }
+   ],
+   [
+    {
+     "right": "netherite_sword"
+    },
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {
+     "right": "mace"
+    },
+    {},
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "crossbow"
+    },
+    {},
+    {
+     "right": "golden_sword"
+    },
+    {
+     "right": "iron_axe"
+    }
+   ],
+   [
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "diamond_sword"
+    },
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {},
+    {
+     "right": "netherite_sword"
+    }
+   ]
+  ],
+  "titles": [
+   "Red vs blue",
+   "Parry the rush",
+   "Last one standing"
+  ],
   "file": "scenes/arena.bin",
   "cover": "scenes/arena.webp",
-  "size": 4171387,
-  "version": "5460dca9657e"
+  "size": 4069449,
+  "version": "001d253643d6"
  },
  {
   "name": "Pillow Fort",
   "gripIndex": 1,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "cookie"
+    },
+    {},
+    {
+     "right": "milk_bucket"
+    },
+    {},
+    {
+     "right": "apple"
+    },
+    {},
+    {
+     "right": "bread"
+    },
+    {},
+    {
+     "right": "cookie"
+    }
+   ],
+   [
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "apple"
+    },
+    {},
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Pillow fort",
+   "Midnight snack raid",
+   "Lights out"
+  ],
   "file": "scenes/slumber.bin",
   "cover": "scenes/slumber.webp",
-  "size": 5098829,
-  "version": "41f979eb5ff8"
+  "size": 5232391,
+  "version": "c109d4725300"
  },
  {
   "name": "Free Fall",
   "gripIndex": 2,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "water_bucket"
+    }
+   ],
+   [
+    {
+     "right": "water_bucket"
+    },
+    {},
+    {
+     "right": "water_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {
+     "right": "water_bucket"
+    }
+   ]
+  ],
+  "titles": [
+   "Free fall",
+   "Skydive relay",
+   "Panic clutch"
+  ],
   "file": "scenes/drop.bin",
   "cover": "scenes/drop.webp",
-  "size": 5096213,
-  "version": "7f854099c261"
+  "size": 5067460,
+  "version": "61b990943a4d"
  },
  {
   "name": "Splash Tag",
   "gripIndex": 3,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "water_bucket"
+    },
+    {},
+    {
+     "right": "bucket"
+    },
+    {},
+    {
+     "right": "water_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "water_bucket"
+    },
+    {},
+    {
+     "right": "bucket"
+    }
+   ],
+   [
+    {},
+    {
+     "right": "water_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "bucket"
+    },
+    {},
+    {
+     "right": "water_bucket"
+    },
+    {},
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "On the pier",
+   "Water fight",
+   "Everyone into the lake"
+  ],
   "file": "scenes/splash.bin",
   "cover": "scenes/splash.webp",
-  "size": 4858319,
-  "version": "40b891461c63"
+  "size": 4728307,
+  "version": "c493a2af66ae"
  },
  {
   "name": "Redstone Rapids",
   "gripIndex": 4,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "torch"
+    },
+    {},
+    {},
+    {
+     "right": "iron_pickaxe"
+    },
+    {},
+    {},
+    {
+     "right": "torch"
+    },
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "iron_pickaxe"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "torch"
+    }
+   ]
+  ],
+  "titles": [
+   "Test run",
+   "Wrong lever",
+   "Piston launch"
+  ],
   "file": "scenes/workshop.bin",
   "cover": "scenes/workshop.webp",
-  "size": 5518313,
-  "version": "07a1f77f191c"
+  "size": 5396978,
+  "version": "eafa1aaa15a2"
  },
  {
   "name": "Midnight Matinee",
   "gripIndex": 5,
   "capacity": 10,
+  "items": [
+   {},
+   {
+    "right": "cookie"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "cookie"
+   },
+   {},
+   {},
+   {
+    "right": "apple"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "cookie"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "cookie"
+    },
+    {},
+    {},
+    {
+     "right": "apple"
+    },
+    {}
+   ],
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "milk_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "cookie"
+    },
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Opening titles",
+   "Jump scare",
+   "Someone fell asleep"
+  ],
   "file": "scenes/theater.bin",
   "cover": "scenes/theater.webp",
-  "size": 4739822,
-  "version": "3e995b346440"
+  "size": 4862779,
+  "version": "1ec6109abb21"
  },
  {
   "name": "Lantern Crossing",
   "gripIndex": 6,
   "capacity": 10,
+  "items": [
+   {
+    "right": "poppy"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "poppy"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "lantern"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "poppy"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "poppy"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "lantern"
+    },
+    {}
+   ],
+   [
+    {},
+    {},
+    {
+     "right": "poppy"
+    },
+    {},
+    {},
+    {
+     "right": "poppy"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "poppy"
+    }
+   ],
+   [
+    {
+     "right": "cookie"
+    },
+    {
+     "right": "apple"
+    },
+    {
+     "right": "golden_carrot"
+    },
+    {
+     "right": "bread"
+    },
+    {},
+    {},
+    {
+     "right": "cookie"
+    },
+    {
+     "right": "apple"
+    },
+    {},
+    {
+     "right": "bread"
+    }
+   ]
+  ],
+  "titles": [
+   "Under the lanterns",
+   "Petal chase",
+   "Festival feast"
+  ],
   "file": "scenes/festival.bin",
   "cover": "scenes/festival.webp",
-  "size": 4795452,
-  "version": "c584626f9e33"
+  "size": 4942088,
+  "version": "f057dff30735"
  },
  {
   "name": "Amethyst Express",
   "gripIndex": 7,
   "capacity": 10,
+  "items": [
+   {
+    "right": "iron_pickaxe"
+   },
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "torch"
+   },
+   {},
+   {
+    "right": "diamond_pickaxe"
+   },
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "iron_pickaxe"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "torch"
+    },
+    {},
+    {
+     "right": "diamond_pickaxe"
+    },
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "torch"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "diamond_pickaxe"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "iron_pickaxe"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "amethyst_shard"
+    },
+    {},
+    {
+     "right": "amethyst_shard"
+    },
+    {},
+    {
+     "right": "diamond_pickaxe"
+    },
+    {},
+    {
+     "right": "amethyst_shard"
+    },
+    {
+     "right": "amethyst_shard"
+    },
+    {},
+    {
+     "right": "iron_pickaxe"
+    }
+   ]
+  ],
+  "titles": [
+   "Crystal hunt",
+   "Cave in",
+   "Found the vein"
+  ],
   "file": "scenes/mine.bin",
   "cover": "scenes/mine.webp",
-  "size": 5286255,
-  "version": "5fc25a131806"
+  "size": 5661238,
+  "version": "a8bfe3f5602b"
  },
  {
   "name": "Snowfall Lodge",
   "gripIndex": 8,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "snowball"
+    },
+    {
+     "right": "snowball"
+    },
+    {},
+    {
+     "right": "snowball"
+    },
+    {
+     "right": "snowball"
+    },
+    {
+     "right": "snowball"
+    },
+    {},
+    {
+     "right": "snowball"
+    },
+    {
+     "right": "snowball"
+    },
+    {
+     "right": "snowball"
+    }
+   ],
+   [
+    {
+     "right": "milk_bucket"
+    },
+    {},
+    {
+     "right": "cookie"
+    },
+    {},
+    {
+     "right": "milk_bucket"
+    },
+    {},
+    {
+     "right": "milk_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "cookie"
+    }
+   ]
+  ],
+  "titles": [
+   "Lodge party",
+   "Snowball ambush",
+   "Hot chocolate"
+  ],
   "file": "scenes/snow.bin",
   "cover": "scenes/snow.webp",
-  "size": 4457593,
-  "version": "69e23196630f"
+  "size": 4587463,
+  "version": "9f06ab45ba5d"
  },
  {
   "name": "Portal Run",
   "gripIndex": 9,
   "capacity": 10,
+  "items": [
+   {},
+   {
+    "right": "iron_sword"
+   },
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "golden_apple"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "iron_sword"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "netherite_sword"
+    },
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "iron_axe"
+    },
+    {
+     "right": "golden_sword"
+    },
+    {
+     "right": "mace"
+    },
+    {
+     "right": "crossbow"
+    }
+   ],
+   [
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {},
+    {
+     "right": "ender_pearl"
+    }
+   ]
+  ],
+  "titles": [
+   "Portal run",
+   "Hold the line",
+   "Wrong way"
+  ],
   "file": "scenes/nether.bin",
   "cover": "scenes/nether.webp",
-  "size": 5053347,
-  "version": "df3a18abad30"
+  "size": 4645813,
+  "version": "c9311bd18e29"
  },
  {
   "name": "Last Train Out",
   "gripIndex": 10,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "carrot"
+    },
+    {},
+    {},
+    {
+     "right": "carrot"
+    },
+    {},
+    {
+     "right": "wheat"
+    },
+    {},
+    {
+     "right": "carrot"
+    },
+    {},
+    {
+     "right": "wheat"
+    }
+   ],
+   [
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "Runaway train",
+   "Catch the passengers",
+   "Bail out"
+  ],
   "file": "scenes/train.bin",
   "cover": "scenes/train.webp",
-  "size": 4223657,
-  "version": "848f163d0ef2"
+  "size": 4342505,
+  "version": "8175a0b49a6b"
  },
  {
   "name": "First Night",
   "gripIndex": 11,
   "capacity": 10,
+  "items": [
+   {},
+   {
+    "right": "iron_pickaxe"
+   },
+   {},
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "iron_pickaxe"
+   },
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "iron_pickaxe"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "iron_pickaxe"
+    },
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "iron_pickaxe"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "spyglass"
+    },
+    {},
+    {},
+    {
+     "right": "diamond_pickaxe"
+    },
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "emerald"
+    },
+    {},
+    {
+     "right": "golden_carrot"
+    },
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {
+     "right": "poppy"
+    },
+    {},
+    {},
+    {
+     "right": "diamond"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "Open house",
+   "Roof inspection",
+   "Housewarming gifts"
+  ],
   "file": "scenes/firstnight.bin",
   "cover": "scenes/firstnight.webp",
-  "size": 4937046,
-  "version": "be013dd68034"
+  "size": 5366630,
+  "version": "6cc8cad9dcfa"
  },
  {
   "name": "Ice Boat Grand Prix",
   "gripIndex": 12,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Final lap",
+   "Pileup",
+   "Photo finish"
+  ],
   "file": "scenes/prix.bin",
   "cover": "scenes/prix.webp",
-  "size": 4681410,
-  "version": "9a2f56278ca0"
+  "size": 4829278,
+  "version": "273b60b4706c"
  },
  {
   "name": "The Floor Is Lava",
   "gripIndex": 13,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {},
+    {},
+    {
+     "right": "water_bucket"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "bucket"
+    },
+    {},
+    {},
+    {
+     "right": "water_bucket"
+    }
+   ],
+   [
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "Hot footing",
+   "Table flip",
+   "Last safe shelf"
+  ],
   "file": "scenes/lava.bin",
   "cover": "scenes/lava.webp",
-  "size": 4768956,
-  "version": "6f8923a375da"
+  "size": 4623758,
+  "version": "e87dfe9c21b3"
  },
  {
   "name": "Fireworks on the Roof",
   "gripIndex": 14,
   "capacity": 10,
+  "items": [
+   {},
+   {
+    "right": "firework_rocket"
+   },
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "firework_rocket"
+   },
+   {},
+   {},
+   {
+    "right": "firework_rocket"
+   }
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "flint_and_steel"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "Showtime",
+   "Misfire",
+   "Victory dance"
+  ],
   "file": "scenes/roof.bin",
   "cover": "scenes/roof.webp",
-  "size": 5230066,
-  "version": "cbd2b641589e"
+  "size": 5408937,
+  "version": "4086e9107fc5"
  },
  {
   "name": "The Gang",
   "gripIndex": 15,
   "capacity": 10,
+  "items": [
+   {},
+   {
+    "right": "cookie"
+   },
+   {},
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "apple"
+   },
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "cookie"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "apple"
+    },
+    {},
+    {}
+   ],
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "cookie"
+    },
+    {},
+    {},
+    {
+     "right": "cookie"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "milk_bucket"
+    },
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Quiet please",
+   "Horror trailer",
+   "End credits"
+  ],
   "file": "scenes/gang.bin",
   "cover": "scenes/gang.webp",
-  "size": 3809200,
-  "version": "c7b0aecca0cd"
+  "size": 3707022,
+  "version": "ebb6eee64892"
  },
  {
   "name": "You Said Starter Base",
   "gripIndex": 16,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "iron_sword"
+    },
+    {},
+    {
+     "right": "diamond_sword"
+    },
+    {},
+    {},
+    {
+     "right": "iron_axe"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "iron_pickaxe"
+    }
+   ],
+   [
+    {},
+    {},
+    {
+     "right": "diamond"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    }
+   ]
+  ],
+  "titles": [
+   "The reveal",
+   "Storm the gate",
+   "Claim the castle"
+  ],
   "file": "scenes/fort.bin",
   "cover": "scenes/fort.webp",
-  "size": 5190355,
-  "version": "e65d428515fe"
+  "size": 5165435,
+  "version": "42e94bba4954"
  },
  {
   "name": "Everybody Sneak",
   "gripIndex": 17,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {
+    "right": "torch"
+   },
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "lantern"
+   },
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {
+     "right": "torch"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "lantern"
+    },
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "snowball"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "snowball"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "snowball"
+    },
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Do not move",
+   "Throw a decoy",
+   "It heard that"
+  ],
   "file": "scenes/sneak.bin",
   "cover": "scenes/sneak.webp",
-  "size": 4707884,
-  "version": "7ec93f8e4480"
+  "size": 4963952,
+  "version": "2852806233eb"
  },
  {
   "name": "Aquarium After Hours",
   "gripIndex": 18,
   "capacity": 10,
+  "items": [
+   {},
+   {},
+   {
+    "right": "spyglass"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "tropical_fish_bucket"
+   },
+   {},
+   {},
+   {
+    "right": "spyglass"
+   }
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {
+     "right": "spyglass"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "tropical_fish_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "spyglass"
+    }
+   ],
+   [
+    {},
+    {
+     "right": "spyglass"
+    },
+    {},
+    {},
+    {
+     "right": "spyglass"
+    },
+    {},
+    {},
+    {
+     "right": "tropical_fish_bucket"
+    },
+    {},
+    {}
+   ],
+   [
+    {},
+    {},
+    {
+     "right": "tropical_fish_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "tropical_fish_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "tropical_fish_bucket"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "Reef walk",
+   "Follow the turtle",
+   "Fish photobomb"
+  ],
   "file": "scenes/aquarium.bin",
   "cover": "scenes/aquarium.webp",
-  "size": 5173774,
-  "version": "6d5bb7f459f0"
+  "size": 5344870,
+  "version": "b1c4c5d89413"
  },
  {
   "name": "Last Hoop Wins",
   "gripIndex": 19,
   "capacity": 10,
+  "items": [
+   {
+    "right": "firework_rocket"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "firework_rocket"
+   },
+   {},
+   {},
+   {
+    "right": "firework_rocket"
+   },
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "Final hoop",
+   "Barrel roll",
+   "Cut inside"
+  ],
   "file": "scenes/hoops.bin",
   "cover": "scenes/hoops.webp",
-  "size": 4675396,
-  "version": "26cb468acaec"
+  "size": 4703196,
+  "version": "57795fb4086d"
  },
  {
   "name": "The Map Room",
   "gripIndex": 20,
   "capacity": 10,
+  "items": [
+   {
+    "right": "compass_16"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "book"
+   },
+   {},
+   {},
+   {
+    "right": "compass_16"
+   },
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "compass_16"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {},
+    {
+     "right": "compass_16"
+    },
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "compass_16"
+    },
+    {
+     "right": "compass_16"
+    },
+    {
+     "right": "book"
+    },
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {
+     "right": "compass_16"
+    }
+   ],
+   [
+    {
+     "right": "bow"
+    },
+    {},
+    {},
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "compass_16"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "book"
+    }
+   ]
+  ],
+  "titles": [
+   "Where next",
+   "Two wrong turns",
+   "Raid briefing"
+  ],
   "file": "scenes/maproom.bin",
   "cover": "scenes/maproom.webp",
-  "size": 5550345,
-  "version": "6af49d0a68a9"
+  "size": 5385815,
+  "version": "cb1d7511f558"
  },
  {
   "name": "Chicken Delivery",
   "gripIndex": 21,
   "capacity": 10,
+  "items": [
+   {},
+   {
+    "right": "egg"
+   },
+   {},
+   {},
+   {
+    "right": "wheat"
+   },
+   {},
+   {},
+   {
+    "right": "egg"
+   },
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "egg"
+    },
+    {},
+    {},
+    {
+     "right": "wheat"
+    },
+    {},
+    {},
+    {
+     "right": "egg"
+    },
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "egg"
+    },
+    {
+     "right": "egg"
+    },
+    {
+     "right": "egg"
+    },
+    {},
+    {
+     "right": "egg"
+    },
+    {},
+    {
+     "right": "egg"
+    },
+    {},
+    {
+     "right": "egg"
+    },
+    {
+     "right": "egg"
+    }
+   ],
+   [
+    {
+     "right": "wheat"
+    },
+    {},
+    {
+     "right": "wheat"
+    },
+    {},
+    {
+     "right": "wheat"
+    },
+    {},
+    {
+     "right": "wheat"
+    },
+    {
+     "right": "wheat"
+    },
+    {},
+    {
+     "right": "wheat"
+    }
+   ]
+  ],
+  "titles": [
+   "Wrong dispenser",
+   "Egg fight",
+   "Catch the chef"
+  ],
   "file": "scenes/chickens.bin",
   "cover": "scenes/chickens.webp",
-  "size": 5153338,
-  "version": "e7e95429c4ad"
+  "size": 5317204,
+  "version": "9cd6f78d4dd7"
  },
  {
   "name": "Last Torch",
@@ -266,10 +1970,33 @@ const pack=[
     "left": "iron_pickaxe"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "right": "torch",
+     "left": "iron_pickaxe"
+    }
+   ],
+   [
+    {
+     "right": "torch"
+    }
+   ],
+   [
+    {
+     "right": "torch"
+    }
+   ]
+  ],
+  "titles": [
+   "Last light",
+   "Duck under the beam",
+   "Run for daylight"
+  ],
   "file": "scenes/torch.bin",
   "cover": "scenes/torch.webp",
-  "size": 1189785,
-  "version": "acaa10b123d7"
+  "size": 1378032,
+  "version": "f82461f07b1c"
  },
  {
   "name": "One More Block",
@@ -278,10 +2005,28 @@ const pack=[
   "items": [
    {}
   ],
+  "loadouts": [
+   [
+    {}
+   ],
+   [
+    {}
+   ],
+   [
+    {
+     "right": "cookie"
+    }
+   ]
+  ],
+  "titles": [
+   "One more block",
+   "Rage quit",
+   "Victory screen"
+  ],
   "file": "scenes/desktop.bin",
   "cover": "scenes/desktop.webp",
-  "size": 1031182,
-  "version": "6ab8edcf35a6"
+  "size": 1257819,
+  "version": "1e63ed0dd6c4"
  },
  {
   "name": "Packed for Anything",
@@ -293,10 +2038,33 @@ const pack=[
     "left": "firework_rocket"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "right": "diamond_pickaxe",
+     "left": "firework_rocket"
+    }
+   ],
+   [
+    {
+     "right": "compass_16"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "Ready to go",
+   "Forgot the map",
+   "Rocket launch"
+  ],
   "file": "scenes/packed.bin",
   "cover": "scenes/packed.webp",
-  "size": 980443,
-  "version": "d8486c5678a5"
+  "size": 1049320,
+  "version": "8a445b90c2de"
  },
  {
   "name": "Respawn Point",
@@ -305,10 +2073,28 @@ const pack=[
   "items": [
    {}
   ],
+  "loadouts": [
+   [
+    {}
+   ],
+   [
+    {}
+   ],
+   [
+    {
+     "right": "water_bucket"
+    }
+   ]
+  ],
+  "titles": [
+   "Good morning",
+   "Five more minutes",
+   "Leap of faith"
+  ],
   "file": "scenes/respawn.bin",
   "cover": "scenes/respawn.webp",
-  "size": 1740545,
-  "version": "941ec12a4bf7"
+  "size": 1747288,
+  "version": "0d0dde70c27f"
  },
  {
   "name": "One Dirt Short",
@@ -317,10 +2103,28 @@ const pack=[
   "items": [
    {}
   ],
+  "loadouts": [
+   [
+    {}
+   ],
+   [
+    {}
+   ],
+   [
+    {
+     "right": "ender_pearl"
+    }
+   ]
+  ],
+  "titles": [
+   "Missing block",
+   "Do not look down",
+   "Long jump"
+  ],
   "file": "scenes/bridge.bin",
   "cover": "scenes/bridge.webp",
-  "size": 3320229,
-  "version": "cc884dee757b"
+  "size": 3441396,
+  "version": "91e304224157"
  },
  {
   "name": "First Diamond",
@@ -332,10 +2136,33 @@ const pack=[
     "right": "iron_pickaxe"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "left": "torch",
+     "right": "iron_pickaxe"
+    }
+   ],
+   [
+    {
+     "right": "diamond_pickaxe"
+    }
+   ],
+   [
+    {
+     "right": "diamond"
+    }
+   ]
+  ],
+  "titles": [
+   "First diamonds",
+   "Mine the vein",
+   "Show off the loot"
+  ],
   "file": "scenes/diamond.bin",
   "cover": "scenes/diamond.webp",
-  "size": 1115147,
-  "version": "22c4ad249c71"
+  "size": 1278398,
+  "version": "16ae17da6b30"
  },
  {
   "name": "End of the Line",
@@ -345,10 +2172,33 @@ const pack=[
    {},
    {}
   ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    }
+   ]
+  ],
+  "titles": [
+   "Off the rails",
+   "Brace for impact",
+   "Totem save"
+  ],
   "file": "scenes/station.bin",
   "cover": "scenes/station.webp",
-  "size": 2016381,
-  "version": "23b83b0a17cd"
+  "size": 1996043,
+  "version": "6462b0a304c6"
  },
  {
   "name": "The Wrong Bucket",
@@ -359,22 +2209,68 @@ const pack=[
     "right": "tropical_fish_bucket"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "right": "tropical_fish_bucket"
+    }
+   ],
+   [
+    {
+     "right": "bucket"
+    }
+   ],
+   [
+    {
+     "right": "water_bucket"
+    }
+   ]
+  ],
+  "titles": [
+   "Dive in",
+   "Backstroke",
+   "Reach for the surface"
+  ],
   "file": "scenes/bucket.bin",
   "cover": "scenes/bucket.webp",
-  "size": 1726947,
-  "version": "5a60c7c93b62"
+  "size": 1775286,
+  "version": "08c4bb09abeb"
  },
  {
   "name": "The Night Shift",
   "gripIndex": 30,
   "capacity": 1,
   "items": [
-   {}
+   {
+    "right": "spyglass"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "spyglass"
+    }
+   ],
+   [
+    {
+     "right": "lantern"
+    }
+   ],
+   [
+    {
+     "right": "bow"
+    }
+   ]
+  ],
+  "titles": [
+   "On watch",
+   "Sound the alarm",
+   "Incoming arrow"
   ],
   "file": "scenes/keeper.bin",
   "cover": "scenes/keeper.webp",
-  "size": 987445,
-  "version": "1114371c39c0"
+  "size": 1156324,
+  "version": "a31e2e9513ce"
  },
  {
   "name": "Inventory Full",
@@ -385,10 +2281,32 @@ const pack=[
     "right": "stone_pickaxe"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "right": "stone_pickaxe"
+    }
+   ],
+   [
+    {
+     "right": "book"
+    }
+   ],
+   [
+    {
+     "right": "diamond"
+    }
+   ]
+  ],
+  "titles": [
+   "Full pockets",
+   "Sort the loot",
+   "Panic drop"
+  ],
   "file": "scenes/inventory.bin",
   "cover": "scenes/inventory.webp",
-  "size": 1198232,
-  "version": "798d7921f68a"
+  "size": 1429425,
+  "version": "45d099f47d92"
  },
  {
   "name": "Look Up!",
@@ -398,10 +2316,33 @@ const pack=[
    {},
    {}
   ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "poppy"
+    },
+    {
+     "right": "poppy"
+    }
+   ]
+  ],
+  "titles": [
+   "Look up",
+   "Duck the bee",
+   "Flower bribe"
+  ],
   "file": "scenes/lookup.bin",
   "cover": "scenes/lookup.webp",
-  "size": 1490091,
-  "version": "77050ecc09f5"
+  "size": 1460773,
+  "version": "065f6d51a407"
  },
  {
   "name": "Half a Heart",
@@ -415,10 +2356,37 @@ const pack=[
     "right": "golden_apple"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "left": "golden_apple"
+    },
+    {
+     "right": "golden_apple"
+    }
+   ],
+   [
+    {
+     "right": "golden_apple"
+    },
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "golden_apple"
+    }
+   ]
+  ],
+  "titles": [
+   "Last apple",
+   "Keep away",
+   "Peace offering"
+  ],
   "file": "scenes/hearts.bin",
   "cover": "scenes/hearts.webp",
-  "size": 1648336,
-  "version": "aeaf1df9f8a3"
+  "size": 1781300,
+  "version": "cecafac43b2f"
  },
  {
   "name": "Double Take",
@@ -428,10 +2396,33 @@ const pack=[
    {},
    {}
   ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "diamond"
+    },
+    {
+     "right": "diamond"
+    }
+   ]
+  ],
+  "titles": [
+   "Mirror check",
+   "Wrong reflection",
+   "Copy this"
+  ],
   "file": "scenes/mirror.bin",
   "cover": "scenes/mirror.webp",
-  "size": 1839875,
-  "version": "5bdcdda26b74"
+  "size": 1902784,
+  "version": "a865ccb18550"
  },
  {
   "name": "Missed the Boat",
@@ -441,10 +2432,29 @@ const pack=[
    {},
    {}
   ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Overboard",
+   "Reach for me",
+   "Splash fight"
+  ],
   "file": "scenes/dock.bin",
   "cover": "scenes/dock.webp",
-  "size": 3346335,
-  "version": "8079bacca83a"
+  "size": 2934722,
+  "version": "ca74c6b9be07"
  },
  {
   "name": "One Bed Short",
@@ -454,10 +2464,31 @@ const pack=[
    {},
    {}
   ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "clock_00"
+    }
+   ]
+  ],
+  "titles": [
+   "Last bed",
+   "Race to sleep",
+   "Wake up call"
+  ],
   "file": "scenes/bedtime.bin",
   "cover": "scenes/bedtime.webp",
-  "size": 1729002,
-  "version": "92fc57071cf3"
+  "size": 1907091,
+  "version": "32c14f7ab826"
  },
  {
   "name": "Trade Offer",
@@ -471,10 +2502,39 @@ const pack=[
     "right": "music_disc_cat"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "left": "music_disc_cat"
+    },
+    {
+     "right": "music_disc_cat"
+    }
+   ],
+   [
+    {
+     "right": "emerald"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "music_disc_cat"
+    },
+    {
+     "right": "music_disc_cat"
+    }
+   ]
+  ],
+  "titles": [
+   "Double order",
+   "Refund please",
+   "Dance off"
+  ],
   "file": "scenes/market.bin",
   "cover": "scenes/market.webp",
-  "size": 1652172,
-  "version": "53c420a9e937"
+  "size": 1716421,
+  "version": "330e9e4ef1a8"
  },
  {
   "name": "Hold the Ladder",
@@ -484,10 +2544,29 @@ const pack=[
    {},
    {}
   ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Going down",
+   "Catch me",
+   "Too late"
+  ],
   "file": "scenes/ladder.bin",
   "cover": "scenes/ladder.webp",
-  "size": 2107055,
-  "version": "3e7efe0a3cf7"
+  "size": 2222627,
+  "version": "4bffa4266a10"
  },
  {
   "name": "Photo Finish",
@@ -501,10 +2580,39 @@ const pack=[
     "left": "firework_rocket"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "left": "firework_rocket"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "Wing to wing",
+   "Barrel roll",
+   "Emergency rockets"
+  ],
   "file": "scenes/finish.bin",
   "cover": "scenes/finish.webp",
-  "size": 1783090,
-  "version": "a37318de7a6f"
+  "size": 1807145,
+  "version": "f42592682666"
  },
  {
   "name": "Save Me a Seat",
@@ -518,35 +2626,2506 @@ const pack=[
     "left": "cookie"
    }
   ],
+  "loadouts": [
+   [
+    {
+     "right": "cookie"
+    },
+    {
+     "left": "cookie"
+    }
+   ],
+   [
+    {},
+    {
+     "right": "cookie"
+    }
+   ],
+   [
+    {
+     "right": "milk_bucket"
+    },
+    {
+     "right": "cookie"
+    }
+   ]
+  ],
+  "titles": [
+   "Snack break",
+   "Cookie thief",
+   "Last call"
+  ],
   "file": "scenes/swing.bin",
   "cover": "scenes/swing.webp",
-  "size": 2149360,
-  "version": "0ea72238b77a"
+  "size": 1929117,
+  "version": "18b79b786ff1"
+ },
+ {
+  "name": "Trust Issues",
+  "gripIndex": 42,
+  "capacity": 2,
+  "items": [
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "water_bucket"
+    }
+   ]
+  ],
+  "titles": [
+   "Let go",
+   "Hanging by a hand",
+   "Bucket clutch"
+  ],
+  "file": "scenes/settrust.bin",
+  "cover": "scenes/settrust.webp",
+  "size": 1975616,
+  "version": "868f766fdc2b"
+ },
+ {
+  "name": "Both Are Bad",
+  "gripIndex": 43,
+  "capacity": 1,
+  "items": [
+   {}
+  ],
+  "loadouts": [
+   [
+    {}
+   ],
+   [
+    {}
+   ],
+   [
+    {
+     "right": "totem_of_undying"
+    }
+   ]
+  ],
+  "titles": [
+   "Pick a button",
+   "Hit both",
+   "Take cover"
+  ],
+  "file": "scenes/setbuttons.bin",
+  "cover": "scenes/setbuttons.webp",
+  "size": 973881,
+  "version": "d08c001ce637"
+ },
+ {
+  "name": "Totally Fine",
+  "gripIndex": 44,
+  "capacity": 1,
+  "items": [
+   {
+    "right": "milk_bucket"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "milk_bucket"
+    }
+   ],
+   [
+    {
+     "right": "bucket"
+    }
+   ],
+   [
+    {
+     "right": "ender_pearl"
+    }
+   ]
+  ],
+  "titles": [
+   "Coffee break",
+   "Out of water",
+   "Abort mission"
+  ],
+  "file": "scenes/setfine.bin",
+  "cover": "scenes/setfine.webp",
+  "size": 1420840,
+  "version": "a22d35ba11bf"
+ },
+ {
+  "name": "Is This a Parrot",
+  "gripIndex": 45,
+  "capacity": 1,
+  "items": [
+   {
+    "right": "spyglass"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "spyglass"
+    }
+   ],
+   [
+    {
+     "right": "poppy"
+    }
+   ],
+   [
+    {}
+   ]
+  ],
+  "titles": [
+   "Study the specimen",
+   "Offer a flower",
+   "Run for it"
+  ],
+  "file": "scenes/setbee.bin",
+  "cover": "scenes/setbee.webp",
+  "size": 1555491,
+  "version": "7bb51acd2f49"
+ },
+ {
+  "name": "Full Inventory",
+  "gripIndex": 46,
+  "capacity": 1,
+  "items": [
+   {
+    "right": "iron_axe"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "iron_axe"
+    }
+   ],
+   [
+    {}
+   ],
+   [
+    {}
+   ]
+  ],
+  "titles": [
+   "Pumpkin harvest",
+   "It rolled away",
+   "Catch it"
+  ],
+  "file": "scenes/setpumpkin.bin",
+  "cover": "scenes/setpumpkin.webp",
+  "size": 1501210,
+  "version": "30438fb65b67"
+ },
+ {
+  "name": "Pearl Insurance",
+  "gripIndex": 47,
+  "capacity": 1,
+  "items": [
+   {
+    "right": "ender_pearl"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "ender_pearl"
+    }
+   ],
+   [
+    {}
+   ],
+   [
+    {
+     "right": "totem_of_undying"
+    }
+   ]
+  ],
+  "titles": [
+   "Line it up",
+   "Throw the pearl",
+   "Wrong island"
+  ],
+  "file": "scenes/setpearl.bin",
+  "cover": "scenes/setpearl.webp",
+  "size": 1054939,
+  "version": "9f3683a3ed37"
+ },
+ {
+  "name": "One More Record",
+  "gripIndex": 48,
+  "capacity": 1,
+  "items": [
+   {
+    "right": "music_disc_cat"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "music_disc_cat"
+    }
+   ],
+   [
+    {}
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "Drop the needle",
+   "Dance break",
+   "Stage dive"
+  ],
+  "file": "scenes/setdisco.bin",
+  "cover": "scenes/setdisco.webp",
+  "size": 1206823,
+  "version": "c2c2109c08f2"
+ },
+ {
+  "name": "Never Dig Down",
+  "gripIndex": 49,
+  "capacity": 1,
+  "items": [
+   {
+    "right": "diamond_pickaxe"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "diamond_pickaxe"
+    }
+   ],
+   [
+    {
+     "right": "lava_bucket"
+    }
+   ],
+   [
+    {
+     "right": "ender_pearl"
+    }
+   ]
+  ],
+  "titles": [
+   "Ancient debris",
+   "One block too far",
+   "Panic pearl"
+  ],
+  "file": "scenes/setdebris.bin",
+  "cover": "scenes/setdebris.webp",
+  "size": 1206900,
+  "version": "61bd75af2819"
+ },
+ {
+  "name": "Birthday for One",
+  "gripIndex": 50,
+  "capacity": 1,
+  "items": [
+   {}
+  ],
+  "loadouts": [
+   [
+    {}
+   ],
+   [
+    {}
+   ],
+   [
+    {
+     "right": "milk_bucket"
+    }
+   ]
+  ],
+  "titles": [
+   "Make a wish",
+   "Blow out the candles",
+   "My whole cake"
+  ],
+  "file": "scenes/setcake.bin",
+  "cover": "scenes/setcake.webp",
+  "size": 1196979,
+  "version": "f0cdeb915acb"
+ },
+ {
+  "name": "King of the Hill",
+  "gripIndex": 51,
+  "capacity": 1,
+  "items": [
+   {
+    "right": "golden_sword"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "golden_sword"
+    }
+   ],
+   [
+    {}
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "The coronation",
+   "Dropped the crown",
+   "Victory lap"
+  ],
+  "file": "scenes/setcrown.bin",
+  "cover": "scenes/setcrown.webp",
+  "size": 1343770,
+  "version": "385ffb24ccf1"
+ },
+ {
+  "name": "Overdue",
+  "gripIndex": 52,
+  "capacity": 1,
+  "items": [
+   {
+    "right": "book"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "book"
+    }
+   ],
+   [
+    {
+     "right": "book"
+    }
+   ],
+   [
+    {}
+   ]
+  ],
+  "titles": [
+   "Return quietly",
+   "Sensor goes off",
+   "Run past the shelves"
+  ],
+  "file": "scenes/setlibrary.bin",
+  "cover": "scenes/setlibrary.webp",
+  "size": 1150882,
+  "version": "7fa7eb27c936"
+ },
+ {
+  "name": "You Too",
+  "gripIndex": 53,
+  "capacity": 2,
+  "items": [
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "egg"
+    }
+   ]
+  ],
+  "titles": [
+   "Same disguise",
+   "Finger pointing",
+   "Blame the chicken"
+  ],
+  "file": "scenes/setpoint.bin",
+  "cover": "scenes/setpoint.webp",
+  "size": 1911095,
+  "version": "6300457ae2c8"
+ },
+ {
+  "name": "High Noon",
+  "gripIndex": 54,
+  "capacity": 2,
+  "items": [
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "bow"
+    },
+    {
+     "right": "crossbow"
+    }
+   ],
+   [
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "cookie"
+    }
+   ]
+  ],
+  "titles": [
+   "Showdown",
+   "Draw",
+   "Brought a cookie"
+  ],
+  "file": "scenes/setduel.bin",
+  "cover": "scenes/setduel.webp",
+  "size": 1566649,
+  "version": "6c711db58821"
+ },
+ {
+  "name": "Biggest Catch",
+  "gripIndex": 55,
+  "capacity": 2,
+  "items": [
+   {
+    "right": "fishing_rod"
+   },
+   {
+    "right": "fishing_rod"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "fishing_rod"
+    },
+    {
+     "right": "fishing_rod"
+    }
+   ],
+   [
+    {
+     "right": "fishing_rod"
+    },
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "tropical_fish_bucket"
+    }
+   ]
+  ],
+  "titles": [
+   "Go fishing",
+   "It got away",
+   "Fish slap"
+  ],
+  "file": "scenes/setfish.bin",
+  "cover": "scenes/setfish.webp",
+  "size": 2721680,
+  "version": "8ae277df9334"
+ },
+ {
+  "name": "Friendly Fire",
+  "gripIndex": 56,
+  "capacity": 2,
+  "items": [
+   {
+    "right": "snowball"
+   },
+   {
+    "right": "snowball"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "snowball"
+    },
+    {
+     "right": "snowball"
+    }
+   ],
+   [
+    {
+     "right": "snowball"
+    },
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "snowball"
+    }
+   ]
+  ],
+  "titles": [
+   "Snowball pact",
+   "Betrayal",
+   "Counterattack"
+  ],
+  "file": "scenes/setsnowball.bin",
+  "cover": "scenes/setsnowball.webp",
+  "size": 1382609,
+  "version": "40fb6862e10f"
+ },
+ {
+  "name": "My Last Brain Cell",
+  "gripIndex": 57,
+  "capacity": 2,
+  "items": [
+   {
+    "right": "book"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "book"
+    },
+    {}
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "book"
+    }
+   ]
+  ],
+  "titles": [
+   "Study the code",
+   "Pull the lever",
+   "No idea"
+  ],
+  "file": "scenes/setrepeat.bin",
+  "cover": "scenes/setrepeat.webp",
+  "size": 1531756,
+  "version": "91363df7d483"
+ },
+ {
+  "name": "After You",
+  "gripIndex": 58,
+  "capacity": 2,
+  "items": [
+   {
+    "right": "flint_and_steel"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "flint_and_steel"
+    },
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "ender_pearl"
+    }
+   ],
+   [
+    {
+     "right": "ender_pearl"
+    },
+    {
+     "right": "ender_pearl"
+    }
+   ]
+  ],
+  "titles": [
+   "Polite refusal",
+   "Push first",
+   "Double back"
+  ],
+  "file": "scenes/setportal.bin",
+  "cover": "scenes/setportal.webp",
+  "size": 1566582,
+  "version": "e0ccc5d80d02"
+ },
+ {
+  "name": "Table Flip",
+  "gripIndex": 59,
+  "capacity": 2,
+  "items": [
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "book"
+    },
+    {}
+   ],
+   [
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Plan the move",
+   "Objection",
+   "Rage quit"
+  ],
+  "file": "scenes/setchess.bin",
+  "cover": "scenes/setchess.webp",
+  "size": 1360986,
+  "version": "a284a19603c0"
+ },
+ {
+  "name": "Finders Keepers",
+  "gripIndex": 60,
+  "capacity": 2,
+  "items": [
+   {},
+   {
+    "right": "torch"
+   }
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "torch"
+    }
+   ],
+   [
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "iron_sword"
+    }
+   ]
+  ],
+  "titles": [
+   "Spot the treasure",
+   "Race for it",
+   "Fight over it"
+  ],
+  "file": "scenes/setloot.bin",
+  "cover": "scenes/setloot.webp",
+  "size": 1644111,
+  "version": "8b0c811af068"
+ },
+ {
+  "name": "Battle of the Bands",
+  "gripIndex": 61,
+  "capacity": 2,
+  "items": [
+   {
+    "right": "music_disc_cat"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "music_disc_cat"
+    },
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "music_disc_cat"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "Sound check",
+   "Solo battle",
+   "Encore"
+  ],
+  "file": "scenes/setband.bin",
+  "cover": "scenes/setband.webp",
+  "size": 1505291,
+  "version": "f2dae1ff11b3"
+ },
+ {
+  "name": "Wrong Wire",
+  "gripIndex": 62,
+  "capacity": 10,
+  "items": [
+   {},
+   {
+    "right": "brush"
+   },
+   {},
+   {},
+   {
+    "right": "book"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "brush"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "brush"
+    },
+    {},
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "brush"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "flint_and_steel"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "flint_and_steel"
+    },
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {}
+   ]
+  ],
+  "titles": [
+   "Cut the wire",
+   "Wrong answer",
+   "Scatter"
+  ],
+  "file": "scenes/settnt.bin",
+  "cover": "scenes/settnt.webp",
+  "size": 5211089,
+  "version": "43eae9080e63"
+ },
+ {
+  "name": "Food Fight",
+  "gripIndex": 63,
+  "capacity": 10,
+  "items": [
+   {
+    "right": "bread"
+   },
+   {},
+   {
+    "right": "cooked_beef"
+   },
+   {
+    "right": "apple"
+   },
+   {
+    "right": "cookie"
+   },
+   {},
+   {
+    "right": "milk_bucket"
+   },
+   {},
+   {},
+   {
+    "right": "cookie"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "bread"
+    },
+    {},
+    {
+     "right": "cooked_beef"
+    },
+    {
+     "right": "apple"
+    },
+    {
+     "right": "cookie"
+    },
+    {},
+    {
+     "right": "milk_bucket"
+    },
+    {},
+    {},
+    {
+     "right": "cookie"
+    }
+   ],
+   [
+    {
+     "right": "cookie"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "apple"
+    },
+    {},
+    {
+     "right": "cookie"
+    },
+    {},
+    {
+     "right": "egg"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "apple"
+    },
+    {
+     "right": "cookie"
+    },
+    {
+     "right": "egg"
+    },
+    {
+     "right": "bread"
+    },
+    {
+     "right": "egg"
+    },
+    {
+     "right": "cooked_beef"
+    },
+    {
+     "right": "cookie"
+    },
+    {
+     "right": "potato"
+    },
+    {
+     "right": "cookie"
+    },
+    {
+     "right": "apple"
+    }
+   ]
+  ],
+  "titles": [
+   "Dinner bell",
+   "First throw",
+   "All out war"
+  ],
+  "file": "scenes/setfeast.bin",
+  "cover": "scenes/setfeast.webp",
+  "size": 4827911,
+  "version": "7111d8a02f29"
+ },
+ {
+  "name": "Egg Custody",
+  "gripIndex": 64,
+  "capacity": 10,
+  "items": [
+   {
+    "right": "diamond_sword"
+   },
+   {},
+   {},
+   {
+    "right": "ender_eye"
+   },
+   {},
+   {},
+   {
+    "right": "iron_sword"
+   },
+   {},
+   {},
+   {
+    "right": "bow"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "diamond_sword"
+    },
+    {},
+    {},
+    {
+     "right": "ender_eye"
+    },
+    {},
+    {},
+    {
+     "right": "iron_sword"
+    },
+    {},
+    {},
+    {
+     "right": "bow"
+    }
+   ],
+   [
+    {},
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {},
+    {
+     "right": "ender_eye"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "ender_pearl"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "ender_eye"
+    },
+    {},
+    {},
+    {
+     "right": "netherite_sword"
+    },
+    {},
+    {
+     "right": "diamond_sword"
+    },
+    {},
+    {},
+    {
+     "right": "bow"
+    },
+    {
+     "right": "iron_axe"
+    }
+   ]
+  ],
+  "titles": [
+   "Protect the egg",
+   "Someone touched it",
+   "Chase the thief"
+  ],
+  "file": "scenes/setdragon.bin",
+  "cover": "scenes/setdragon.webp",
+  "size": 4251630,
+  "version": "24e5447d0b9a"
+ },
+ {
+  "name": "Trial by Chicken",
+  "gripIndex": 65,
+  "capacity": 10,
+  "items": [
+   {},
+   {
+    "right": "book"
+   },
+   {},
+   {},
+   {
+    "right": "book"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "book"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "book"
+    },
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {},
+    {
+     "right": "mace"
+    },
+    {},
+    {},
+    {
+     "right": "book"
+    },
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "emerald"
+    },
+    {
+     "right": "emerald"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "All rise",
+   "Objection",
+   "Acquitted"
+  ],
+  "file": "scenes/setcourt.bin",
+  "cover": "scenes/setcourt.webp",
+  "size": 5158350,
+  "version": "df8c4e87c3fa"
+ },
+ {
+  "name": "Hive Mind",
+  "gripIndex": 66,
+  "capacity": 10,
+  "items": [
+   {
+    "right": "honey_bottle"
+   },
+   {
+    "right": "poppy"
+   },
+   {},
+   {},
+   {
+    "right": "honey_bottle"
+   },
+   {},
+   {
+    "right": "poppy"
+   },
+   {},
+   {
+    "right": "honey_bottle"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "honey_bottle"
+    },
+    {
+     "right": "poppy"
+    },
+    {},
+    {},
+    {
+     "right": "honey_bottle"
+    },
+    {},
+    {
+     "right": "poppy"
+    },
+    {},
+    {
+     "right": "honey_bottle"
+    },
+    {}
+   ],
+   [
+    {},
+    {},
+    {},
+    {
+     "right": "iron_axe"
+    },
+    {},
+    {
+     "right": "honey_bottle"
+    },
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "poppy"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "poppy"
+    },
+    {},
+    {},
+    {
+     "right": "poppy"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "Collect the honey",
+   "Who hit the hive",
+   "Dive for cover"
+  ],
+  "file": "scenes/sethoney.bin",
+  "cover": "scenes/sethoney.webp",
+  "size": 5386966,
+  "version": "9f13ed23f9c4"
+ },
+ {
+  "name": "Overtime",
+  "gripIndex": 67,
+  "capacity": 10,
+  "items": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   [
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "Kickoff",
+   "Save the shot",
+   "Victory lap"
+  ],
+  "file": "scenes/setgoal.bin",
+  "cover": "scenes/setgoal.webp",
+  "size": 4272063,
+  "version": "7c5468337b78"
+ },
+ {
+  "name": "Last Block Standing",
+  "gripIndex": 68,
+  "capacity": 10,
+  "items": [
+   {
+    "right": "diamond_shovel"
+   },
+   {
+    "right": "diamond_shovel"
+   },
+   {},
+   {
+    "right": "diamond_shovel"
+   },
+   {
+    "right": "diamond_shovel"
+   },
+   {},
+   {
+    "right": "diamond_shovel"
+   },
+   {
+    "right": "diamond_shovel"
+   },
+   {},
+   {
+    "right": "diamond_shovel"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "diamond_shovel"
+    },
+    {
+     "right": "diamond_shovel"
+    },
+    {},
+    {
+     "right": "diamond_shovel"
+    },
+    {
+     "right": "diamond_shovel"
+    },
+    {},
+    {
+     "right": "diamond_shovel"
+    },
+    {
+     "right": "diamond_shovel"
+    },
+    {},
+    {
+     "right": "diamond_shovel"
+    }
+   ],
+   [
+    {
+     "right": "diamond_shovel"
+    },
+    {},
+    {
+     "right": "diamond_shovel"
+    },
+    {},
+    {
+     "right": "diamond_shovel"
+    },
+    {
+     "right": "diamond_shovel"
+    },
+    {
+     "right": "diamond_shovel"
+    },
+    {},
+    {
+     "right": "diamond_shovel"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "diamond_shovel"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "diamond_shovel"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "diamond_shovel"
+    }
+   ]
+  ],
+  "titles": [
+   "Dig in",
+   "Betray the team",
+   "Last jump"
+  ],
+  "file": "scenes/setspleef.bin",
+  "cover": "scenes/setspleef.webp",
+  "size": 4066903,
+  "version": "d596fe4f5bf7"
+ },
+ {
+  "name": "Village Alarm",
+  "gripIndex": 69,
+  "capacity": 10,
+  "items": [
+   {},
+   {},
+   {
+    "right": "compass_16"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "bow"
+   },
+   {},
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {},
+    {
+     "right": "compass_16"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "bow"
+    },
+    {},
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "bow"
+    },
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "crossbow"
+    },
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "stone_sword"
+    },
+    {
+     "right": "golden_sword"
+    },
+    {
+     "right": "mace"
+    },
+    {
+     "right": "iron_axe"
+    },
+    {},
+    {
+     "right": "iron_sword"
+    }
+   ],
+   [
+    {
+     "right": "emerald"
+    },
+    {},
+    {
+     "right": "emerald"
+    },
+    {},
+    {
+     "right": "emerald"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "emerald"
+    },
+    {},
+    {
+     "right": "emerald"
+    }
+   ]
+  ],
+  "titles": [
+   "Ring the bell",
+   "Defend the gate",
+   "Hero of the village"
+  ],
+  "file": "scenes/setraid.bin",
+  "cover": "scenes/setraid.webp",
+  "size": 4559743,
+  "version": "e858ce5db559"
+ },
+ {
+  "name": "Pig Pit Crew",
+  "gripIndex": 70,
+  "capacity": 10,
+  "items": [
+   {
+    "right": "carrot"
+   },
+   {},
+   {},
+   {
+    "right": "carrot"
+   },
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "carrot"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "carrot"
+    },
+    {},
+    {},
+    {
+     "right": "carrot"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "carrot"
+    },
+    {}
+   ],
+   [
+    {
+     "right": "carrot"
+    },
+    {
+     "right": "carrot"
+    },
+    {},
+    {},
+    {
+     "right": "lead"
+    },
+    {},
+    {
+     "right": "carrot"
+    },
+    {},
+    {},
+    {
+     "right": "lead"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "carrot"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "carrot"
+    }
+   ]
+  ],
+  "titles": [
+   "Ready to race",
+   "Pig on the loose",
+   "Photo finish"
+  ],
+  "file": "scenes/setpig.bin",
+  "cover": "scenes/setpig.webp",
+  "size": 4604326,
+  "version": "68c3f19e2ca0"
+ },
+ {
+  "name": "Vault Alarm",
+  "gripIndex": 71,
+  "capacity": 10,
+  "items": [
+   {
+    "right": "brush"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "iron_pickaxe"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "flint_and_steel"
+   },
+   {}
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "brush"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "iron_pickaxe"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "flint_and_steel"
+    },
+    {}
+   ],
+   [
+    {},
+    {},
+    {
+     "right": "diamond"
+    },
+    {},
+    {},
+    {
+     "right": "emerald"
+    },
+    {},
+    {
+     "right": "golden_carrot"
+    },
+    {},
+    {
+     "right": "diamond"
+    }
+   ],
+   [
+    {
+     "right": "diamond"
+    },
+    {
+     "right": "diamond"
+    },
+    {},
+    {},
+    {
+     "right": "emerald"
+    },
+    {},
+    {},
+    {
+     "right": "diamond"
+    },
+    {},
+    {
+     "right": "emerald"
+    }
+   ]
+  ],
+  "titles": [
+   "Crack the vault",
+   "Caught red handed",
+   "Escape with the loot"
+  ],
+  "file": "scenes/setheist.bin",
+  "cover": "scenes/setheist.webp",
+  "size": 4485774,
+  "version": "1fb774f3b6ba"
+ },
+ {
+  "name": "Spawn Steps",
+  "gripIndex": 72,
+  "capacity": 20,
+  "items": [
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {},
+   {
+    "right": "diamond"
+   },
+   {},
+   {},
+   {
+    "right": "golden_apple"
+   },
+   {},
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {},
+   {
+    "right": "diamond"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "firework_rocket"
+   },
+   {},
+   {}
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "diamond"
+    },
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "diamond"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {}
+   ],
+   [
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "Server photo",
+   "Totem flex",
+   "Everyone jump"
+  ],
+  "file": "scenes/setsteps.bin",
+  "cover": "scenes/setsteps.webp",
+  "size": 7222619,
+  "version": "f3aaf91cf5fd"
+ },
+ {
+  "name": "After the Raid",
+  "gripIndex": 73,
+  "capacity": 20,
+  "items": [
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {
+    "right": "golden_apple"
+   },
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {
+    "right": "golden_apple"
+   },
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {
+    "right": "totem_of_undying"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "golden_apple"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "totem_of_undying"
+    }
+   ],
+   [
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "netherite_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {
+     "right": "mace"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "iron_axe"
+    },
+    {
+     "right": "crossbow"
+    },
+    {
+     "right": "netherite_sword"
+    },
+    {},
+    {
+     "right": "golden_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "crossbow"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "netherite_sword"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {}
+   ]
+  ],
+  "titles": [
+   "Last survivors",
+   "Defend the wall",
+   "Celebrate"
+  ],
+  "file": "scenes/setcitadel.bin",
+  "cover": "scenes/setcitadel.webp",
+  "size": 7172475,
+  "version": "59352a370489"
+ },
+ {
+  "name": "Roll Call",
+  "gripIndex": 74,
+  "capacity": 20,
+  "items": [
+   {
+    "right": "golden_apple"
+   },
+   {},
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "golden_apple"
+   },
+   {},
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "diamond"
+   },
+   {},
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {},
+   {
+    "right": "golden_apple"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "golden_apple"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "diamond"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "golden_apple"
+    }
+   ],
+   [
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {},
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "netherite_sword"
+    },
+    {
+     "right": "mace"
+    },
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {},
+    {
+     "right": "golden_sword"
+    },
+    {
+     "right": "crossbow"
+    },
+    {},
+    {
+     "right": "iron_sword"
+    },
+    {
+     "right": "netherite_sword"
+    },
+    {
+     "right": "diamond_sword"
+    },
+    {
+     "right": "bow"
+    },
+    {
+     "right": "totem_of_undying"
+    }
+   ],
+   [
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "Guild portrait",
+   "Choose sides",
+   "Break formation"
+  ],
+  "file": "scenes/sethall.bin",
+  "cover": "scenes/sethall.webp",
+  "size": 7517413,
+  "version": "56505a7e8355"
+ },
+ {
+  "name": "Omega Rising",
+  "gripIndex": 75,
+  "capacity": 20,
+  "items": [
+   {},
+   {
+    "right": "golden_apple"
+   },
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {
+    "right": "diamond"
+   },
+   {},
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {
+    "right": "golden_apple"
+   },
+   {},
+   {},
+   {},
+   {
+    "right": "diamond"
+   },
+   {},
+   {},
+   {
+    "right": "totem_of_undying"
+   },
+   {},
+   {
+    "right": "golden_apple"
+   }
+  ],
+  "loadouts": [
+   [
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "diamond"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "diamond"
+    },
+    {},
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {
+     "right": "golden_apple"
+    }
+   ],
+   [
+    {
+     "right": "diamond_sword"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {
+     "right": "iron_sword"
+    },
+    {},
+    {
+     "right": "bow"
+    },
+    {},
+    {
+     "right": "mace"
+    },
+    {
+     "right": "bow"
+    },
+    {
+     "right": "crossbow"
+    },
+    {
+     "right": "golden_sword"
+    },
+    {},
+    {},
+    {},
+    {
+     "right": "iron_sword"
+    },
+    {},
+    {
+     "right": "diamond_sword"
+    },
+    {},
+    {},
+    {
+     "right": "netherite_sword"
+    }
+   ],
+   [
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "totem_of_undying"
+    },
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "firework_rocket"
+    },
+    {},
+    {
+     "right": "golden_apple"
+    },
+    {
+     "right": "firework_rocket"
+    }
+   ]
+  ],
+  "titles": [
+   "The last ones left",
+   "Back on your feet",
+   "Victory rush"
+  ],
+  "file": "scenes/setomega.bin",
+  "cover": "scenes/setomega.webp",
+  "size": 7786331,
+  "version": "95e67d4d7442"
  }
 ];
 const letters={"0":[5,14,17,25,21,19,17,14,0],"1":[5,4,6,4,4,4,4,31,0],"2":[5,14,17,16,12,2,17,31,0],"3":[5,14,17,16,12,16,17,14,0],"4":[5,24,20,18,17,31,16,16,0],"5":[5,31,1,15,16,16,17,14,0],"6":[5,12,2,1,15,17,17,14,0],"7":[5,31,17,16,8,4,4,4,0],"8":[5,14,17,17,14,17,17,14,0],"9":[5,14,17,17,30,16,8,6,0]," ":[3,0,0,0,0,0,0,0,0],"!":[1,1,1,1,1,1,0,1,0],"\"":[3,5,5,0,0,0,0,0,0],"#":[5,10,10,31,10,31,10,10,0],"$":[5,4,30,1,14,16,15,4,0],"%":[5,17,9,8,4,2,18,17,0],"&":[5,4,10,4,22,13,9,22,0],"'":[1,1,1,0,0,0,0,0,0],"(":[3,4,2,1,1,1,2,4,0],")":[3,1,2,4,4,4,2,1,0],"*":[3,5,2,5,0,0,0,0,0],"+":[5,0,4,4,31,4,4,0,0],",":[1,0,0,0,0,0,0,1,1],"-":[5,0,0,0,31,0,0,0,0],".":[1,0,0,0,0,0,0,1,0],"/":[5,16,8,8,4,2,2,1,0],":":[1,0,0,1,0,0,0,1,0],";":[1,0,0,1,0,0,0,1,1],"\u003c":[4,8,4,2,1,2,4,8,0],"=":[5,0,0,31,0,0,31,0,0],">":[4,1,2,4,8,4,2,1,0],"?":[5,14,17,16,8,4,0,4,0],"@":[6,0,30,33,45,37,61,1,30],"A":[5,14,17,31,17,17,17,17,0],"B":[5,15,17,15,17,17,17,15,0],"C":[5,14,17,1,1,1,17,14,0],"D":[5,15,17,17,17,17,17,15,0],"E":[5,31,1,7,1,1,1,31,0],"F":[5,31,1,7,1,1,1,1,0],"G":[5,30,1,25,17,17,17,14,0],"H":[5,17,17,31,17,17,17,17,0],"I":[3,7,2,2,2,2,2,7,0],"J":[5,16,16,16,16,16,17,14,0],"K":[5,17,9,7,9,17,17,17,0],"L":[5,1,1,1,1,1,1,31,0],"M":[5,17,27,21,17,17,17,17,0],"N":[5,17,19,21,25,17,17,17,0],"O":[5,14,17,17,17,17,17,14,0],"P":[5,15,17,15,1,1,1,1,0],"Q":[5,14,17,17,17,17,9,22,0],"R":[5,15,17,15,17,17,17,17,0],"S":[5,30,1,14,16,16,17,14,0],"T":[5,31,4,4,4,4,4,4,0],"U":[5,17,17,17,17,17,17,14,0],"V":[5,17,17,17,17,10,10,4,0],"W":[5,17,17,17,17,21,27,17,0],"X":[5,17,10,4,10,17,17,17,0],"Y":[5,17,10,4,4,4,4,4,0],"Z":[5,31,16,8,4,2,1,31,0],"[":[3,7,1,1,1,1,1,7,0],"\\":[5,1,2,2,4,8,8,16,0],"]":[3,7,4,4,4,4,4,7,0],"^":[5,4,10,17,0,0,0,0,0],"_":[5,0,0,0,0,0,0,0,31],"`":[2,1,2,0,0,0,0,0,0],"a":[5,0,0,14,16,30,17,30,0],"b":[5,1,1,13,19,17,17,15,0],"c":[5,0,0,14,17,1,17,14,0],"d":[5,16,16,22,25,17,17,30,0],"e":[5,0,0,14,17,31,1,30,0],"f":[4,12,2,15,2,2,2,2,0],"g":[5,0,0,30,17,17,30,16,15],"h":[5,1,1,13,19,17,17,17,0],"i":[1,1,0,1,1,1,1,1,0],"j":[5,16,0,16,16,16,17,17,14],"k":[4,1,1,9,5,3,5,9,0],"l":[2,1,1,1,1,1,1,2,0],"m":[5,0,0,11,21,21,17,17,0],"n":[5,0,0,15,17,17,17,17,0],"o":[5,0,0,14,17,17,17,14,0],"p":[5,0,0,13,19,17,15,1,1],"q":[5,0,0,22,25,17,30,16,16],"r":[5,0,0,13,19,1,1,1,0],"s":[5,0,0,30,1,14,16,15,0],"t":[3,2,2,7,2,2,2,4,0],"u":[5,0,0,17,17,17,17,30,0],"v":[5,0,0,17,17,17,10,4,0],"w":[5,0,0,17,17,21,21,30,0],"x":[5,0,0,17,10,4,10,17,0],"y":[5,0,0,17,17,17,30,16,15],"z":[5,0,0,31,8,4,2,31,0],"{":[3,4,2,2,1,2,2,4,0],"|":[1,1,1,1,1,1,1,1,0],"}":[3,1,2,2,4,2,2,1,0],"~":[6,38,25,0,0,0,0,0,0]}, $=id=>document.getElementById(id);
 const blank=(off=false)=>({skin:null,arm:'classic',name:'',tag:'',off});
-const people=Array.from({length:10},()=>blank());
+const people=Array.from({length:20},()=>blank());
 let now=null,sceneIndex=-1,hitmap,hot=-1,slotIndex=0,seq=0;
 let layouts=null,take='group';
 const poseHistory=new Map();
 // A scene uses a view of the saved roster. Changing the size never
 // truncates the roster or changes a player's saved gear and name.
-const lineup={1:[0],2:[0,1],10:people.map((_,i)=>i)};
+const lineup={1:[0],2:[0,1],10:Array.from({length:10},(_,i)=>i),20:people.map((_,i)=>i)};
 const lastScene=new Map(),presetItems=$('presetItems');
-const sceneCapacity=s=>s?.capacity<=2?s.capacity:10;
-const slots=()=>lineup[layouts?.group.players.length||10];
+const sceneCapacity=s=>s?.capacity===20?20:s?.capacity<=2?s.capacity:10;
+function slots(){
+ const size=layouts?.group.players.length||10;
+ return seating.get(sceneIndex)||lineup[size]||Array.from({length:size},(_,i)=>i)
+}
+const takeIndex=()=>({group:0,reaction:1,camera:2})[take];
+function sceneKit(){
+ const scene=pack[sceneIndex];
+ return scene?.loadouts?.[takeIndex()]??scene?.items
+}
 const castHere=()=>slots().map(i=>people[i]);
 function syncLineup(){
  const order=slots();
  $('many').hidden=order.length===1;
- $('clear').textContent=order.length===10?'Clear skins':order.length===2?'Clear both':'Clear skin';
- $('restoreAll').textContent=order.length===10?'Restore all players':'Restore';
- const items=pack[sceneIndex]?.items;
+ $('clear').textContent=order.length>=10?'Clear skins':order.length===2?'Clear both':'Clear skin';
+ $('restoreAll').textContent=order.length>=10?'Restore all players':'Restore';
+ const items=sceneKit();
  $('presetLabel').hidden=!items?.some(eq=>eq.left||eq.right)
 }
 function outfitFor(p,outfit){
- const items=pack[sceneIndex]?.items?.[p.spot];
+ const items=sceneKit()?.[p.spot];
  const hand=key=>outfit[key]==='none'?'':outfit[key]||(presetItems.checked&&items?.[key])||'';
  return {...outfit,left:hand('left'),right:hand('right')}
 }
@@ -563,7 +5142,7 @@ function presentStage(){
 const rail=$('themes');
 const controls=document.createElement('div');
 controls.className='railBar';
-controls.innerHTML='<div role="group" class="sizes" aria-label="Players in scene"><button type="button" data-size="1">Solo</button><button type="button" data-size="2">Duo</button><button type="button" data-size="10">Group</button></div><div class="railNav"><button type="button" id="railPrev" aria-label="Previous locations">&lsaquo;</button><button type="button" id="railNext" aria-label="Next locations">&rsaquo;</button></div>';
+controls.innerHTML='<div role="group" class="sizes" aria-label="Players in scene"><button type="button" data-size="1">Solo</button><button type="button" data-size="2">Duo</button><button type="button" data-size="10">Group</button><button type="button" data-size="20">20 players</button></div><div class="railNav"><button type="button" id="railPrev" aria-label="Previous locations">&lsaquo;</button><button type="button" id="railNext" aria-label="Next locations">&rsaquo;</button></div>';
 rail.before(controls);
 rail.tabIndex=0;rail.setAttribute('aria-label','Locations');rail.setAttribute('role','region');
 const sizeButtons=[...controls.querySelectorAll('[data-size]')];
@@ -603,7 +5182,7 @@ for(const b of sizeButtons)b.onclick=()=>{
  const count=Number(b.dataset.size),index=lastScene.get(count)??pack.findIndex(x=>sceneCapacity(x)===count);
  if(index>=0){showRail(index);switchScene(index)}
 };
-presetItems.onchange=redraw;
+presetItems.onchange=refresh;
 
 // The menu is attached to the pose. Its value always refers to a saved
 // player, including their name tag, model, armor and hand settings.
@@ -643,7 +5222,7 @@ $('exportScene').onclick=async()=>{
  $('exportScene').disabled=true;note.textContent='Packing template…';
  try{
   const s=await loadSceneData(entry);
-  const data={...portableLayout(s),format:'block-party-1',items:entry.items,reaction:portableLayout(s.reaction),camera:portableLayout(s.camera)};
+  const data={...portableLayout(s),format:'block-party-1',items:entry.items,loadouts:entry.loadouts,titles:entry.titles,reaction:portableLayout(s.reaction),camera:portableLayout(s.camera)};
   const body=new Blob([JSON.stringify(data)]).stream().pipeThrough(new CompressionStream('gzip'));
   const link=document.createElement('a');
   link.href=URL.createObjectURL(await new Response(body).blob());
@@ -655,10 +5234,10 @@ $('exportScene').onclick=async()=>{
 };
 function sceneParts(m){
  const n=m.players?.length;
- checkScene(Array.isArray(m.players)&&n>=1&&n<=10&&Number.isInteger(m.mesh?.welded)&&m.mesh.welded>0&&m.mesh.welded<=150000);
+ checkScene(Array.isArray(m.players)&&n>=1&&n<=20&&Number.isInteger(m.mesh?.welded)&&m.mesh.welded>0&&m.mesh.welded<=150000);
  checkScene(new Set(m.players.map(p=>p.label)).size===n);
  for(const p of m.players){
-  checkScene(/^player([1-9]|10)$/.test(p.label)&&Number(p.label.slice(6))<=n&&Array.isArray(p.parts)&&p.parts.length<=32);
+  checkScene(/^player([1-9]|1[0-9]|20)$/.test(p.label)&&Number(p.label.slice(6))<=n&&Array.isArray(p.parts)&&p.parts.length<=32);
   checkScene(['hat','body'].every(key=>p.parts.some(q=>q.label===key)));
  }
  const names=[m.background,m.mesh.file,m.positions.file,...m.players.flatMap(p=>[p.atlas,p.shadow])];
@@ -743,7 +5322,10 @@ async function importTemplate(input){
    checkScene(!!s.rig===!!raw.setDepth);validateLayout(s,n,raw.files)
   }
   const entry={...portableLayout(raw),reaction:portableLayout(raw.reaction),camera:portableLayout(raw.camera),capacity:n};
-  if(raw.items)entry.items=Array.from({length:n},(_,i)=>Object.fromEntries(['left','right'].filter(k=>typeof raw.items[i]?.[k]==='string'&&Object.hasOwn(kit.held,raw.items[i][k])).map(k=>[k,raw.items[i][k]])));
+  const props=rows=>Array.from({length:n},(_,i)=>Object.fromEntries(['left','right'].filter(k=>typeof rows?.[i]?.[k]==='string'&&Object.hasOwn(kit.held,rows[i][k])).map(k=>[k,rows[i][k]])));
+  if(Array.isArray(raw.items))entry.items=props(raw.items);
+  if(Array.isArray(raw.loadouts)&&raw.loadouts.length===3)entry.loadouts=raw.loadouts.map(props);
+  if(Array.isArray(raw.titles)&&raw.titles.length===3&&raw.titles.every(t=>typeof t==='string'&&t.length<=64))entry.titles=raw.titles;
   if(entry.hulls)checkScene(Array.isArray(entry.hulls)&&entry.hulls.length<=n&&entry.hulls.every(h=>Number.isInteger(h.slot)&&h.slot>=0&&h.slot<n&&Number.isFinite(h.x)&&Number.isFinite(h.y)&&typeof h.src==='string'));
   let area=0;
   for(const h of entry.hulls||[]){
@@ -777,7 +5359,8 @@ function applyLayout(){
  if(!layouts)return;
  now=layouts[take];
  for(const b of takeButtons)b.setAttribute('aria-pressed',String(b.dataset.take===take));
- const order=seating.get(sceneIndex)||slots();
+ const order=slots();
+ $('takeTitle').textContent=pack[sceneIndex].titles?.[takeIndex()]||'';
  for(const p of now.players){
   p.slot=order[p.spot];p.role='Player '+(p.slot+1)
  }
@@ -1185,7 +5768,7 @@ function drawGearPreview(){
 function refreshGear(){
  const eq=draftGear[gearSlot];
  const player=now.players.find(p=>p.slot===gearSlot),equipped=outfitFor(player,eq);
- const defaults=presetItems.checked&&pack[sceneIndex].items?.[player.spot];
+ const defaults=presetItems.checked&&sceneKit()?.[player.spot];
  $('gearPlayer').value=String(gearSlot);
  $('opacity').value=eq.opacity;$('opacityReadout').textContent=eq.opacity+'%';
  for(const slot of equipmentSlots){
@@ -1275,7 +5858,7 @@ function restoredGear(saved){
   if(saved[hand]==='none'||typeof saved[hand]==='string'&&Object.hasOwn(kit.held,saved[hand]))result[hand]=saved[hand];
   const key=hand+'Grip';
   for(const [pose,values] of Object.entries(saved[key]||{})){
-   if(/^\d+\/(group|reaction|camera)\/\d$/.test(pose)&&Array.isArray(values)&&values.length===6&&
+   if(/^\d+\/(group|reaction|camera)\/(?:\d|1\d)$/.test(pose)&&Array.isArray(values)&&values.length===6&&
       values.every((n,i)=>Number.isFinite(n)&&Math.abs(n)<=(i<3?6:180)))result[key][pose]=values
   }
  }
@@ -1661,7 +6244,7 @@ function drawNames(ctx,shown){
   if(!name)continue;ctx.globalAlpha=opacityOf(p);
   const glyphs=Array.from(name,c=>letters[c]||letters['?']);
   const columns=glyphs.reduce((n,g)=>n+g[0]+1,0)+3;
-  const size=Math.min(6.4,Math.max(4.4,(p.head.y1-p.head.y0)/44));
+  const size=now.players.length>10?Math.min(3.6,Math.max(2.75,(p.head.y1-p.head.y0)/39)):Math.min(6.4,Math.max(4.4,(p.head.y1-p.head.y0)/44));
   let best,score=Infinity;
   for(let zoom of [1,.89,.77,.67]){
    const unit=size*zoom,w=columns*unit,h=11*unit;
@@ -1805,7 +6388,7 @@ $('applyPlayer').onclick=()=>{
   const at=order.indexOf(slot),other=order.indexOf(number);
   if(other>=0)order[other]=slot;
   order[at]=number;
-  if(order.length===10)seating.set(sceneIndex,order);else lineup[order.length]=order;
+  if(order.length>2)seating.set(sceneIndex,order);else lineup[order.length]=order;
   people[number].off=false
  }
  closePicker();refresh();alertText(number===null?'Player updated.':'Lineup updated.')
