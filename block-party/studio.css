@@ -387,3 +387,37 @@ main:not(.studio) .templateFiles .btn{font-weight:600;padding:7px 12px;border-ra
  .poseBar .sizes{flex:1 0 100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
  .poseBar button,.studio .poseBar button:not(.btn,.key,.close){min-width:0;padding:5px 1px;font-size:clamp(9px,3vw,12px)}
 }
+
+
+
+.editRow,.bpLine,.bpTop,.bpBottom{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.editRow{margin:8px 0 14px}
+.editRow small{margin-left:auto;color:inherit;opacity:.76}
+#heartLabel[hidden],#deleteLocal[hidden]{display:none!important}
+#heartLabel{display:flex;gap:7px;align-items:center;margin:9px 0}
+.bpModal{box-sizing:border-box;max-width:96vw;width:min(1200px,96vw);max-height:94dvh;overflow:auto;margin:auto;padding:clamp(14px,2vw,25px);background:#191b22;color:#f6f4ef;border:1px solid #494852;border-radius:13px;box-shadow:0 15px 60px #0008;font:15px/1.5 system-ui;text-align:left;color-scheme:dark}
+.bpModal::backdrop{background:#06070ad6}
+.bpModal *{box-sizing:border-box}
+.bpModal h2,.bpModal h3,.bpModal p{margin:0;color:inherit;font:inherit}
+.bpModal h2{font-size:22px;font-weight:750}.bpModal h3{font-size:17px;font-weight:700;margin-top:20px}
+.bpModal p{font-size:14px;color:#cfced9;margin:9px 0}
+.bpTop,.bpBottom{justify-content:space-between}
+.bpBottom{margin-top:16px;border-top:1px solid #393942;padding-top:14px}
+.bpModal button,.bpModal input:not([type=range]),.bpModal select,main:not(.studio) .editRow .btn{background:#2c2e38;color:inherit;border:1px solid #494852;border-radius:7px;padding:8px 11px;font:600 14px system-ui;min-width:0}
+.bpModal button,.editRow button{cursor:pointer}
+.bpModal button:hover{border-color:#ffc969}
+.bpModal button:disabled{opacity:.42;cursor:default}
+.bpModal .bpGold,.bpModal button[aria-pressed=true]{background:#ffd47d;color:#1d1912;border-color:#ffd47d}
+.bpModal .bpTop button{padding:3px 10px;font-size:21px}
+.bpModal label{display:block;margin:12px 0 0;color:#e7e5ea;font-size:14px}
+.bpModal :is(select,input){display:block;width:100%;accent-color:#ffd478;margin-top:6px}
+.bpNarrow{max-width:min(96vw,620px)}
+.bpWork{display:grid;grid-template-columns:minmax(0,1fr) 287px;gap:20px;margin-top:16px}
+.bpWork>div{min-width:0}
+#poseView{width:100%;display:block;aspect-ratio:16/9;border-radius:9px;touch-action:none;cursor:move;background:#101117}
+#jointGrid{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:12px 0 17px}
+#poseSliders label{display:grid;grid-template-columns:57px minmax(35px,1fr) 64px 14px;gap:6px;align-items:center}
+#poseSliders input{padding:6px;margin:0}
+.bpTools .bpLine{margin-top:16px;gap:6px}
+.bpTools label:first-child{margin-top:0}
+@media(max-width:780px){.bpWork{grid-template-columns:1fr;gap:5px}.bpWork>div:first-child{position:sticky;top:-14px;background:#191b22;z-index:2}.bpTop h2{font-size:18px}#jointGrid{grid-template-columns:repeat(4,1fr)}#jointGrid button{font-size:12px;padding:5px}.bpWork p{font-size:12px}#poseView{width:min(100%,74.66vh);height:auto;margin:auto}}
