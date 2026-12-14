@@ -304,6 +304,41 @@ html.portable {
 }
 .trimFields{margin-top:12px}.trimFields label{display:grid;gap:4px;font-size:14px;min-width:0}.trimFields select{width:100%}.gearExtras{flex-wrap:wrap;gap:9px}#capeControl[hidden]{display:none!important}
 
+/* A separate, opt-in preview with the same shot as the editable layout. */
+#restChoice[hidden],#browsePoses[hidden],#poseShelf #artLink[hidden],#hudLabel[hidden],#comicLabel[hidden],#pvpStrip[hidden]{display:none!important}
+#comicLabel:not([hidden]){display:flex;align-items:center;gap:6px;margin:8px 0 10px}
+#pvpStrip{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:9px 0 12px}
+#poseShelf{box-sizing:border-box;width:min(1190px,96vw);max-width:96vw;max-height:93dvh;overflow:auto;background:#1c1e25;color:#faf6ed;border:1px solid #57545a;border-radius:10px;padding:clamp(12px,2vw,24px);margin:auto;font:15px/1.4 system-ui;text-align:left;box-shadow:0 14px 90px #0009}
+#poseShelf::backdrop{background:#090715c9}
+#poseShelf :is(h2,h3,p){margin:0;color:inherit;font:inherit}
+#poseShelf h2,#poseShelf h3{font-weight:760;font-size:clamp(17px,2vw,23px);line-height:1.2}
+#poseShelf .shelfHead,#poseShelf .shotMeta{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#poseShelf .shelfHead{margin-bottom:14px}
+#poseShelf .shotMeta{margin:12px 0 8px}
+#poseShelf small{display:block;color:#ffcc80;margin-bottom:4px;font-size:13px}
+#poseShelf .shelfGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,27%);gap:18px}
+#extraShot{display:block;aspect-ratio:16/9;object-fit:contain;width:100%;border-radius:5px;background:#101117}
+#poseShelf p{color:#e5e5e8;font-size:14px}
+#poseShelf a{display:inline-block;color:#fcd58f;font:13px/1.5 system-ui;text-decoration:underline;text-underline-offset:3px;margin-top:8px}
+#poseShelf button{box-sizing:border-box;cursor:pointer;background:#282a32;border:1px solid #51515d;color:inherit;box-shadow:none;border-radius:6px;margin:0;padding:0 10px;font:600 14px/1.35 system-ui;min-height:36px}
+#poseShelf button:hover{border-color:#ffda9e}
+#poseShelf button:focus-visible{outline:2px solid #ffe7b3;outline-offset:-3px}
+#poseShelf #exitShelf{font-size:22px}
+#poseShelf #usePose{background:#ffcc80;color:#201b15;min-height:40px;padding:0 16px;white-space:nowrap}
+#poseShelf .shelfList{display:flex;flex-direction:column;gap:8px;overflow:auto;height:0;min-height:100%;scrollbar-width:thin;overscroll-behavior:contain}
+#poseShelf .shelfList button{display:grid;grid-template-columns:36% 1fr;text-align:left;flex:none;padding:7px;gap:10px;align-items:center;white-space:normal}
+#poseShelf .shelfList img{display:block;width:100%;aspect-ratio:16/9;border-radius:3px}
+#poseShelf .shelfList span{color:#c8c9d1;font-size:12px;font-weight:450}
+#poseShelf .shelfList b{display:block;font-size:14px;color:white;margin-bottom:2px}
+#poseShelf .shelfList button[aria-pressed=true]{background:#473822;border-color:#ffc665}
+@media(max-width:780px){
+ #poseShelf .shelfGrid{display:flex;flex-direction:column;gap:14px}
+ #poseShelf .shelfList{min-height:0;height:auto;max-height:32dvh}
+ #poseShelf .shelfList button{grid-template-columns:86px 1fr}
+ .railBar.poseBar .sizes:has(#restChoice:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
+ .railBar.poseBar #browsePoses{padding-inline:10px}
+}
+
 .railBar,.sizes,.railNav{display:flex;align-items:center;gap:6px;min-width:0}
 .railBar{justify-content:space-between;margin:14px 0 6px;flex-wrap:wrap}
 .railBar button,.studio .railBar button:not(.btn,.key,.close){margin:0;display:grid;place-items:center;color:inherit;padding:7px 13px;min-height:37px;background:transparent;border:1px solid currentColor;font:600 15px/1.1 inherit;cursor:pointer;border-radius:6px}
