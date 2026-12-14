@@ -419,5 +419,12 @@ main:not(.studio) .templateFiles .btn{font-weight:600;padding:7px 12px;border-ra
 #poseSliders label{display:grid;grid-template-columns:57px minmax(35px,1fr) 64px 14px;gap:6px;align-items:center}
 #poseSliders input{padding:6px;margin:0}
 .bpTools .bpLine{margin-top:16px;gap:6px}
+#poseChoices[hidden],#poseChoices button[hidden]{display:none!important}
+#poseChoices.sizes{grid-template-columns:repeat(var(--choices,3),minmax(0,1fr))!important}
+.slot .details.reactionRow{justify-content:space-between;min-height:25px;font-size:12px;gap:8px}
+.slot .reactionRow label{display:flex;align-items:center;gap:6px;cursor:pointer;color:inherit;padding:0;margin:0;opacity:.86}
+.slot .reactionRow input{margin:0;accent-color:var(--gold,#ffd078)}
+.slot .reactionRow select{flex:1 1 92px;max-width:124px;min-width:0;padding:3px 4px;font:inherit;border-radius:5px;background:#14151a;border:1px solid #494c57;color:#f4f1ea}
+.slot .reactionRow select:focus-visible{outline:2px solid #ffd078}
 .bpTools label:first-child{margin-top:0}
 @media(max-width:780px){.bpWork{grid-template-columns:1fr;gap:5px}.bpWork>div:first-child{position:sticky;top:-14px;background:#191b22;z-index:2}.bpTop h2{font-size:18px}#jointGrid{grid-template-columns:repeat(4,1fr)}#jointGrid button{font-size:12px;padding:5px}.bpWork p{font-size:12px}#poseView{width:min(100%,74.66vh);height:auto;margin:auto}}
