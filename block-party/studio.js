@@ -6738,6 +6738,80 @@ const pack=[
   "cover": "scenes/setclutch.webp",
   "size": 8508576,
   "version": "58d1ec8f2812"
+ },
+ {
+  "id": "setbubble",
+  "name": "Wrong Way Up",
+  "pvp": false,
+  "gripIndex": 90,
+  "capacity": 1,
+  "items": [
+   {}
+  ],
+  "loadouts": [
+   [
+    {}
+   ]
+  ],
+  "titles": [
+   "Mind your head"
+  ],
+  "file": "scenes/setbubble.bin",
+  "cover": "scenes/setbubble.webp",
+  "size": 1376781,
+  "version": "9b426857b37c"
+ },
+ {
+  "id": "setdrive",
+  "name": "Minecart Drive-Thru",
+  "pvp": false,
+  "gripIndex": 91,
+  "capacity": 10,
+  "items": [
+   {
+    "right": "emerald"
+   },
+   {},
+   {},
+   {
+    "right": "emerald"
+   },
+   {},
+   {},
+   {},
+   {},
+   {},
+   {
+    "right": "emerald"
+   }
+  ],
+  "loadouts": [
+   [
+    {
+     "right": "emerald"
+    },
+    {},
+    {},
+    {
+     "right": "emerald"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "right": "emerald"
+    }
+   ]
+  ],
+  "titles": [
+   "64 emeralds for a gap"
+  ],
+  "file": "scenes/setdrive.bin",
+  "cover": "scenes/setdrive.webp",
+  "size": 2462401,
+  "version": "902167215933"
  }
 ];
 const letters={"0":[5,14,17,25,21,19,17,14,0],"1":[5,4,6,4,4,4,4,31,0],"2":[5,14,17,16,12,2,17,31,0],"3":[5,14,17,16,12,16,17,14,0],"4":[5,24,20,18,17,31,16,16,0],"5":[5,31,1,15,16,16,17,14,0],"6":[5,12,2,1,15,17,17,14,0],"7":[5,31,17,16,8,4,4,4,0],"8":[5,14,17,17,14,17,17,14,0],"9":[5,14,17,17,30,16,8,6,0]," ":[3,0,0,0,0,0,0,0,0],"!":[1,1,1,1,1,1,0,1,0],"\"":[3,5,5,0,0,0,0,0,0],"#":[5,10,10,31,10,31,10,10,0],"$":[5,4,30,1,14,16,15,4,0],"%":[5,17,9,8,4,2,18,17,0],"&":[5,4,10,4,22,13,9,22,0],"'":[1,1,1,0,0,0,0,0,0],"(":[3,4,2,1,1,1,2,4,0],")":[3,1,2,4,4,4,2,1,0],"*":[3,5,2,5,0,0,0,0,0],"+":[5,0,4,4,31,4,4,0,0],",":[1,0,0,0,0,0,0,1,1],"-":[5,0,0,0,31,0,0,0,0],".":[1,0,0,0,0,0,0,1,0],"/":[5,16,8,8,4,2,2,1,0],":":[1,0,0,1,0,0,0,1,0],";":[1,0,0,1,0,0,0,1,1],"\u003c":[4,8,4,2,1,2,4,8,0],"=":[5,0,0,31,0,0,31,0,0],">":[4,1,2,4,8,4,2,1,0],"?":[5,14,17,16,8,4,0,4,0],"@":[6,0,30,33,45,37,61,1,30],"A":[5,14,17,31,17,17,17,17,0],"B":[5,15,17,15,17,17,17,15,0],"C":[5,14,17,1,1,1,17,14,0],"D":[5,15,17,17,17,17,17,15,0],"E":[5,31,1,7,1,1,1,31,0],"F":[5,31,1,7,1,1,1,1,0],"G":[5,30,1,25,17,17,17,14,0],"H":[5,17,17,31,17,17,17,17,0],"I":[3,7,2,2,2,2,2,7,0],"J":[5,16,16,16,16,16,17,14,0],"K":[5,17,9,7,9,17,17,17,0],"L":[5,1,1,1,1,1,1,31,0],"M":[5,17,27,21,17,17,17,17,0],"N":[5,17,19,21,25,17,17,17,0],"O":[5,14,17,17,17,17,17,14,0],"P":[5,15,17,15,1,1,1,1,0],"Q":[5,14,17,17,17,17,9,22,0],"R":[5,15,17,15,17,17,17,17,0],"S":[5,30,1,14,16,16,17,14,0],"T":[5,31,4,4,4,4,4,4,0],"U":[5,17,17,17,17,17,17,14,0],"V":[5,17,17,17,17,10,10,4,0],"W":[5,17,17,17,17,21,27,17,0],"X":[5,17,10,4,10,17,17,17,0],"Y":[5,17,10,4,4,4,4,4,0],"Z":[5,31,16,8,4,2,1,31,0],"[":[3,7,1,1,1,1,1,7,0],"\\":[5,1,2,2,4,8,8,16,0],"]":[3,7,4,4,4,4,4,7,0],"^":[5,4,10,17,0,0,0,0,0],"_":[5,0,0,0,0,0,0,0,31],"`":[2,1,2,0,0,0,0,0,0],"a":[5,0,0,14,16,30,17,30,0],"b":[5,1,1,13,19,17,17,15,0],"c":[5,0,0,14,17,1,17,14,0],"d":[5,16,16,22,25,17,17,30,0],"e":[5,0,0,14,17,31,1,30,0],"f":[4,12,2,15,2,2,2,2,0],"g":[5,0,0,30,17,17,30,16,15],"h":[5,1,1,13,19,17,17,17,0],"i":[1,1,0,1,1,1,1,1,0],"j":[5,16,0,16,16,16,17,17,14],"k":[4,1,1,9,5,3,5,9,0],"l":[2,1,1,1,1,1,1,2,0],"m":[5,0,0,11,21,21,17,17,0],"n":[5,0,0,15,17,17,17,17,0],"o":[5,0,0,14,17,17,17,14,0],"p":[5,0,0,13,19,17,15,1,1],"q":[5,0,0,22,25,17,30,16,16],"r":[5,0,0,13,19,1,1,1,0],"s":[5,0,0,30,1,14,16,15,0],"t":[3,2,2,7,2,2,2,4,0],"u":[5,0,0,17,17,17,17,30,0],"v":[5,0,0,17,17,17,10,4,0],"w":[5,0,0,17,17,21,21,30,0],"x":[5,0,0,17,10,4,10,17,0],"y":[5,0,0,17,17,17,30,16,15],"z":[5,0,0,31,8,4,2,31,0],"{":[3,4,2,2,1,2,2,4,0],"|":[1,1,1,1,1,1,1,1,0],"}":[3,1,2,2,4,2,2,1,0],"~":[6,38,25,0,0,0,0,0,0]}, $=id=>document.getElementById(id);
@@ -6779,6 +6853,7 @@ function outfitFor(p,outfit){
  const items=sceneKit()?.[p.spot];
  const hand=key=>outfit[key]==='none'?'':outfit[key]||(presetItems.checked&&items?.[key])||'';
  const eq={...outfit,left:hand('left'),right:hand('right')};
+ if(sceneCostume()==='setbubble'&&!eq.helmet)eq.helmet='turtle_scute';
  if(pack[sceneIndex].pvp&&$('crystalKit').checked&&!kit.pieces.some(slot=>outfit[slot])){
   for(const slot of kit.pieces)eq[slot]=sceneKey()==='arena'?(p.spot%2?'iron':'diamond'):p.spot%4===2?'diamond':'netherite';
   if(!eq.trim){eq.trim=['sentry','silence','ward','spire'][p.spot%4];eq.inlay=['redstone','diamond','gold','amethyst'][p.spot%4]}
@@ -7014,6 +7089,7 @@ for(const [id,field] of [['importScene','sceneFile'],['openFolder','sceneFolder'
 $('crystalKit').onchange=refresh;$('clientView').onchange=()=>clientReady.then(redraw);
 // Attach each mark to a role in the scene. A roster change keeps it on that role.
 const comics={
+ setdrive:[{2:'!!!',7:'?!'}],
  desktop:[null,{1:'@#!'},null,{1:'...'}],keeper:[null,{1:'Zzz'},{1:'?!'}],
  setapiary:[null,{1:'?'},{1:'HELP!'}],setflock:[null,{1:'?!'},{1:'...'}],setanvils:[null,{1:'!'},{1:'YIKES!'}],
  setpumpkin:[null,{1:'...'},{1:'!'}],setdebris:[null,{1:'?!'},{1:'OOF'}],setfine:[{1:'...'}],
@@ -7502,6 +7578,7 @@ poseView.onlostpointercapture=()=>{dragActor=null};
 // No decoration for walking, holding an item or posing. A scene has no
 // switch at all on those takes. Only a few dramatic beats get a second limb.
 const inkPlans={
+ setbubble:['up:1'],setdrive:['left:3'],
  arena:['swing:1','swing:2'],
  drop:['fall:3 fall:7','fall:1 fall:9','fall:5 fall:8'],
  workshop:[null,null,'up:3'],
@@ -7795,6 +7872,16 @@ function drawMotionInk(ctx,cues,shown){
    // looking back up at the ledge or rotating headfirst midair.
    const d=now.rig.down||[0,1,0];
    const [tx,ty]=projectRig(vecAdd(f.Body[0],d,kind==='up'?-.5:.5));
+   if(sceneKey()==='setbubble'){
+    // Point the contact ticks back to the crown under the middle lantern.
+    ctx.save();
+    const [cx,cy]=at('Head',5);
+    ctx.translate((cx-x)/u,(cy-y)/u);
+    for(const side of [-1,1])for(const [rise,length] of [[-.21,.99],[.09,.89],[-.53,.82]]){
+     stroke(.48*side,rise*.45,.69*side,rise*.72,length*side,rise,1.45,'#ffe38b')
+    }
+    ctx.restore()
+   }
    trails(Math.atan2(ty-y,tx-x),kind==='fall'?1.66:1.89,.08)
   }else if(kind==='jump'||kind==='dash'){
    const [dir,angle]=jumpDirection(f);
@@ -8187,7 +8274,7 @@ function glintPixel(col,u,v,offset){
  }
  return out
 }
-const costumeIDs=new Set(['inventory','setpumpkin','setcrown','setfine','setbrew']);
+const costumeIDs=new Set(['inventory','setpumpkin','setcrown','setfine','setbrew','setbubble']);
 const hasCostume=()=>costumeIDs.has(sceneKey())||!!now?.rig?.guitars;
 const sceneCostume=()=>presetItems.checked&&hasCostume()?sceneKey():'';
 function gearMesh(player,outfit,arm){
@@ -8294,6 +8381,40 @@ function gearMesh(player,outfit,arm){
    box(axes,i-w/2,j-d/2,k-h/2,w,d,h,tex==='paint'?paint:tex);
  }
  const strap=[98,56,35],gold=[247,164,38],leather=[187,108,57];
+ if(costume==='setbubble'){
+  // Keep the player's eyes visible through an open mask. The air tanks
+  // move with the chest and each swim fin follows its own foot.
+  const rubber=[21,39,51],trim=[46,198,193],brass=[250,174,51],shine=[255,222,94];
+  if(!outfit.helmet||outfit.helmet==='turtle_scute'){
+   for(const x of [-4.4,3.5])box(head,x,-5.26,-2.3,.9,1.2,3.9,rubber);
+   for(const z of [-2.65,1.32])box(head,-4.4,-5.27,z,8.8,1.18,.8,rubber);
+   box(head,-3.5,-5.3,1.32,7,.33,.4,trim);
+   box(head,-1.35,-5.72,-3.85,2.7,1.43,1.7,rubber);
+   box(head,-.87,-5.96,-3.48,1.74,.36,.95,brass);
+   box(head,1.25,-5.15,-3.35,4.3,.94,.93,rubber);
+   box(head,4.68,-4.4,-3.35,.87,7,.93,rubber)
+  }
+  if(!outfit.chestplate){
+   for(const x of [-3.5,2.5]){
+    box(body,x,-2.69,-5,1,.5,11,rubber);
+    box(body,x,-2.9,-1,1,.3,1,brass)
+   }
+   box(body,-4.26,-2.78,-4.8,8.52,5.56,1.5,rubber);
+   box(body,-1,-3,-4.72,2,.3,1.26,brass)
+  }
+  for(const x of [-4,.5]){
+   box(body,x,2.7,-5,3.5,3.5,10,brass);
+   box(body,x+.5,3.2,5,2.5,2.5,.85,shine);
+   for(const z of [-3.4,2.6])box(body,x-.12,2.57,z,3.74,3.74,1.15,rubber)
+  }
+  if(!outfit.boots)for(const side of ['R','L']){
+   const foot=frames['Leg.'+side];
+   box(foot,-2.2,-2.55,-6.1,4.4,4.85,2.3,rubber);
+   box(foot,-2.25,-6.9,-6.45,4.5,9.2,.85,brass);
+   for(const x of [-2.25,1.6])box(foot,x,-7.4,-6.36,.65,5,1.13,shine);
+   box(foot,-1.59,-7.4,-6.36,3.18,1.4,.8,rubber)
+  }
+ }
  if(costume==='inventory'){
   box(body,-5,2.45,-6,10,6,13,'brown_wool');
   box(body,-4,8.45,-5,8,1.7,5,leather);
@@ -8325,7 +8446,7 @@ function gearMesh(player,outfit,arm){
  // the same depth buffer with skins, armor and the race gates.
  // Java's cape hangs from the back of the torso. Wings use the
  // equipped cape's elytra pixels in flight, on the same hinged mesh.
- const cloth=now.rig.wings||(costume!=='inventory'&&cape&&kit.cape.map(q=>q.map(([x,y,z,u,v])=>[-x,2.43-z+y*.32+(outfit.chestplate?1:0),6-y*.948,u*64,v*32])));
+ const cloth=now.rig.wings||(costume!=='inventory'&&costume!=='setbubble'&&cape&&kit.cape.map(q=>q.map(([x,y,z,u,v])=>[-x,2.43-z+y*.32+(outfit.chestplate?1:0),6-y*.948,u*64,v*32])));
  if(cloth){
   const light=shadeAt(player,22,23);
   for(const q of cloth){
