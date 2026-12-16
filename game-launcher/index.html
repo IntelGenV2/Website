@@ -18,7 +18,7 @@
   <meta name="color-scheme" content="only light" />
   <meta name="darkreader-lock" content="" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Download Studio 256 Game Launcher for Windows. Browse your installed games across stores, group your favourites and play from the couch with Big Picture." />
+  <meta name="description" content="Download Studio 256 Game Launcher for Windows. Find your installed games, pin your favourites and browse your library with a controller in Big Picture." />
   <title>Studio 256 Game Launcher — IntelGen</title>
   <link rel="canonical" href="https://www.intelgenv2.com/game-launcher/" />
   <meta name="theme-color" content="#1c1d22" />
@@ -27,14 +27,14 @@
   <meta property="og:site_name" content="IntelGen" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Studio 256 Game Launcher — IntelGen" />
-  <meta property="og:description" content="Download Studio 256 Game Launcher for Windows. Browse your installed games across stores, group your favourites and play from the couch with Big Picture." />
+  <meta property="og:description" content="Download Studio 256 Game Launcher for Windows. Find your installed games, pin your favourites and browse your library with a controller in Big Picture." />
   <meta property="og:url" content="https://www.intelgenv2.com/game-launcher/" />
   <meta property="og:image" content="https://www.intelgenv2.com/assets/og-image.png?v=9e30d4b8" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Studio 256 Game Launcher — IntelGen" />
-  <meta name="twitter:description" content="Download Studio 256 Game Launcher for Windows. Browse your installed games across stores, group your favourites and play from the couch with Big Picture." />
+  <meta name="twitter:description" content="Download Studio 256 Game Launcher for Windows. Find your installed games, pin your favourites and browse your library with a controller in Big Picture." />
   <meta name="twitter:image" content="https://www.intelgenv2.com/assets/og-image.png?v=9e30d4b8" />
   <link rel="icon" href="/favicon.ico?v=49e3e40d" sizes="any" />
   <link rel="icon" href="/assets/favicon-32.png?v=5c56b4f0" type="image/png" sizes="32x32" />
@@ -44,14 +44,16 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Studio 256 Game Launcher",
-  "description": "Download Studio 256 Game Launcher for Windows. Browse your installed games across stores, group your favourites and play from the couch with Big Picture.",
+  "description": "Download Studio 256 Game Launcher for Windows. Find your installed games, pin your favourites and browse your library with a controller in Big Picture.",
   "url": "https://www.intelgenv2.com/game-launcher/",
   "image": "https://www.intelgenv2.com/assets/og-image.png?v=9e30d4b8",
-  "operatingSystem": "Windows",
+  "operatingSystem": "Windows x64",
+  "softwareVersion": "4.0.1",
   "applicationCategory": "GameApplication",
   "screenshot": [
-    "https://www.intelgenv2.com/assets/launcher/installed-library.jpg?v=adecb939",
-    "https://www.intelgenv2.com/assets/launcher/installed-big-picture.jpg?v=20dc7009"
+    "https://www.intelgenv2.com/assets/launcher/installed-library.jpg?v=fcfa3c5b",
+    "https://www.intelgenv2.com/assets/launcher/installed-big-picture.jpg?v=c57bfc8f",
+    "https://www.intelgenv2.com/assets/launcher/installed-appearance.jpg?v=efb36846"
   ],
   "offers": {
     "@type": "Offer",
@@ -114,7 +116,7 @@
         <header class="page-header panel launcher-header reveal reveal-delay-1">
           <h1 class="page-title"><span>Studio 256</span> Game Launcher</h1>
           <img class="launcher-mark" src="/assets/logo.png?v=3ac61c7f" width="512" height="512" alt="">
-          <p class="page-lead">Browse your installed PC games in one place. Pick a cover and the launcher opens the game through the right store.</p>
+          <p class="page-lead">Launch your Steam, Epic, Xbox and GOG games from one library. Pick a cover and Studio 256 opens the game through the right store.</p>
           <div class="page-actions">
             <a class="btn btn-primary js-gh-latest-download" data-repo="IntelGenV2/Game-Launcher"
                data-asset="x64-setup.exe" href="https://github.com/IntelGenV2/Game-Launcher/releases/latest"
@@ -122,51 +124,72 @@
             <a class="btn js-gh-latest-download" data-repo="IntelGenV2/Game-Launcher"
                data-asset="x64-portable.zip" href="https://github.com/IntelGenV2/Game-Launcher/releases/latest"
                target="_blank" rel="noopener noreferrer">Portable ZIP</a>
-            <span class="page-actions-meta js-gh-latest-meta">Windows x64</span>
+            <span class="page-actions-meta js-gh-latest-meta">v4.0.1 · Windows x64</span>
           </div>
         </header>
-        <section class="project-story panel">
-          <div class="story-copy">
-            <h2>Your library</h2>
-            <p>Choose Rescan to find games you’ve installed through Steam, Epic, GOG, Xbox and other stores. You can also drag a game’s EXE straight onto the library.</p>
-            <p>Got two copies of the same game? Link them under one cover and choose which copy to launch.</p>
-          </div>
-          <figure>
-            <a class="photo-link" href="/assets/launcher/installed-library.jpg?v=adecb939" aria-label="Open the full desktop library screenshot">
-              <img src="/assets/launcher/installed-library.jpg?v=adecb939" width="1152" height="682" alt="Studio 256 library with Car Games and FPS Games above four pinned games">
-            </a>
-            <figcaption>Two groups and four pinned games in a library of 25.</figcaption>
-          </figure>
-        </section>
         <section class="project-feature panel launcher-showcase">
-          <h2>Big Picture</h2>
-          <p>Put your racing games in a group and they’ll sit together on the cover wheel. Press up on your controller to open the group, move left or right to pick a game, then press A to play.</p>
+          <h2>Your library</h2>
+          <p>Click Refresh beside the + button to find newly installed games, or drag a game’s EXE straight onto the library.</p>
           <figure>
-            <a class="photo-link" href="/assets/launcher/installed-big-picture.jpg?v=20dc7009" aria-label="Open the full Big Picture screenshot">
-              <img src="/assets/launcher/installed-big-picture.jpg?v=20dc7009" width="2560" height="1080" loading="lazy" alt="Big Picture with BeamNG.drive selected between Need for Speed The Run and Forza Horizon 5">
+            <a class="photo-link" href="/assets/launcher/installed-library.jpg?v=fcfa3c5b" aria-label="Open the full desktop library screenshot">
+              <img src="/assets/launcher/installed-library.jpg?v=fcfa3c5b" width="1280" height="800" alt="Studio 256 desktop library with Car Games and FPS Games above four pinned games and Tanki Online under Recently Played">
             </a>
-            <figcaption>BeamNG.drive selected in the Car Games group.</figcaption>
+            <figcaption>26 games, two groups and four pins. Tanki Online is under Recently Played.</figcaption>
           </figure>
-        </section>
-        <section class="project-feature panel">
-          <h2>Groups and pins</h2>
-          <p>Pin your favourites above the rest of your library. You can give each group its own colour so you can still spot its games when you open the stack. If you uninstall a game, the launcher keeps its playtime and pin for when you reinstall it.</p>
-          <p>While the launcher is open, it backs up your library once a day and keeps the last seven copies. You can also export a backup yourself.</p>
-        </section>
-        <section class="project-feature panel">
-          <h2>Getting started</h2>
-          <p>Run the Windows installer or extract the portable ZIP and open the launcher inside. If you already have it, go to Settings → Updates.</p>
-          <p>The Studio 256 cartridge plugs in when you start the launcher. Press Esc to skip it, or turn off Play startup animation in Settings → Appearance.</p>
         </section>
 
-        <div class="page-actions page-actions-footer reveal reveal-delay-3">
-          <a class="btn btn-primary js-gh-latest-download"
-             data-repo="IntelGenV2/Game-Launcher"
-             data-asset="x64-setup.exe"
-             href="https://github.com/IntelGenV2/Game-Launcher/releases/latest"
-             target="_blank"
-             rel="noopener noreferrer">Download for Windows</a>
-        </div>
+        <section class="project-feature panel launcher-showcase">
+          <h2>Big Picture</h2>
+          <p>Put your Steam copy of BeamNG.drive and your Xbox copy of Forza Horizon 5 in the same group. Now they’re one tap apart on the cover wheel.</p>
+          <p>Press up on the D-pad to open a group, left or right to pick a game and A to play. You can also use the arrow keys and Enter.</p>
+          <figure>
+            <a class="photo-link" href="/assets/launcher/installed-big-picture.jpg?v=c57bfc8f" aria-label="Open the full Big Picture screenshot">
+              <img src="/assets/launcher/installed-big-picture.jpg?v=c57bfc8f" width="2560" height="1080" loading="lazy" alt="Big Picture with BeamNG.drive selected between Need for Speed The Run and Forza Horizon 5">
+            </a>
+            <figcaption>All seven games in the Car Games group.</figcaption>
+          </figure>
+        </section>
+
+        <section class="project-story panel">
+          <div class="story-copy">
+            <h2>Bigger menus, smaller covers</h2>
+            <p>Open Settings → Appearance. Turn up UI scale to make the menus easier to read, then adjust Card scale to fit more games on each row.</p>
+            <p>You can also turn UI sounds down to 0% to silence the button clicks without muting your games.</p>
+          </div>
+          <figure>
+            <a class="photo-link" href="/assets/launcher/installed-appearance.jpg?v=efb36846" aria-label="Open the full Appearance settings screenshot">
+              <img src="/assets/launcher/installed-appearance.jpg?v=efb36846" width="1280" height="800" loading="lazy" alt="Appearance settings with the Amber theme, separate sliders for UI scale and Card scale, and Cozy grid spacing">
+            </a>
+            <figcaption>Amber theme with the menus at 100% and covers at 0.85×.</figcaption>
+          </figure>
+        </section>
+
+        <section class="project-feature panel">
+          <h2>Pins and groups</h2>
+          <p>Pin your favourites at the top of the library. Recently Played shows the last unpinned game you played, even if it’s tucked away in a group.</p>
+          <p>Use Select to move several games into a group at once. If you change your mind, Undo puts them back where they were.</p>
+          <p>Own the same game on two stores? Link both copies under one cover and choose which one to launch.</p>
+        </section>
+
+        <section class="project-feature panel">
+          <h2>Playing Minecraft</h2>
+          <p>In Settings → System, turn on “Hide launcher while playing”. Studio 256 hides when Java or Bedrock starts and comes back a few seconds after you close the game. You can leave Modrinth, Prism, MultiMC or the official Minecraft Launcher open.</p>
+          <p>Stats counts your playtime even when Studio 256 is in the tray. If you run two copies of Minecraft together, the time only counts once.</p>
+        </section>
+
+        <section class="project-feature panel">
+          <h2>Install or update</h2>
+          <p>Run the Windows installer or extract the portable ZIP and open the launcher inside. Already installed? Open Settings → Updates.</p>
+          <p>Press Esc to skip the cartridge intro, or turn off “Play startup animation” in Settings → Appearance.</p>
+          <p>While Studio 256 is running, it backs up your library once a day and keeps the last seven copies.</p>
+          <div class="page-actions">
+            <a class="btn btn-primary js-gh-latest-download" data-repo="IntelGenV2/Game-Launcher"
+               data-asset="x64-setup.exe" href="https://github.com/IntelGenV2/Game-Launcher/releases/latest"
+               target="_blank" rel="noopener noreferrer">Download for Windows</a>
+            <a class="btn" href="https://github.com/IntelGenV2/Game-Launcher/releases/latest"
+               target="_blank" rel="noopener noreferrer">Release notes</a>
+          </div>
+        </section>
 
       </div>
     </main>
