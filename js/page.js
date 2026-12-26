@@ -38,7 +38,7 @@
         .then(function (data) {
           var assets = data.assets || [];
           var rawTag = String(data.tag_name || data.name || '').trim();
-          var tag = rawTag.replace(/^(?:(?:Studio 256|IntelGen) Game Launcher\s*)?v?/i, '');
+          var tag = rawTag.replace(/^(?:(?:Studio 256|Intel ?Gen(?: ?V3)?) Game Launcher\s*)?v?/i, '');
           var label = tag ? ('v' + tag) : '';
           var installer = null;
           byRepo[repo].forEach(function (a) {

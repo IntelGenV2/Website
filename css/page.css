@@ -1,5 +1,7 @@
 .page-main { max-width:1060px; }
 .page-header { padding:26px 5% 38px; margin-bottom:28px; }
+.page-header .page-title { text-shadow:3px 3px var(--ink); }
+.page-header .btn { color:var(--ink); }
 .page-title { font-size:clamp(24px,4vw,48px); line-height:1.3; letter-spacing:-.07em; overflow-wrap:anywhere; }
 .page-meta,.page-actions,.page-nav { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
 .page-meta { margin-top:10px; font-size:11px; }
@@ -32,6 +34,12 @@
 .page-specs { margin-top:22px; list-style:none; border-top:2px solid #aaa9ae; }
 .page-body .page-specs { padding:14px 0 0; }
 .page-specs strong { display:inline-block; min-width:7em; font:11px/1.5 var(--font-display); }
+.nanolab-versions > section { scroll-margin-top:calc(var(--nav-h) + 12px); }
+.nanolab-versions .page-specs { margin:18px 0; padding:14px 0; border-block:1px solid #aaa9ae; font:16px/1.55 Consolas,monospace; }
+.nanolab-versions .page-specs strong { min-width:0; display:block; margin-top:6px; }
+.nanolab-versions li:first-child strong { margin-top:0; }
+.nanolab-basic { margin-top:18px; }
+.nanolab-basic code, .nanolab-versions code { font-family:Consolas,monospace; font-weight:bold; }
 .page-nav { justify-content:space-between; }
 .page-split { display:grid; grid-template-columns:minmax(0,1fr) minmax(230px,.55fr); align-items:start; gap:22px; }
 .shot-gallery { padding:16px 7% 26px; }
@@ -67,12 +75,12 @@ figcaption { margin-top:7px; color:#363039; font:14px/1.4 Consolas,'Courier New'
 }
 
 .project-card .studio-logo { background:#000; padding:3% 5%; }
-.project-card .studio-logo img { aspect-ratio:auto; }
 .project-card .page-actions { margin-top:14px; }
 .about-body .key {
-  display:inline-flex; align-items:center; vertical-align:middle;
+  display:inline-flex; align-items:center; justify-content:center; vertical-align:middle;
   min-height:24px; padding:4px 11px 6px; color:var(--ink);
-  font:11px/1.25 var(--font-display); white-space:nowrap;
+  font:11px/1.25 var(--font-display); text-align:center; text-wrap:balance;
+  max-width:calc(100% - 14px);
 }
 #retro-computers { margin-top:28px; scroll-margin-top:calc(var(--nav-h) + 12px); }
 #retro-computers h3 { margin:20px 0 6px; font-size:clamp(12px,1.3vw,14px); }

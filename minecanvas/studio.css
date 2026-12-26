@@ -24,8 +24,8 @@
 .settings { display:flex; align-items:center; gap:10px; }
 .editor-head, .between, .caption, .appBar { justify-content:space-between; }
 .editor-head, .caption, .settings, .appBar { flex-wrap:wrap; }
-.editor-head { margin:0 0 clamp(12px,1vw,18px); }
-.studio .page-title { font-size:clamp(20px,2.1vw,34px); }
+.editor-head { margin:0 0 clamp(12px,1.2vw,21px); padding:clamp(20px,2vw,30px) 3% clamp(25px,2.25vw,36px); }
+.editor-head .btn { color:var(--ink); }
 .tools { gap:6px; }
 .stage { background:var(--board); position:relative; overflow:hidden; aspect-ratio:16/9; box-shadow:0 0 0 3px var(--ink); }
 .stage.drag { outline:4px solid var(--orange); }
@@ -127,7 +127,7 @@ dialog .btn { flex:none; }
 }
 @media (max-width:680px) {
   .studio { width:calc(100% - 16px); padding-top:10px; }
-  .editor-head { gap:9px; }
+  .editor-head { gap:9px; padding-inline:5%; }
   .editor-head .page-title { flex-basis:100%; }
   .tools { flex:1; }
   .tools .btn { flex:1; padding-inline:6px; }
@@ -171,6 +171,7 @@ html.portable {
 .portable :is(#page-wipe,.site-nav,.page-controls,[hidden]) { display:none!important; }
 .portable :is(body,h1,h2,p) { margin:0; }
 .portable .studio { margin:auto; padding-bottom:24px; }
+.portable .editor-head { background:#636166; color:white; border-radius:9px; }
 .portable button { font:inherit; cursor:pointer; color:inherit; }
 .portable .panel { background:#dad6ce; border:none; border-radius:9px; }
 .portable :is(.key,.btn) { background:var(--paper); border:1px solid #484444; border-radius:4px; }

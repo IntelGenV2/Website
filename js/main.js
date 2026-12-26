@@ -40,7 +40,7 @@
     document.querySelectorAll('.nav-path-trigger[data-cat]').forEach(function (trigger) {
       trigger.classList.toggle('is-active', trigger.dataset.cat === currentCategory);
     });
-    document.querySelectorAll('.page-controls a, .nav-path-menu a').forEach(function (link) {
+    document.querySelectorAll('.page-controls a').forEach(function (link) {
       if (link.pathname === location.pathname) link.setAttribute('aria-current', 'page');
     });
   }
@@ -112,60 +112,6 @@
     }
   });
 
-  function closePathMenus(except) {
-    document.querySelectorAll('.nav-path-drop').forEach(function (drop) {
-      if (except && drop === except) return;
-      drop.classList.remove('is-open');
-      var trigger = drop.querySelector('.nav-path-trigger');
-      var menu = drop.querySelector('.nav-path-menu');
-      if (trigger) trigger.setAttribute('aria-expanded', 'false');
-      if (menu) menu.hidden = true;
-    });
-  }
-
-  function initPathDropdowns() {
-    var canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-    document.querySelectorAll('.nav-path-drop').forEach(function (drop) {
-      var trigger = drop.querySelector('.nav-path-trigger');
-      var menu = drop.querySelector('.nav-path-menu');
-      if (!trigger || !menu) return;
-
-      function openMenu() {
-        closePathMenus(drop);
-        drop.classList.add('is-open');
-        trigger.setAttribute('aria-expanded', 'true');
-        menu.hidden = false;
-      }
-
-      if (canHover) {
-        drop.addEventListener('mouseenter', openMenu);
-        drop.addEventListener('mouseleave', function () { closePathMenus(); });
-      }
-
-      trigger.addEventListener('click', function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-        if (canHover || drop.classList.contains('is-open')) {
-          goToPage('/' + trigger.dataset.cat + '/');
-        } else {
-          openMenu();
-        }
-      });
-
-      menu.querySelectorAll('a').forEach(function (a) {
-        a.addEventListener('click', function () { closePathMenus(); });
-      });
-    });
-
-    document.addEventListener('click', function (e) {
-      if (!e.target.closest('.nav-path-drop')) closePathMenus();
-    });
-
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') closePathMenus();
-    });
-  }
-
   /* ---- Hero typewriter ---- */
   function initHeroTypewriter() {
     var textEl = document.getElementById('hero-type-text');
@@ -173,7 +119,7 @@
     textEl.setAttribute('data-typing', '1');
 
     var lines = [
-      'Home to Studio 256',
+      'Home to Intel Gen V3',
       '14 Computers and counting',
       'RIP Commodore C=',
       'Hello World',
@@ -282,7 +228,6 @@
 
   window.IntelGenSite = {
     onReady: function () {
-      initPathDropdowns();
       initReveals();
       updateActiveNav();
       initHeroTypewriter();
