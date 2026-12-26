@@ -1,4 +1,4 @@
-/* Block Party uses the same panel, tab and key artwork as the project pages. */
+/* MineCanvas uses the same panel, tab and key artwork as the project pages. */
 :root { --text: Consolas, 'Courier New', monospace; --orange: #ff922b; --line: #aaa6a0; }
 #sys-status.disconnected { color:var(--red-bright); }
 .studio {

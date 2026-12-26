@@ -1,6 +1,6 @@
 // Installed copies can still start at the old address, even when offline.
 const home = self.registration.scope;
-const destination = new URL('/block-party/', home);
+const destination = new URL('/minecanvas/', home);
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', event => {

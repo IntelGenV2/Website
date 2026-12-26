@@ -6923,10 +6923,10 @@ const seating=new Map();
 // Never serialize viewer state, saved names or textures from the roster.
 const fileBar=document.createElement('div');
 fileBar.className='templateFiles';
-fileBar.innerHTML='<button class="btn" id="importScene">Import scene</button><button class="btn" id="exportScene">Export scene</button><button class="smallbtn" id="openFolder">Import folder</button><input id="sceneFile" type="file" accept=".blockparty,.bin" hidden><input id="sceneFolder" type="file" webkitdirectory multiple hidden><small role="status" id="sceneNote">Share a template without player skins.</small>';
+fileBar.innerHTML='<button class="btn" id="importScene">Import scene</button><button class="btn" id="exportScene">Export scene</button><button class="smallbtn" id="openFolder">Import folder</button><input id="sceneFile" type="file" accept=".minecanvas,.blockparty,.bin" hidden><input id="sceneFolder" type="file" webkitdirectory multiple hidden><small role="status" id="sceneNote">Share a template without player skins.</small>';
 rail.after(fileBar);
 const note=$('sceneNote');
-function checkScene(ok){if(!ok)throw Error('Choose a valid Block Party file or a compatible 4K novaskin folder.')}
+function checkScene(ok){if(!ok)throw Error('Choose a valid MineCanvas file or a compatible 4K novaskin folder.')}
 async function bounded(stream,limit){
  const reader=stream.getReader(),chunks=[];
  let total=0;
@@ -6957,7 +6957,7 @@ $('exportScene').onclick=async()=>{
   const body=new Blob([JSON.stringify(data)]).stream().pipeThrough(new CompressionStream('gzip'));
   const link=document.createElement('a');
   link.href=URL.createObjectURL(await new Response(body).blob());
-  link.download=(sceneHash({name:entry.name}).slice(1)||'scene')+'.blockparty';link.click();
+  link.download=(sceneHash({name:entry.name}).slice(1)||'scene')+'.minecanvas';link.click();
   setTimeout(()=>URL.revokeObjectURL(link.href),45000);
   note.textContent='Saved the template without player data.'
  }catch{note.textContent='Couldn’t export this scene. Try reopening it.'}
@@ -7036,6 +7036,7 @@ function validateLayout(s,n,base){
   if(rig.wings)checkScene(Array.isArray(rig.wings)&&rig.wings.length<=24&&rig.wings.every(q=>q.length===4&&q.every(v=>v.length===5&&v.every(x=>Number.isFinite(x)&&Math.abs(x)<=64))))
  }
 }
+// Keep the original scene format and storage keys so existing templates and saves still work.
 async function readTemplate(file){
  checkScene(file&&file.size<24000000);
  const blob=await bounded(file.stream().pipeThrough(new DecompressionStream('gzip')),32000000);
@@ -7049,7 +7050,7 @@ async function importTemplate(input){
  try{
   const raw=input.id==='sceneFolder'?await folderScene(files):await readTemplate(files[0]);
   await acceptTemplate(raw)
- }catch{note.textContent='Couldn’t open scene. Choose a .blockparty file or a 4K novaskin folder with one manifest.json.'}
+ }catch{note.textContent='Couldn’t open scene. Choose a .minecanvas or .blockparty file, or a 4K novaskin folder with one manifest.json.'}
 }
 async function acceptTemplate(raw){
   const n=raw.manifest.players.length;
@@ -8054,10 +8055,10 @@ const helpScene=studioDialog('creatorGuide','Make your own scene',`<h3>1. Choose
 <p>Use Undo, Redo or Reset part as you work. Press <b>Apply pose</b> to save this take. Repeat on the other takes if you want different poses. Check for floating feet and hands passing through blocks. The original lighting stays baked and movement doesn’t simulate collisions.</p>
 <h3>3. Save or transfer</h3>
 <p>Your creations, imports and applied poses stay in this browser on this device. The website and downloaded picker have separate storage. Keep Remember players checked to retain your skins and gear. Clearing site data or closing a private window can erase local work.</p>
-<p><b>Export scene</b> downloads a .blockparty template with the set, poses and default items. It leaves out your roster, skins, personal gear and tags. Check that your background contains nothing private before sharing. <b>Save 4K PNG</b> saves a picture with the filled players.</p>
+<p><b>Export scene</b> downloads a .minecanvas template with the set, poses and default items. It leaves out your roster, skins, personal gear and tags. Check that your background contains nothing private before sharing. <b>Save 4K PNG</b> saves a picture with the filled players.</p>
 <h3>4. Import locally</h3>
-<p>Choose <b>Import scene</b> and select one .blockparty file. Your copy opens in the matching player category. Nothing is added to the public site. To delete your copy, open it and choose Remove local scene.</p>
-<p>For an existing Blender export, use <b>Import folder</b> on one novaskin folder containing manifest.json, its 4K background, NSKM2 mesh, single-key NSKA3 positions, player atlases and shadows. A plain folder lacks joint frames and scene depth. Start from a rigged Block Party scene if you need adjustable poses and gear.</p>`);
+<p>Choose <b>Import scene</b> and select a .minecanvas file. Older .blockparty files still work. Your copy opens in the matching player category. Nothing is added to the public site. To delete your copy, open it and choose Remove local scene.</p>
+<p>For an existing Blender export, use <b>Import folder</b> on one novaskin folder containing manifest.json, its 4K background, NSKM2 mesh, single-key NSKA3 positions, player atlases and shadows. A plain folder lacks joint frames and scene depth. Start from a rigged MineCanvas scene if you need adjustable poses and gear.</p>`);
 $('sceneGuide').onclick=()=>helpScene.showModal();
 const maker=studioDialog('maker','Create scene',`<label>Scene name<input id="copyTitle" maxlength="75" autocomplete="off"></label>
 <label>Background image · optional<input type="file" id="newBackdrop" accept="image/png,image/webp,image/jpeg"></label>

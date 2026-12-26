@@ -100,7 +100,7 @@
   min-height:78px; padding:13px 13% 17px; text-align:left; color:#211c22; gap:3px;
   border-image:var(--art) 32 fill / clamp(11px, 1.55vw, 14px);
 }
-.block-party-box { --art:url('../assets/c64/block-party-box.png'); }
+.minecanvas-box { --art:url('../assets/c64/block-party-box.png'); }
 .launcher-box { --art:url('../assets/c64/intelgen-box.png'); }
 .c64-box { --art:url('../assets/c64/misc-box.png'); }
 .nanolab-box { --art:url('../assets/c64/nanolab-box.png'); }

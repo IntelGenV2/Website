@@ -1,7 +1,7 @@
 {
-  "name": "Block Party by IntelGen",
-  "short_name": "Block Party",
-  "id": "./",
+  "name": "MineCanvas",
+  "short_name": "MineCanvas",
+  "id": "/block-party/",
   "scope": "./",
   "start_url": "./",
   "display": "standalone",
